@@ -1,0 +1,2691 @@
+{
+  "version": 2,
+  "level": "B1-B2",
+  "connectors": {
+    "einerseits ... andererseits": {
+      "sentences": [
+        {
+          "id": "mehrteilige-konjunktionen-a-z-einerseits-andererseits-1-task",
+          "de": "Einerseits ist Deutsch schwer, andererseits ist es sehr wichtig.",
+          "ru": "С одной стороны, немецкий сложный, с другой стороны, он очень важный."
+        },
+        {
+          "id": "mehrteilige-konjunktionen-a-z-einerseits-andererseits-2-task",
+          "de": "Einerseits möchte ich reisen, andererseits muss ich sparen.",
+          "ru": "С одной стороны, я хочу путешествовать, с другой стороны, мне нужно экономить."
+        },
+        {
+          "id": "mehrteilige-konjunktionen-a-z-einerseits-andererseits-3-task",
+          "de": "Einerseits ist die Aufgabe lang, andererseits ist sie nützlich.",
+          "ru": "С одной стороны, задание длинное, с другой стороны, оно полезное."
+        },
+        {
+          "id": "mehrteilige-konjunktionen-a-z-einerseits-andererseits-4-task",
+          "de": "Einerseits bin ich müde, andererseits will ich weiterlernen.",
+          "ru": "С одной стороны, я устал, с другой стороны, я хочу продолжать учиться."
+        }
+      ],
+      "connectorOptions": [
+        "entweder ... oder",
+        "nicht nur ... sondern auch",
+        "sowohl ... als auch",
+        "weder ... noch",
+        "zwar ... aber",
+        "je ... desto"
+      ],
+      "extraWords": [
+        "entweder",
+        "nicht",
+        "sowohl",
+        "als",
+        "wie",
+        "gleichwie"
+      ]
+    },
+    "entweder ... oder": {
+      "sentences": [
+        {
+          "id": "mehrteilige-konjunktionen-a-z-entweder-oder-1-task",
+          "de": "Du kannst entweder ein Buch lesen oder einen Film anschauen.",
+          "ru": "Ты можешь либо читать книгу, либо смотреть фильм."
+        },
+        {
+          "id": "mehrteilige-konjunktionen-a-z-entweder-oder-2-task",
+          "de": "Entweder fahren wir heute oder wir bleiben zu Hause.",
+          "ru": "Либо мы едем сегодня, либо остаемся дома."
+        },
+        {
+          "id": "mehrteilige-konjunktionen-a-z-entweder-oder-3-task",
+          "de": "Ich trinke entweder Tee oder Wasser.",
+          "ru": "Я пью либо чай, либо воду."
+        },
+        {
+          "id": "mehrteilige-konjunktionen-a-z-entweder-oder-4-task",
+          "de": "Sie lernt entweder am Morgen oder am Abend.",
+          "ru": "Она учится либо утром, либо вечером."
+        },
+        {
+          "id": "006",
+          "de": "Wir können entweder direkt fahren oder unterwegs eine Pause machen.",
+          "ru": "Мы можем либо ехать без остановок, либо сделать перерыв по дороге."
+        }
+      ],
+      "connectorOptions": [
+        "einerseits ... andererseits",
+        "nicht nur ... sondern auch",
+        "sowohl ... als auch",
+        "weder ... noch",
+        "zwar ... aber",
+        "je ... desto"
+      ],
+      "extraWords": [
+        "einerseits",
+        "nicht",
+        "sowohl",
+        "aber",
+        "und",
+        "als"
+      ]
+    },
+    "nicht nur ... sondern auch": {
+      "sentences": [
+        {
+          "id": "mehrteilige-konjunktionen-a-z-nicht-nur-sondern-auch-1-task",
+          "de": "Sie ist nicht nur freundlich, sondern auch sehr hilfsbereit.",
+          "ru": "Она не только дружелюбная, но и очень отзывчивая."
+        },
+        {
+          "id": "mehrteilige-konjunktionen-a-z-nicht-nur-sondern-auch-2-task",
+          "de": "Deutsch ist nicht nur wichtig, sondern auch interessant.",
+          "ru": "Немецкий не только важен, но и интересен."
+        },
+        {
+          "id": "mehrteilige-konjunktionen-a-z-nicht-nur-sondern-auch-3-task",
+          "de": "Er kann nicht nur lesen, sondern auch gut schreiben.",
+          "ru": "Он умеет не только читать, но и хорошо писать."
+        },
+        {
+          "id": "mehrteilige-konjunktionen-a-z-nicht-nur-sondern-auch-4-task",
+          "de": "Wir üben nicht nur Grammatik, sondern auch Sprechen.",
+          "ru": "Мы тренируем не только грамматику, но и разговорную речь."
+        }
+      ],
+      "connectorOptions": [
+        "einerseits ... andererseits",
+        "entweder ... oder",
+        "sowohl ... als auch",
+        "weder ... noch",
+        "zwar ... aber",
+        "je ... desto"
+      ],
+      "extraWords": [
+        "einerseits",
+        "entweder",
+        "sowohl",
+        "als",
+        "wie",
+        "gleichwie"
+      ]
+    },
+    "sowohl ... als auch": {
+      "sentences": [
+        {
+          "id": "mehrteilige-konjunktionen-a-z-sowohl-als-auch-1-task",
+          "de": "Ich lerne sowohl Deutsch als auch Englisch.",
+          "ru": "Я учу как немецкий, так и английский."
+        },
+        {
+          "id": "mehrteilige-konjunktionen-a-z-sowohl-als-auch-2-task",
+          "de": "Sowohl Maria als auch Peter kommen heute.",
+          "ru": "И Мария, и Петер придут сегодня."
+        },
+        {
+          "id": "mehrteilige-konjunktionen-a-z-sowohl-als-auch-3-task",
+          "de": "Er ist sowohl freundlich als auch geduldig.",
+          "ru": "Он и дружелюбный, и терпеливый."
+        },
+        {
+          "id": "mehrteilige-konjunktionen-a-z-sowohl-als-auch-4-task",
+          "de": "Wir brauchen sowohl Zeit als auch Übung.",
+          "ru": "Нам нужны и время, и практика."
+        }
+      ],
+      "connectorOptions": [
+        "einerseits ... andererseits",
+        "entweder ... oder",
+        "nicht nur ... sondern auch",
+        "weder ... noch",
+        "zwar ... aber",
+        "je ... desto"
+      ],
+      "extraWords": [
+        "einerseits",
+        "entweder",
+        "nicht",
+        "wie",
+        "gleichwie",
+        "weil"
+      ]
+    },
+    "weder ... noch": {
+      "sentences": [
+        {
+          "id": "mehrteilige-konjunktionen-a-z-weder-noch-1-task",
+          "de": "Ich trinke weder Kaffee noch schwarzen Tee.",
+          "ru": "Я не пью ни кофе, ни черный чай."
+        },
+        {
+          "id": "mehrteilige-konjunktionen-a-z-weder-noch-2-task",
+          "de": "Er hat weder Zeit noch Lust.",
+          "ru": "У него нет ни времени, ни желания."
+        },
+        {
+          "id": "mehrteilige-konjunktionen-a-z-weder-noch-3-task",
+          "de": "Wir fahren weder heute noch morgen.",
+          "ru": "Мы не едем ни сегодня, ни завтра."
+        },
+        {
+          "id": "mehrteilige-konjunktionen-a-z-weder-noch-4-task",
+          "de": "Sie versteht weder die Frage noch die Antwort.",
+          "ru": "Она не понимает ни вопрос, ни ответ."
+        }
+      ],
+      "connectorOptions": [
+        "einerseits ... andererseits",
+        "entweder ... oder",
+        "nicht nur ... sondern auch",
+        "sowohl ... als auch",
+        "zwar ... aber",
+        "je ... desto"
+      ],
+      "extraWords": [
+        "aber",
+        "und",
+        "oder",
+        "einerseits",
+        "entweder",
+        "nicht"
+      ]
+    },
+    "zwar ... aber": {
+      "sentences": [
+        {
+          "id": "mehrteilige-konjunktionen-a-z-zwar-aber-1-task",
+          "de": "Der Text ist zwar schwer, aber sehr nützlich.",
+          "ru": "Текст хотя и сложный, но очень полезный."
+        },
+        {
+          "id": "mehrteilige-konjunktionen-a-z-zwar-aber-2-task",
+          "de": "Ich bin zwar müde, aber ich lerne weiter.",
+          "ru": "Я хотя и устал, но продолжаю учиться."
+        },
+        {
+          "id": "mehrteilige-konjunktionen-a-z-zwar-aber-3-task",
+          "de": "Das Zimmer ist zwar klein, aber gemütlich.",
+          "ru": "Комната хотя и маленькая, но уютная."
+        },
+        {
+          "id": "mehrteilige-konjunktionen-a-z-zwar-aber-4-task",
+          "de": "Er spricht zwar langsam, aber sehr deutlich.",
+          "ru": "Он говорит хотя и медленно, но очень четко."
+        }
+      ],
+      "connectorOptions": [
+        "einerseits ... andererseits",
+        "entweder ... oder",
+        "nicht nur ... sondern auch",
+        "sowohl ... als auch",
+        "weder ... noch",
+        "je ... desto"
+      ],
+      "extraWords": [
+        "einerseits",
+        "entweder",
+        "nicht",
+        "und",
+        "oder",
+        "als"
+      ]
+    },
+    "je ... desto": {
+      "sentences": [
+        {
+          "id": "mehrteilige-konjunktionen-je-desto-1",
+          "de": "Je mehr du übst, desto sicherer sprichst du.",
+          "ru": "Чем больше ты тренируешься, тем увереннее говоришь."
+        },
+        {
+          "id": "mehrteilige-konjunktionen-je-desto-2",
+          "de": "Je länger ich lerne, desto besser verstehe ich die Regel.",
+          "ru": "Чем дольше я учусь, тем лучше я понимаю правило."
+        },
+        {
+          "id": "vergleich-korrelation-je-desto-1-task",
+          "de": "Je höher wir steigen, desto kälter wird es.",
+          "ru": "Чем выше мы поднимаемся, тем холоднее становится."
+        },
+        {
+          "id": "vergleich-korrelation-je-desto-2-task",
+          "de": "Je länger die Reise dauert, desto müder werde ich.",
+          "ru": "Чем дольше длится путешествие, тем сильнее я устаю."
+        },
+        {
+          "id": "vergleich-korrelation-je-desto-3-task",
+          "de": "Je schneller er spricht, desto weniger verstehe ich.",
+          "ru": "Чем быстрее он говорит, тем меньше я понимаю."
+        },
+        {
+          "id": "vergleich-korrelation-je-desto-4-task",
+          "de": "Je mehr Beispiele ich sehe, desto leichter wird die Grammatik.",
+          "ru": "Чем больше примеров я вижу, тем легче становится грамматика."
+        }
+      ],
+      "connectorOptions": [
+        "einerseits ... andererseits",
+        "entweder ... oder",
+        "nicht nur ... sondern auch",
+        "sowohl ... als auch",
+        "weder ... noch",
+        "zwar ... aber"
+      ],
+      "extraWords": [
+        "weil",
+        "als",
+        "wie",
+        "damit",
+        "aber",
+        "denn"
+      ]
+    },
+    "je ... umso": {
+      "sentences": [
+        {
+          "id": "mehrteilige-konjunktionen-je-umso-1",
+          "de": "Je öfter wir sprechen, umso natürlicher klingt es.",
+          "ru": "Чем чаще мы говорим, тем естественнее это звучит."
+        },
+        {
+          "id": "mehrteilige-konjunktionen-je-umso-2",
+          "de": "Je weniger er schläft, umso müder wird er.",
+          "ru": "Чем меньше он спит, тем сильнее устает."
+        },
+        {
+          "id": "vergleich-korrelation-je-umso-1-task",
+          "de": "Je mehr du liest, umso größer wird dein Wortschatz.",
+          "ru": "Чем больше ты читаешь, тем больше становится твой словарный запас."
+        },
+        {
+          "id": "vergleich-korrelation-je-umso-2-task",
+          "de": "Je früher wir buchen, umso günstiger sind die Tickets.",
+          "ru": "Чем раньше мы бронируем, тем дешевле билеты."
+        },
+        {
+          "id": "vergleich-korrelation-je-umso-3-task",
+          "de": "Je weniger Stress ich habe, umso besser lerne ich.",
+          "ru": "Чем меньше у меня стресса, тем лучше я учусь."
+        },
+        {
+          "id": "vergleich-korrelation-je-umso-4-task",
+          "de": "Je klarer die Regel ist, umso schneller mache ich die Aufgabe.",
+          "ru": "Чем понятнее правило, тем быстрее я делаю задание."
+        }
+      ],
+      "connectorOptions": [
+        "einerseits ... andererseits",
+        "entweder ... oder",
+        "nicht nur ... sondern auch",
+        "sowohl ... als auch",
+        "weder ... noch",
+        "zwar ... aber"
+      ],
+      "extraWords": [
+        "wenn",
+        "obwohl",
+        "deshalb",
+        "weil",
+        "trotzdem",
+        "oder"
+      ]
+    },
+    "als": {
+      "sentences": [
+        {
+          "id": "vergleich-korrelation-als-1-task",
+          "de": "Als ich in Wien war, besuchte ich ein Museum.",
+          "ru": "Когда я был в Вене, я посетил музей."
+        },
+        {
+          "id": "vergleich-korrelation-als-2-task",
+          "de": "Katrin ist älter als Stefan.",
+          "ru": "Катрин старше Штефана."
+        },
+        {
+          "id": "vergleich-korrelation-als-3-task",
+          "de": "Als ich das Ergebnis sah, freute ich mich.",
+          "ru": "Когда я увидел результат, я обрадовался."
+        },
+        {
+          "id": "vergleich-korrelation-als-4-task",
+          "de": "Diese Aufgabe ist leichter als die letzte.",
+          "ru": "Это задание легче, чем предыдущее."
+        }
+      ],
+      "connectorOptions": [
+        "wie",
+        "gleichwie",
+        "je ... desto",
+        "je ... umso",
+        "einerseits ... andererseits",
+        "entweder ... oder"
+      ],
+      "extraWords": [
+        "aber",
+        "weil",
+        "denn",
+        "wenn",
+        "wie",
+        "dass"
+      ]
+    },
+    "wie": {
+      "sentences": [
+        {
+          "id": "vergleich-korrelation-wie-1-task",
+          "de": "Sie spricht genauso ruhig wie ihre Lehrerin.",
+          "ru": "Она говорит так же спокойно, как ее преподавательница."
+        },
+        {
+          "id": "vergleich-korrelation-wie-2-task",
+          "de": "Ich mache es so, wie du es erklärt hast.",
+          "ru": "Я делаю это так, как ты объяснил."
+        },
+        {
+          "id": "vergleich-korrelation-wie-3-task",
+          "de": "Er läuft schnell wie ein Profi.",
+          "ru": "Он бегает быстро, как профессионал."
+        },
+        {
+          "id": "vergleich-korrelation-wie-4-task",
+          "de": "Die Übung ist nicht so schwer, wie ich dachte.",
+          "ru": "Упражнение не такое сложное, как я думал."
+        }
+      ],
+      "connectorOptions": [
+        "als",
+        "gleichwie",
+        "je ... desto",
+        "je ... umso",
+        "einerseits ... andererseits",
+        "entweder ... oder"
+      ],
+      "extraWords": [
+        "aber",
+        "weil",
+        "denn",
+        "als",
+        "gleichwie",
+        "je"
+      ]
+    },
+    "gleichwie": {
+      "sentences": [
+        {
+          "id": "vergleich-korrelation-gleichwie-1-task",
+          "de": "Gleichwie sein Bruder interessiert er sich für Musik.",
+          "ru": "Так же как его брат, он интересуется музыкой."
+        },
+        {
+          "id": "vergleich-korrelation-gleichwie-2-task",
+          "de": "Gleichwie früher bleibt die Regel wichtig.",
+          "ru": "Так же как раньше, правило остается важным."
+        },
+        {
+          "id": "vergleich-korrelation-gleichwie-3-task",
+          "de": "Gleichwie der Lehrer spricht der Schüler ruhig.",
+          "ru": "Так же как учитель, ученик говорит спокойно."
+        },
+        {
+          "id": "vergleich-korrelation-gleichwie-4-task",
+          "de": "Gleichwie im Buch erklärt das Beispiel die Regel.",
+          "ru": "Так же как в книге, пример объясняет правило."
+        }
+      ],
+      "connectorOptions": [
+        "als",
+        "wie",
+        "je ... desto",
+        "je ... umso",
+        "einerseits ... andererseits",
+        "entweder ... oder"
+      ],
+      "extraWords": [
+        "aber",
+        "weil",
+        "denn",
+        "als",
+        "wie",
+        "da"
+      ]
+    },
+    "weil": {
+      "sentences": [
+        {
+          "id": "subjunktionen-ursache-ziel-folge-weil-1-task",
+          "de": "Ich bleibe zu Hause, weil ich krank bin.",
+          "ru": "Я остаюсь дома, потому что я болен."
+        },
+        {
+          "id": "subjunktionen-ursache-ziel-folge-weil-2-task",
+          "de": "Wir kommen später, weil der Bus Verspätung hat.",
+          "ru": "Мы придем позже, потому что автобус опаздывает."
+        },
+        {
+          "id": "subjunktionen-ursache-ziel-folge-weil-3-task",
+          "de": "Maria nimmt den Bus, weil es stark regnet.",
+          "ru": "Мария едет на автобусе, потому что идет сильный дождь."
+        },
+        {
+          "id": "subjunktionen-ursache-ziel-folge-weil-4-task",
+          "de": "Ich rufe dich an, weil ich eine Frage habe.",
+          "ru": "Я звоню тебе, потому что у меня есть вопрос."
+        },
+        {
+          "id": "004",
+          "de": "Wir verschieben das Treffen, weil der Raum schon belegt ist.",
+          "ru": "Мы переносим встречу, потому что помещение уже занято."
+        }
+      ],
+      "connectorOptions": [
+        "da",
+        "zumal",
+        "damit",
+        "sodass",
+        "einerseits ... andererseits",
+        "entweder ... oder"
+      ],
+      "extraWords": [
+        "da",
+        "zumal",
+        "damit",
+        "sodass",
+        "als",
+        "wie"
+      ]
+    },
+    "da": {
+      "sentences": [
+        {
+          "id": "subjunktionen-ursache-ziel-folge-da-1-task",
+          "de": "Da ich morgen früh arbeite, gehe ich heute früher schlafen.",
+          "ru": "Так как завтра я рано работаю, сегодня я лягу спать раньше."
+        },
+        {
+          "id": "subjunktionen-ursache-ziel-folge-da-2-task",
+          "de": "Da der Bus Verspätung hat, kommen wir später.",
+          "ru": "Так как автобус опаздывает, мы придем позже."
+        },
+        {
+          "id": "subjunktionen-ursache-ziel-folge-da-3-task",
+          "de": "Maria nimmt den Bus, da es stark regnet.",
+          "ru": "Мария едет на автобусе, потому что идет сильный дождь."
+        },
+        {
+          "id": "subjunktionen-ursache-ziel-folge-da-4-task",
+          "de": "Ich rufe dich an, da ich eine Frage habe.",
+          "ru": "Я звоню тебе, потому что у меня есть вопрос."
+        }
+      ],
+      "connectorOptions": [
+        "weil",
+        "zumal",
+        "damit",
+        "sodass",
+        "einerseits ... andererseits",
+        "entweder ... oder"
+      ],
+      "extraWords": [
+        "denn",
+        "aber",
+        "deshalb",
+        "weil",
+        "zumal",
+        "damit"
+      ]
+    },
+    "zumal": {
+      "sentences": [
+        {
+          "id": "subjunktionen-ursache-ziel-folge-zumal-1-task",
+          "de": "Wir wiederholen die Regel, zumal sie oft in Prüfungen vorkommt.",
+          "ru": "Мы повторяем правило, тем более что оно часто встречается на экзаменах."
+        },
+        {
+          "id": "subjunktionen-ursache-ziel-folge-zumal-2-task",
+          "de": "Wir gehen zu Fuß, zumal der Bus heute nicht fährt.",
+          "ru": "Мы идем пешком, тем более что автобус сегодня не ходит."
+        },
+        {
+          "id": "subjunktionen-ursache-ziel-folge-zumal-3-task",
+          "de": "Maria nimmt den Bus, zumal es stark regnet.",
+          "ru": "Мария берет автобус, тем более что идет сильный дождь."
+        },
+        {
+          "id": "subjunktionen-ursache-ziel-folge-zumal-4-task",
+          "de": "Ich rufe dich an, zumal ich eine wichtige Frage habe.",
+          "ru": "Я звоню тебе, тем более что у меня есть важный вопрос."
+        }
+      ],
+      "connectorOptions": [
+        "weil",
+        "da",
+        "damit",
+        "sodass",
+        "einerseits ... andererseits",
+        "entweder ... oder"
+      ],
+      "extraWords": [
+        "denn",
+        "aber",
+        "deshalb",
+        "weil",
+        "da",
+        "damit"
+      ]
+    },
+    "damit": {
+      "sentences": [
+        {
+          "id": "subjunktionen-ursache-ziel-folge-damit-1-task",
+          "de": "Ich lerne Deutsch, damit ich in Österreich arbeiten kann.",
+          "ru": "Я учу немецкий, чтобы работать в Австрии."
+        },
+        {
+          "id": "subjunktionen-ursache-ziel-folge-damit-2-task",
+          "de": "Sie spricht langsam, damit alle sie verstehen.",
+          "ru": "Она говорит медленно, чтобы все ее понимали."
+        },
+        {
+          "id": "subjunktionen-ursache-ziel-folge-damit-3-task",
+          "de": "Wir üben jeden Tag, damit wir sicherer sprechen.",
+          "ru": "Мы тренируемся каждый день, чтобы мы говорим увереннее."
+        },
+        {
+          "id": "subjunktionen-ursache-ziel-folge-damit-4-task",
+          "de": "Ich schreibe es auf, damit ich es nicht vergesse.",
+          "ru": "Я записываю это, чтобы я это не забуду."
+        }
+      ],
+      "connectorOptions": [
+        "weil",
+        "da",
+        "zumal",
+        "sodass",
+        "einerseits ... andererseits",
+        "entweder ... oder"
+      ],
+      "extraWords": [
+        "denn",
+        "aber",
+        "deshalb",
+        "weil",
+        "da",
+        "zumal"
+      ]
+    },
+    "sodass": {
+      "sentences": [
+        {
+          "id": "subjunktionen-ursache-ziel-folge-sodass-1-task",
+          "de": "Es regnete stark, sodass wir zu Hause blieben.",
+          "ru": "Шел сильный дождь, так что мы остались дома."
+        },
+        {
+          "id": "subjunktionen-ursache-ziel-folge-sodass-2-task",
+          "de": "Der Text war klar, sodass ich alles verstand.",
+          "ru": "Текст был понятный, так что я все понял."
+        },
+        {
+          "id": "subjunktionen-ursache-ziel-folge-sodass-3-task",
+          "de": "Ich übte jeden Tag, sodass ich sicherer sprach.",
+          "ru": "Я тренировался каждый день, так что говорил увереннее."
+        },
+        {
+          "id": "subjunktionen-ursache-ziel-folge-sodass-4-task",
+          "de": "Sie sprach langsam, sodass alle sie verstanden.",
+          "ru": "Она говорила медленно, так что все ее понимали."
+        },
+        {
+          "id": "training-connector-gap-b1-b2-01",
+          "de": "Der Weg war gesperrt, sodass wir umkehren mussten.",
+          "ru": "Дорога была закрыта, так что нам пришлось вернуться."
+        }
+      ],
+      "connectorOptions": [
+        "damit",
+        "weil",
+        "obwohl",
+        "da",
+        "zumal",
+        "dennoch"
+      ],
+      "extraWords": [
+        "denn",
+        "aber",
+        "deshalb",
+        "weil",
+        "da",
+        "zumal"
+      ]
+    },
+    "wenn": {
+      "sentences": [
+        {
+          "id": "subjunktionen-bedingung-wenn-1-task",
+          "de": "Wenn ich Zeit habe, besuche ich dich.",
+          "ru": "Если у меня будет время, я зайду к тебе."
+        },
+        {
+          "id": "subjunktionen-bedingung-wenn-2-task",
+          "de": "Wir gehen spazieren, wenn es nicht regnet.",
+          "ru": "Мы пойдем гулять, если не будет дождя."
+        },
+        {
+          "id": "subjunktionen-bedingung-wenn-3-task",
+          "de": "Du bekommst Hilfe, wenn du fragst.",
+          "ru": "Ты получишь помощь, если ты спросишь."
+        },
+        {
+          "id": "subjunktionen-bedingung-wenn-4-task",
+          "de": "Ich komme früher, wenn ich es schaffe.",
+          "ru": "Я приду раньше, если у меня получится."
+        }
+      ],
+      "connectorOptions": [
+        "falls",
+        "sofern",
+        "insofern",
+        "insoweit",
+        "so",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "weil",
+        "dass",
+        "denn",
+        "falls",
+        "sofern",
+        "insofern"
+      ]
+    },
+    "falls": {
+      "sentences": [
+        {
+          "id": "subjunktionen-bedingung-falls-1-task",
+          "de": "Falls ich Zeit habe, besuche ich dich.",
+          "ru": "Если вдруг у меня будет время, я зайду к тебе."
+        },
+        {
+          "id": "subjunktionen-bedingung-falls-2-task",
+          "de": "Wir gehen spazieren, falls es nicht regnet.",
+          "ru": "Мы пойдем гулять, если не будет дождя."
+        },
+        {
+          "id": "subjunktionen-bedingung-falls-3-task",
+          "de": "Du bekommst Hilfe, falls du fragst.",
+          "ru": "Ты получишь помощь, если ты спросишь."
+        },
+        {
+          "id": "subjunktionen-bedingung-falls-4-task",
+          "de": "Ich komme früher, falls ich es schaffe.",
+          "ru": "Я приду раньше, если у меня получится."
+        }
+      ],
+      "connectorOptions": [
+        "wenn",
+        "sofern",
+        "insofern",
+        "insoweit",
+        "so",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "weil",
+        "dass",
+        "denn",
+        "wenn",
+        "sofern",
+        "insofern"
+      ]
+    },
+    "sofern": {
+      "sentences": [
+        {
+          "id": "subjunktionen-bedingung-sofern-1-task",
+          "de": "Sofern ich Zeit habe, besuche ich dich.",
+          "ru": "При условии что у меня будет время, я зайду к тебе."
+        },
+        {
+          "id": "subjunktionen-bedingung-sofern-2-task",
+          "de": "Wir gehen spazieren, sofern es nicht regnet.",
+          "ru": "Мы пойдем гулять, если не будет дождя."
+        },
+        {
+          "id": "subjunktionen-bedingung-sofern-3-task",
+          "de": "Du bekommst Hilfe, sofern du fragst.",
+          "ru": "Ты получишь помощь, если ты спросишь."
+        },
+        {
+          "id": "subjunktionen-bedingung-sofern-4-task",
+          "de": "Ich komme früher, sofern ich es schaffe.",
+          "ru": "Я приду раньше, если у меня получится."
+        }
+      ],
+      "connectorOptions": [
+        "wenn",
+        "falls",
+        "insofern",
+        "insoweit",
+        "so",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "weil",
+        "dass",
+        "denn",
+        "wenn",
+        "falls",
+        "insofern"
+      ]
+    },
+    "insofern": {
+      "sentences": [
+        {
+          "id": "subjunktionen-bedingung-insofern-1-task",
+          "de": "Ich helfe dir, insofern ich die Regel verstehe.",
+          "ru": "Я помогу тебе, насколько сам понимаю правило."
+        },
+        {
+          "id": "subjunktionen-bedingung-insofern-2-task",
+          "de": "Der Satz ist richtig, insofern die Wortstellung so bleibt.",
+          "ru": "Предложение правильно, насколько порядок слов остается таким."
+        },
+        {
+          "id": "subjunktionen-bedingung-insofern-3-task",
+          "de": "Du bekommst Hilfe, insofern du fragst.",
+          "ru": "Ты получишь помощь, если ты спросишь."
+        },
+        {
+          "id": "subjunktionen-bedingung-insofern-4-task",
+          "de": "Ich komme früher, insofern ich es schaffe.",
+          "ru": "Я приду раньше, если у меня получится."
+        }
+      ],
+      "connectorOptions": [
+        "wenn",
+        "falls",
+        "sofern",
+        "insoweit",
+        "so",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "weil",
+        "dass",
+        "denn",
+        "wenn",
+        "falls",
+        "sofern"
+      ]
+    },
+    "insoweit": {
+      "sentences": [
+        {
+          "id": "subjunktionen-bedingung-insoweit-1-task",
+          "de": "Die Aussage stimmt, insoweit wir die Fakten kennen.",
+          "ru": "Утверждение верно, насколько нам известны факты."
+        },
+        {
+          "id": "subjunktionen-bedingung-insoweit-2-task",
+          "de": "Ich stimme zu, insoweit es den Schülern hilft.",
+          "ru": "Я согласен, насколько это помогает ученикам."
+        },
+        {
+          "id": "subjunktionen-bedingung-insoweit-3-task",
+          "de": "Du bekommst Hilfe, insoweit du fragst.",
+          "ru": "Ты получишь помощь, если ты спросишь."
+        },
+        {
+          "id": "subjunktionen-bedingung-insoweit-4-task",
+          "de": "Ich komme früher, insoweit ich es schaffe.",
+          "ru": "Я приду раньше, если у меня получится."
+        }
+      ],
+      "connectorOptions": [
+        "wenn",
+        "falls",
+        "sofern",
+        "insofern",
+        "so",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "weil",
+        "dass",
+        "denn",
+        "wenn",
+        "falls",
+        "sofern"
+      ]
+    },
+    "so": {
+      "sentences": [
+        {
+          "id": "subjunktionen-bedingung-so-1-task",
+          "de": "So du Zeit hast, komm vorbei.",
+          "ru": "Если у тебя будет время, заходи."
+        },
+        {
+          "id": "subjunktionen-bedingung-so-2-task",
+          "de": "So das Wetter gut bleibt, gehen wir spazieren.",
+          "ru": "Если погода останется хорошей, мы пойдем гулять."
+        },
+        {
+          "id": "subjunktionen-bedingung-so-3-task",
+          "de": "Du bekommst Hilfe, so du fragst.",
+          "ru": "Ты получишь помощь, если ты спросишь."
+        },
+        {
+          "id": "subjunktionen-bedingung-so-4-task",
+          "de": "Ich komme früher, so ich es schaffe.",
+          "ru": "Я приду раньше, если у меня получится."
+        }
+      ],
+      "connectorOptions": [
+        "wenn",
+        "falls",
+        "sofern",
+        "insofern",
+        "insoweit",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "weil",
+        "dass",
+        "denn",
+        "wenn",
+        "falls",
+        "sofern"
+      ]
+    },
+    "seit": {
+      "sentences": [
+        {
+          "id": "subjunktionen-zeit-2-seit-1-task",
+          "de": "Ich lerne Deutsch, seit ich in Österreich wohne.",
+          "ru": "Я учу немецкий с тех пор, как живу в Австрии."
+        },
+        {
+          "id": "subjunktionen-zeit-2-seit-2-task",
+          "de": "Ich spreche sicherer, seit ich täglich übe.",
+          "ru": "Я говорю увереннее с тех пор, как тренируюсь каждый день."
+        },
+        {
+          "id": "subjunktionen-zeit-2-seit-3-task",
+          "de": "Maria ist ruhiger, seit sie Yoga macht.",
+          "ru": "Мария спокойнее с тех пор, как занимается йогой."
+        },
+        {
+          "id": "subjunktionen-zeit-2-seit-4-task",
+          "de": "Maria lernt Deutsch, seit sie in Wien lebt.",
+          "ru": "Мария учит немецкий с тех пор, как живет в Вене."
+        }
+      ],
+      "connectorOptions": [
+        "seitdem",
+        "solange",
+        "sooft",
+        "während",
+        "sowie",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "seitdem",
+        "solange",
+        "sooft",
+        "als",
+        "wenn",
+        "danach"
+      ]
+    },
+    "seitdem": {
+      "sentences": [
+        {
+          "id": "subjunktionen-zeit-2-seitdem-1-task",
+          "de": "Seitdem ich in Österreich wohne, lerne ich Deutsch.",
+          "ru": "С тех пор как я живу в Австрии, я учу немецкий."
+        },
+        {
+          "id": "subjunktionen-zeit-2-seitdem-2-task",
+          "de": "Seitdem ich täglich übe, spreche ich sicherer.",
+          "ru": "С тех пор как я тренируюсь каждый день, я говорю увереннее."
+        },
+        {
+          "id": "subjunktionen-zeit-2-seitdem-3-task",
+          "de": "Seitdem Maria Yoga macht, ist sie ruhiger.",
+          "ru": "С тех пор как Мария занимается йогой, она спокойнее."
+        },
+        {
+          "id": "subjunktionen-zeit-2-seitdem-4-task",
+          "de": "Seitdem der Kurs begonnen hat, lerne ich mehr.",
+          "ru": "С тех пор как начался курс, я учусь больше."
+        },
+        {
+          "id": "konjunktionaladverbien-zeit-seitdem-1-task",
+          "de": "Im November kam ich nach Wien, seitdem lerne ich Deutsch.",
+          "ru": "В ноябре я приехал в Вену, с тех пор учу немецкий."
+        },
+        {
+          "id": "konjunktionaladverbien-zeit-seitdem-2-task",
+          "de": "Ich begann täglich zu üben, seitdem spreche ich sicherer.",
+          "ru": "Я начал тренироваться каждый день, с тех пор говорю увереннее."
+        },
+        {
+          "id": "konjunktionaladverbien-zeit-seitdem-3-task",
+          "de": "Maria hat einen neuen Job gefunden, seitdem hat sie mehr Zeit.",
+          "ru": "Мария нашла новую работу, с тех пор у нее больше времени."
+        },
+        {
+          "id": "konjunktionaladverbien-zeit-seitdem-4-task",
+          "de": "Der Kurs hat begonnen, seitdem lerne ich mehr.",
+          "ru": "Курс начался, с тех пор я учусь больше."
+        }
+      ],
+      "connectorOptions": [
+        "seit",
+        "solange",
+        "sooft",
+        "während",
+        "sowie",
+        "anschließend"
+      ],
+      "extraWords": [
+        "als",
+        "wenn",
+        "danach",
+        "seit",
+        "solange",
+        "sooft"
+      ]
+    },
+    "solange": {
+      "sentences": [
+        {
+          "id": "subjunktionen-zeit-2-solange-1-task",
+          "de": "Solange du Fieber hast, kannst du nicht in die Schule gehen.",
+          "ru": "Пока у тебя температура, ты не можешь идти в школу."
+        },
+        {
+          "id": "subjunktionen-zeit-2-solange-2-task",
+          "de": "Ich warte, solange du Hilfe brauchst.",
+          "ru": "Я жду, пока тебе нужна помощь."
+        },
+        {
+          "id": "subjunktionen-zeit-2-solange-3-task",
+          "de": "Solange es regnet, bleiben wir zu Hause.",
+          "ru": "Пока идет дождь, мы остаемся дома."
+        },
+        {
+          "id": "subjunktionen-zeit-2-solange-4-task",
+          "de": "Du kannst üben, solange du Zeit hast.",
+          "ru": "Ты можешь тренироваться, пока у тебя есть время."
+        }
+      ],
+      "connectorOptions": [
+        "seit",
+        "seitdem",
+        "sooft",
+        "während",
+        "sowie",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "seit",
+        "seitdem",
+        "sooft",
+        "während",
+        "sowie",
+        "als"
+      ]
+    },
+    "sooft": {
+      "sentences": [
+        {
+          "id": "subjunktionen-zeit-2-sooft-1-task",
+          "de": "Sooft ich Zeit habe, lese ich deutsche Texte.",
+          "ru": "Каждый раз, когда у меня есть время, я читаю немецкие тексты."
+        },
+        {
+          "id": "subjunktionen-zeit-2-sooft-2-task",
+          "de": "Sooft er kann, besucht er seine Eltern.",
+          "ru": "Каждый раз, когда он может, он навещает родителей."
+        },
+        {
+          "id": "subjunktionen-zeit-2-sooft-3-task",
+          "de": "Sooft Maria übt, wird sie sicherer.",
+          "ru": "Каждый раз, когда Мария тренируется, она становится увереннее."
+        },
+        {
+          "id": "subjunktionen-zeit-2-sooft-4-task",
+          "de": "Sooft wir sprechen, lerne ich neue Wörter.",
+          "ru": "Каждый раз, когда мы говорим, я учу новые слова."
+        }
+      ],
+      "connectorOptions": [
+        "seit",
+        "seitdem",
+        "solange",
+        "während",
+        "sowie",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "seit",
+        "seitdem",
+        "solange",
+        "während",
+        "sowie",
+        "als"
+      ]
+    },
+    "während": {
+      "sentences": [
+        {
+          "id": "subjunktionen-zeit-2-w-hrend-1-task",
+          "de": "Ich höre Musik, während ich koche.",
+          "ru": "Я слушаю музыку, пока готовлю."
+        },
+        {
+          "id": "subjunktionen-zeit-2-w-hrend-2-task",
+          "de": "Während ich lerne, trinkt Maria Kaffee.",
+          "ru": "Пока я учусь, Мария пьет кофе."
+        },
+        {
+          "id": "subjunktionen-zeit-2-w-hrend-3-task",
+          "de": "Während ich arbeite, liest er ein Buch.",
+          "ru": "Пока я работаю, он читает книгу."
+        },
+        {
+          "id": "subjunktionen-zeit-2-w-hrend-4-task",
+          "de": "Sie kocht, während er die Küche aufräumt.",
+          "ru": "Она готовит, в то время как он убирает кухню."
+        }
+      ],
+      "connectorOptions": [
+        "seit",
+        "seitdem",
+        "solange",
+        "sooft",
+        "sowie",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "seit",
+        "seitdem",
+        "solange",
+        "als",
+        "wenn",
+        "danach"
+      ]
+    },
+    "sowie": {
+      "sentences": [
+        {
+          "id": "subjunktionen-zeit-2-sowie-1-task",
+          "de": "Sowie ich fertig bin, rufe ich dich an.",
+          "ru": "Как только я буду готов, я тебе позвоню."
+        },
+        {
+          "id": "subjunktionen-zeit-2-sowie-2-task",
+          "de": "Sowie der Bus kommt, steigen wir ein.",
+          "ru": "Как только автобус придет, мы сядем."
+        },
+        {
+          "id": "subjunktionen-zeit-2-sowie-3-task",
+          "de": "Ich helfe dir, sowie ich Zeit habe.",
+          "ru": "Я помогу тебе, как только у меня будет время."
+        },
+        {
+          "id": "subjunktionen-zeit-2-sowie-4-task",
+          "de": "Sowie sie uns sah, winkte sie.",
+          "ru": "Как только она нас увидела, она помахала."
+        }
+      ],
+      "connectorOptions": [
+        "seit",
+        "seitdem",
+        "solange",
+        "sooft",
+        "während",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "als",
+        "wenn",
+        "danach",
+        "seit",
+        "seitdem",
+        "solange"
+      ]
+    },
+    "obwohl": {
+      "sentences": [
+        {
+          "id": "subjunktionen-konzessiv-obwohl-1-task",
+          "de": "Obwohl ich wenig Zeit habe, helfe ich dir.",
+          "ru": "Хотя у меня мало времени, я помогу тебе."
+        },
+        {
+          "id": "subjunktionen-konzessiv-obwohl-2-task",
+          "de": "Obwohl der Text schwer ist, verstehe ich die Idee.",
+          "ru": "Хотя текст сложный, я понимаю идею."
+        },
+        {
+          "id": "subjunktionen-konzessiv-obwohl-3-task",
+          "de": "Obwohl Maria müde ist, lernt sie weiter.",
+          "ru": "Хотя Мария устала, она продолжает учиться."
+        },
+        {
+          "id": "subjunktionen-konzessiv-obwohl-4-task",
+          "de": "Obwohl das Zimmer klein ist, ist es sehr gemütlich.",
+          "ru": "Хотя комната маленькая, она очень уютная."
+        }
+      ],
+      "connectorOptions": [
+        "obgleich",
+        "obschon",
+        "wenngleich",
+        "wennschon",
+        "wohingegen",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "weil",
+        "trotzdem",
+        "denn",
+        "obgleich",
+        "obschon",
+        "wenngleich"
+      ]
+    },
+    "obgleich": {
+      "sentences": [
+        {
+          "id": "subjunktionen-konzessiv-obgleich-1-task",
+          "de": "Obgleich die Zeit drängt, bleiben wir ruhig.",
+          "ru": "Хотя времени мало, мы остаемся спокойными."
+        },
+        {
+          "id": "subjunktionen-konzessiv-obgleich-2-task",
+          "de": "Obgleich die Lösung gut ist, habe ich noch Vorschläge.",
+          "ru": "Хотя решение хорошее, у меня есть замечания."
+        },
+        {
+          "id": "subjunktionen-konzessiv-obgleich-3-task",
+          "de": "Obgleich er müde ist, arbeitet er weiter.",
+          "ru": "Хотя он устал, он продолжает работать."
+        },
+        {
+          "id": "subjunktionen-konzessiv-obgleich-4-task",
+          "de": "Obgleich die Aufgabe schwierig ist, ist sie nützlich.",
+          "ru": "Хотя задача трудная, она полезная."
+        }
+      ],
+      "connectorOptions": [
+        "obwohl",
+        "obschon",
+        "wenngleich",
+        "wennschon",
+        "wohingegen",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "weil",
+        "trotzdem",
+        "denn",
+        "obwohl",
+        "obschon",
+        "wenngleich"
+      ]
+    },
+    "obschon": {
+      "sentences": [
+        {
+          "id": "subjunktionen-konzessiv-obschon-1-task",
+          "de": "Obschon er krank war, kam er zur Schule.",
+          "ru": "Хотя он был болен, он пришел в школу."
+        },
+        {
+          "id": "subjunktionen-konzessiv-obschon-2-task",
+          "de": "Obschon es heiß war, kamen viele Leute.",
+          "ru": "Хотя было жарко, многие пришли."
+        },
+        {
+          "id": "subjunktionen-konzessiv-obschon-3-task",
+          "de": "Obschon Maja bezahlt hatte, bekam sie eine Mahnung.",
+          "ru": "Хотя Мая уже заплатила, она получила напоминание."
+        },
+        {
+          "id": "subjunktionen-konzessiv-obschon-4-task",
+          "de": "Obschon die Form selten ist, verstehe ich sie.",
+          "ru": "Хотя форма редкая, я понимаю ее."
+        }
+      ],
+      "connectorOptions": [
+        "obwohl",
+        "obgleich",
+        "wenngleich",
+        "wennschon",
+        "wohingegen",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "weil",
+        "trotzdem",
+        "denn",
+        "obwohl",
+        "obgleich",
+        "wenngleich"
+      ]
+    },
+    "wenngleich": {
+      "sentences": [
+        {
+          "id": "subjunktionen-konzessiv-wenngleich-1-task",
+          "de": "Wenngleich die Regel schwer ist, kann man sie üben.",
+          "ru": "Хотя правило сложное, его можно тренировать."
+        },
+        {
+          "id": "subjunktionen-konzessiv-wenngleich-2-task",
+          "de": "Wenngleich ihm die Arbeit wenig Freude macht, gibt er sich Mühe.",
+          "ru": "Хотя работа мало радует его, он старается."
+        },
+        {
+          "id": "subjunktionen-konzessiv-wenngleich-3-task",
+          "de": "Wenngleich sie sich nicht mögen, arbeiten sie zusammen.",
+          "ru": "Хотя они друг друга не любят, они работают вместе."
+        },
+        {
+          "id": "subjunktionen-konzessiv-wenngleich-4-task",
+          "de": "Wenngleich es gehoben klingt, kommt es in Texten vor.",
+          "ru": "Хотя это звучит книжно, оно встречается в текстах."
+        }
+      ],
+      "connectorOptions": [
+        "obwohl",
+        "obgleich",
+        "obschon",
+        "wennschon",
+        "wohingegen",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "weil",
+        "trotzdem",
+        "denn",
+        "obwohl",
+        "obgleich",
+        "obschon"
+      ]
+    },
+    "wennschon": {
+      "sentences": [
+        {
+          "id": "subjunktionen-konzessiv-wennschon-1-task",
+          "de": "Wennschon die Form selten ist, solltest du sie erkennen.",
+          "ru": "Даже если форма редкая, тебе стоит ее узнавать."
+        },
+        {
+          "id": "subjunktionen-konzessiv-wennschon-2-task",
+          "de": "Wennschon wir üben, dann üben wir genau.",
+          "ru": "Если уж мы тренируемся, то тренируемся внимательно."
+        },
+        {
+          "id": "subjunktionen-konzessiv-wennschon-3-task",
+          "de": "Wennschon er wenig spricht, hört er genau zu.",
+          "ru": "Даже если он мало говорит, он внимательно слушает."
+        },
+        {
+          "id": "subjunktionen-konzessiv-wennschon-4-task",
+          "de": "Wennschon du dieses Wort benutzt, benutze es richtig.",
+          "ru": "Если уж ты используешь это слово, используй его правильно."
+        }
+      ],
+      "connectorOptions": [
+        "obwohl",
+        "obgleich",
+        "obschon",
+        "wenngleich",
+        "wohingegen",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "weil",
+        "trotzdem",
+        "denn",
+        "obwohl",
+        "obgleich",
+        "obschon"
+      ]
+    },
+    "wohingegen": {
+      "sentences": [
+        {
+          "id": "subjunktionen-konzessiv-wohingegen-1-task",
+          "de": "Mein Bruder hat schwarzes Haar, wohingegen meine Schwester blonde Haare hat.",
+          "ru": "У моего брата черные волосы, тогда как у моей сестры светлые волосы."
+        },
+        {
+          "id": "subjunktionen-konzessiv-wohingegen-2-task",
+          "de": "Ich lerne morgens, wohingegen Maria abends lernt.",
+          "ru": "Я учусь утром, тогда как Мария учится вечером."
+        },
+        {
+          "id": "subjunktionen-konzessiv-wohingegen-3-task",
+          "de": "Der erste Text ist leicht, wohingegen der zweite schwer ist.",
+          "ru": "Первый текст легкий, тогда как второй сложный."
+        },
+        {
+          "id": "subjunktionen-konzessiv-wohingegen-4-task",
+          "de": "Peter spricht langsam, wohingegen Anna sehr schnell spricht.",
+          "ru": "Петер говорит медленно, тогда как Анна говорит очень быстро."
+        }
+      ],
+      "connectorOptions": [
+        "obwohl",
+        "obgleich",
+        "obschon",
+        "wenngleich",
+        "wennschon",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "obwohl",
+        "obgleich",
+        "obschon",
+        "wenngleich",
+        "wennschon",
+        "als"
+      ]
+    },
+    "indem": {
+      "sentences": [
+        {
+          "id": "subjunktionen-art-einschraenkung-indem-1-task",
+          "de": "Wir schützen die Umwelt, indem wir weniger Auto fahren.",
+          "ru": "Мы защищаем окружающую среду, ездя меньше на машине."
+        },
+        {
+          "id": "subjunktionen-art-einschraenkung-indem-2-task",
+          "de": "Du lernst Wörter, indem du sie oft wiederholst.",
+          "ru": "Ты учишь слова, часто повторяя их."
+        },
+        {
+          "id": "subjunktionen-art-einschraenkung-indem-3-task",
+          "de": "Ich verbessere mein Deutsch, indem ich jeden Tag spreche.",
+          "ru": "Я улучшаю немецкий, говоря каждый день."
+        },
+        {
+          "id": "subjunktionen-art-einschraenkung-indem-4-task",
+          "de": "Sie spart Geld, indem sie zu Hause kocht.",
+          "ru": "Она экономит деньги, готовя дома."
+        }
+      ],
+      "connectorOptions": [
+        "soweit",
+        "soviel",
+        "sowenig",
+        "wieweit",
+        "wo",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "soweit",
+        "soviel",
+        "sowenig",
+        "wieweit",
+        "wo",
+        "als"
+      ]
+    },
+    "soweit": {
+      "sentences": [
+        {
+          "id": "subjunktionen-art-einschraenkung-soweit-1-task",
+          "de": "Soweit ich weiß, ist das Kino heute geschlossen.",
+          "ru": "Насколько я знаю, кинотеатр сегодня закрыт."
+        },
+        {
+          "id": "subjunktionen-art-einschraenkung-soweit-2-task",
+          "de": "Soweit ich es beurteilen kann, ist die Arbeit gut ausgefallen.",
+          "ru": "Насколько я могу судить, работа получилась хорошо."
+        },
+        {
+          "id": "subjunktionen-art-einschraenkung-soweit-3-task",
+          "de": "Soweit mir bekannt ist, ist Herr Weber verreist.",
+          "ru": "Насколько мне известно, господин Вебер уехал."
+        },
+        {
+          "id": "subjunktionen-art-einschraenkung-soweit-4-task",
+          "de": "Soweit ich es beurteilen kann, ist die Antwort richtig.",
+          "ru": "Насколько я могу судить, ответ правильный."
+        }
+      ],
+      "connectorOptions": [
+        "indem",
+        "soviel",
+        "sowenig",
+        "wieweit",
+        "wo",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "indem",
+        "soviel",
+        "sowenig",
+        "weil",
+        "damit",
+        "dass"
+      ]
+    },
+    "soviel": {
+      "sentences": [
+        {
+          "id": "subjunktionen-art-einschraenkung-soviel-1-task",
+          "de": "Soviel ich weiß, kommt Tom morgen vorbei.",
+          "ru": "Насколько я знаю, Том придет завтра."
+        },
+        {
+          "id": "subjunktionen-art-einschraenkung-soviel-2-task",
+          "de": "Soviel ich sehe, bist du schon fertig.",
+          "ru": "Насколько я вижу, ты уже готов."
+        },
+        {
+          "id": "subjunktionen-art-einschraenkung-soviel-3-task",
+          "de": "Du kannst haben, soviel du willst.",
+          "ru": "Ты можешь взять столько, сколько хочешь."
+        },
+        {
+          "id": "subjunktionen-art-einschraenkung-soviel-4-task",
+          "de": "Soviel ich mich auch bemühe, ich schaffe es nicht.",
+          "ru": "Как бы я ни старался, у меня не получается."
+        }
+      ],
+      "connectorOptions": [
+        "indem",
+        "soweit",
+        "sowenig",
+        "wieweit",
+        "wo",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "weil",
+        "damit",
+        "dass",
+        "soweit",
+        "wieweit",
+        "obwohl"
+      ]
+    },
+    "sowenig": {
+      "sentences": [
+        {
+          "id": "subjunktionen-art-einschraenkung-sowenig-1-task",
+          "de": "Sowenig er auch weiß, er redet immer viel.",
+          "ru": "Как бы мало он ни знал, он всегда много говорит."
+        },
+        {
+          "id": "subjunktionen-art-einschraenkung-sowenig-2-task",
+          "de": "Sowenig Zeit ich habe, ich übe jeden Tag.",
+          "ru": "Как бы мало времени у меня ни было, я тренируюсь каждый день."
+        },
+        {
+          "id": "subjunktionen-art-einschraenkung-sowenig-3-task",
+          "de": "Sowenig sie versteht, sie gibt nicht auf.",
+          "ru": "Как бы мало она ни понимала, она не сдается."
+        },
+        {
+          "id": "subjunktionen-art-einschraenkung-sowenig-4-task",
+          "de": "Sowenig Geld wir haben, wir bleiben optimistisch.",
+          "ru": "Как бы мало денег у нас ни было, мы остаемся оптимистичными."
+        }
+      ],
+      "connectorOptions": [
+        "indem",
+        "soweit",
+        "soviel",
+        "wieweit",
+        "wo",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "indem",
+        "soweit",
+        "soviel",
+        "wieweit",
+        "wo",
+        "als"
+      ]
+    },
+    "wieweit": {
+      "sentences": [
+        {
+          "id": "subjunktionen-art-einschraenkung-wieweit-1-task",
+          "de": "Ich weiß nicht, wieweit ich mich darauf verlassen kann.",
+          "ru": "Я не знаю, насколько могу на это положиться."
+        },
+        {
+          "id": "subjunktionen-art-einschraenkung-wieweit-2-task",
+          "de": "Sandra weiß nicht, wieweit die Polizei ihr vertraut.",
+          "ru": "Сандра не знает, насколько полиция ей доверяет."
+        },
+        {
+          "id": "subjunktionen-art-einschraenkung-wieweit-3-task",
+          "de": "Man kann nicht feststellen, wieweit das das Ergebnis beeinflusst hat.",
+          "ru": "Нельзя установить, насколько это повлияло на результат."
+        },
+        {
+          "id": "subjunktionen-art-einschraenkung-wieweit-4-task",
+          "de": "Ich frage mich, wieweit diese Formulierung verständlich ist.",
+          "ru": "Я спрашиваю себя, насколько эта формулировка понятна."
+        }
+      ],
+      "connectorOptions": [
+        "indem",
+        "soweit",
+        "soviel",
+        "sowenig",
+        "wo",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "weil",
+        "damit",
+        "dass",
+        "soweit",
+        "soviel",
+        "ob"
+      ]
+    },
+    "wo": {
+      "sentences": [
+        {
+          "id": "subjunktionen-art-einschraenkung-wo-1-task",
+          "de": "Ich will dir helfen, wo du mir doch oft geholfen hast.",
+          "ru": "Я хочу тебе помочь, раз уж ты мне тоже часто помогал."
+        },
+        {
+          "id": "subjunktionen-art-einschraenkung-wo-2-task",
+          "de": "Du solltest den Bus nehmen, wo es doch so regnet.",
+          "ru": "Тебе стоит взять автобус, раз уж такой дождь."
+        },
+        {
+          "id": "subjunktionen-art-einschraenkung-wo-3-task",
+          "de": "Maria nimmt den Bus, wo es stark regnet.",
+          "ru": "Мария едет на автобусе, потому что идет сильный дождь."
+        },
+        {
+          "id": "subjunktionen-art-einschraenkung-wo-4-task",
+          "de": "Ich rufe dich an, wo ich eine Frage habe.",
+          "ru": "Я звоню тебе, потому что у меня есть вопрос."
+        }
+      ],
+      "connectorOptions": [
+        "indem",
+        "soweit",
+        "soviel",
+        "sowenig",
+        "wieweit",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "weil",
+        "damit",
+        "dass",
+        "indem",
+        "soweit",
+        "soviel"
+      ]
+    },
+    "also": {
+      "sentences": [
+        {
+          "id": "konjunktionaladverbien-folge-also-1-task",
+          "de": "Ich fühle mich nicht gut, also bleibe ich zu Hause.",
+          "ru": "Я чувствую себя плохо, поэтому я остаюсь дома."
+        },
+        {
+          "id": "konjunktionaladverbien-folge-also-2-task",
+          "de": "Der Bus ist weg, also gehen wir zu Fuß.",
+          "ru": "Автобус ушел, поэтому мы идем пешком."
+        },
+        {
+          "id": "konjunktionaladverbien-folge-also-3-task",
+          "de": "Es ist spät, also müssen wir uns beeilen.",
+          "ru": "Уже поздно, поэтому нам нужно спешить."
+        },
+        {
+          "id": "konjunktionaladverbien-folge-also-4-task",
+          "de": "Unser Auto ist kaputt, also gehen wir heute zu Fuß.",
+          "ru": "Наша машина сломана, поэтому мы сегодня идем пешком."
+        }
+      ],
+      "connectorOptions": [
+        "dadurch",
+        "darum",
+        "deshalb",
+        "deswegen",
+        "folglich",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "dadurch",
+        "darum",
+        "deshalb",
+        "deswegen",
+        "folglich",
+        "als"
+      ]
+    },
+    "dadurch": {
+      "sentences": [
+        {
+          "id": "konjunktionaladverbien-folge-dadurch-1-task",
+          "de": "Hanna übt jeden Tag, dadurch wird sie sicherer.",
+          "ru": "Ханна тренируется каждый день, благодаря этому она становится увереннее."
+        },
+        {
+          "id": "konjunktionaladverbien-folge-dadurch-2-task",
+          "de": "Er liest viele deutsche Texte, dadurch wächst sein Wortschatz.",
+          "ru": "Он читает много немецких текстов, благодаря этому растет его словарный запас."
+        },
+        {
+          "id": "konjunktionaladverbien-folge-dadurch-3-task",
+          "de": "Wir wiederholen die Regel, dadurch machen wir weniger Fehler.",
+          "ru": "Мы повторяем правило, благодаря этому делаем меньше ошибок."
+        },
+        {
+          "id": "konjunktionaladverbien-folge-dadurch-4-task",
+          "de": "Das Fenster ist zu klein, dadurch konnten die Diebe nicht einbrechen.",
+          "ru": "Окно слишком маленькое, поэтому воры не могли попасть внутрь."
+        }
+      ],
+      "connectorOptions": [
+        "also",
+        "darum",
+        "deshalb",
+        "deswegen",
+        "folglich",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "weil",
+        "denn",
+        "aber",
+        "also",
+        "darum",
+        "deshalb"
+      ]
+    },
+    "darum": {
+      "sentences": [
+        {
+          "id": "konjunktionaladverbien-folge-darum-1-task",
+          "de": "Ich fühle mich nicht gut, darum bleibe ich zu Hause.",
+          "ru": "Я чувствую себя плохо, поэтому я остаюсь дома."
+        },
+        {
+          "id": "konjunktionaladverbien-folge-darum-2-task",
+          "de": "Der Bus ist weg, darum gehen wir zu Fuß.",
+          "ru": "Автобус ушел, поэтому мы идем пешком."
+        },
+        {
+          "id": "konjunktionaladverbien-folge-darum-3-task",
+          "de": "Es ist spät, darum müssen wir uns beeilen.",
+          "ru": "Уже поздно, поэтому нам нужно спешить."
+        },
+        {
+          "id": "konjunktionaladverbien-folge-darum-4-task",
+          "de": "Unser Auto ist kaputt, darum gehen wir heute zu Fuß.",
+          "ru": "Наша машина сломана, поэтому мы сегодня идем пешком."
+        },
+        {
+          "id": "training-connector-gap-b1-b2-03",
+          "de": "Die Aufgabe ist schwer, darum frage ich.",
+          "ru": "Задание сложное, поэтому я спрашиваю."
+        }
+      ],
+      "connectorOptions": [
+        "weil",
+        "obwohl",
+        "also",
+        "dadurch",
+        "deshalb",
+        "deswegen"
+      ],
+      "extraWords": [
+        "also",
+        "dadurch",
+        "deshalb",
+        "weil",
+        "obwohl",
+        "deswegen"
+      ]
+    },
+    "deshalb": {
+      "sentences": [
+        {
+          "id": "konjunktionaladverbien-folge-deshalb-1-task",
+          "de": "Ich fühle mich nicht gut, deshalb bleibe ich zu Hause.",
+          "ru": "Я чувствую себя плохо, поэтому я остаюсь дома."
+        },
+        {
+          "id": "konjunktionaladverbien-folge-deshalb-2-task",
+          "de": "Der Bus ist weg, deshalb gehen wir zu Fuß.",
+          "ru": "Автобус ушел, поэтому мы идем пешком."
+        },
+        {
+          "id": "konjunktionaladverbien-folge-deshalb-3-task",
+          "de": "Es ist spät, deshalb müssen wir uns beeilen.",
+          "ru": "Уже поздно, поэтому нам нужно спешить."
+        },
+        {
+          "id": "konjunktionaladverbien-folge-deshalb-4-task",
+          "de": "Unser Auto ist kaputt, deshalb gehen wir heute zu Fuß.",
+          "ru": "Наша машина сломана, поэтому мы сегодня идем пешком."
+        },
+        {
+          "id": "005",
+          "de": "Der Aufzug ist kaputt, deshalb nehmen wir die Treppe.",
+          "ru": "Лифт сломан, поэтому мы идём по лестнице."
+        }
+      ],
+      "connectorOptions": [
+        "also",
+        "dadurch",
+        "darum",
+        "deswegen",
+        "folglich",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "also",
+        "dadurch",
+        "darum",
+        "deswegen",
+        "folglich",
+        "als"
+      ]
+    },
+    "deswegen": {
+      "sentences": [
+        {
+          "id": "konjunktionaladverbien-folge-deswegen-1-task",
+          "de": "Ich fühle mich nicht gut, deswegen bleibe ich zu Hause.",
+          "ru": "Я чувствую себя плохо, поэтому я остаюсь дома."
+        },
+        {
+          "id": "konjunktionaladverbien-folge-deswegen-2-task",
+          "de": "Der Bus ist weg, deswegen gehen wir zu Fuß.",
+          "ru": "Автобус ушел, поэтому мы идем пешком."
+        },
+        {
+          "id": "konjunktionaladverbien-folge-deswegen-3-task",
+          "de": "Es ist spät, deswegen müssen wir uns beeilen.",
+          "ru": "Уже поздно, поэтому нам нужно спешить."
+        },
+        {
+          "id": "konjunktionaladverbien-folge-deswegen-4-task",
+          "de": "Unser Auto ist kaputt, deswegen gehen wir heute zu Fuß.",
+          "ru": "Наша машина сломана, поэтому мы сегодня идем пешком."
+        },
+        {
+          "id": "training-connector-gap-b1-b2-04",
+          "de": "Ich lerne jeden Tag, deswegen spreche ich sicherer.",
+          "ru": "Я учусь каждый день, поэтому говорю увереннее."
+        }
+      ],
+      "connectorOptions": [
+        "weil",
+        "obwohl",
+        "also",
+        "dadurch",
+        "darum",
+        "deshalb"
+      ],
+      "extraWords": [
+        "also",
+        "dadurch",
+        "darum",
+        "weil",
+        "obwohl",
+        "deshalb"
+      ]
+    },
+    "folglich": {
+      "sentences": [
+        {
+          "id": "konjunktionaladverbien-folge-folglich-1-task",
+          "de": "Ich fühle mich nicht gut, folglich bleibe ich zu Hause.",
+          "ru": "Я чувствую себя плохо, поэтому я остаюсь дома."
+        },
+        {
+          "id": "konjunktionaladverbien-folge-folglich-2-task",
+          "de": "Der Bus ist weg, folglich gehen wir zu Fuß.",
+          "ru": "Автобус ушел, поэтому мы идем пешком."
+        },
+        {
+          "id": "konjunktionaladverbien-folge-folglich-3-task",
+          "de": "Es ist spät, folglich müssen wir uns beeilen.",
+          "ru": "Уже поздно, поэтому нам нужно спешить."
+        },
+        {
+          "id": "konjunktionaladverbien-folge-folglich-4-task",
+          "de": "Unser Auto ist kaputt, folglich gehen wir heute zu Fuß.",
+          "ru": "Наша машина сломана, поэтому мы сегодня идем пешком."
+        }
+      ],
+      "connectorOptions": [
+        "also",
+        "dadurch",
+        "darum",
+        "deshalb",
+        "deswegen",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "also",
+        "dadurch",
+        "darum",
+        "deshalb",
+        "deswegen",
+        "als"
+      ]
+    },
+    "anschließend": {
+      "sentences": [
+        {
+          "id": "konjunktionaladverbien-zeit-anschlie-end-1-task",
+          "de": "Zuerst lerne ich Grammatik, anschließend übe ich Sprechen.",
+          "ru": "Сначала я учу грамматику, затем я тренирую разговорную речь."
+        },
+        {
+          "id": "konjunktionaladverbien-zeit-anschlie-end-2-task",
+          "de": "Am Morgen trinke ich Kaffee, anschließend fahre ich zur Arbeit.",
+          "ru": "Утром я пью кофе, затем я еду на работу."
+        },
+        {
+          "id": "konjunktionaladverbien-zeit-anschlie-end-3-task",
+          "de": "Vor dem Kurs wiederhole ich Wörter, anschließend mache ich Übungen.",
+          "ru": "Перед курсом я повторяю слова, затем я делаю упражнения."
+        },
+        {
+          "id": "konjunktionaladverbien-zeit-anschlie-end-4-task",
+          "de": "Im November kam ich nach Wien, anschließend lerne ich jeden Tag Deutsch.",
+          "ru": "В ноябре я приехал в Вену, затем я каждый день учу немецкий."
+        }
+      ],
+      "connectorOptions": [
+        "danach",
+        "dann",
+        "darauf",
+        "davor",
+        "seitdem",
+        "währenddessen"
+      ],
+      "extraWords": [
+        "danach",
+        "dann",
+        "darauf",
+        "davor",
+        "seitdem",
+        "währenddessen"
+      ]
+    },
+    "danach": {
+      "sentences": [
+        {
+          "id": "konjunktionaladverbien-zeit-danach-1-task",
+          "de": "Zuerst lerne ich Grammatik, danach übe ich Sprechen.",
+          "ru": "Сначала я учу грамматику, затем я тренирую разговорную речь."
+        },
+        {
+          "id": "konjunktionaladverbien-zeit-danach-2-task",
+          "de": "Am Morgen trinke ich Kaffee, danach fahre ich zur Arbeit.",
+          "ru": "Утром я пью кофе, затем я еду на работу."
+        },
+        {
+          "id": "konjunktionaladverbien-zeit-danach-3-task",
+          "de": "Vor dem Kurs wiederhole ich Wörter, danach mache ich Übungen.",
+          "ru": "Перед курсом я повторяю слова, затем я делаю упражнения."
+        },
+        {
+          "id": "konjunktionaladverbien-zeit-danach-4-task",
+          "de": "Im November kam ich nach Wien, danach lerne ich jeden Tag Deutsch.",
+          "ru": "В ноябре я приехал в Вену, затем я каждый день учу немецкий."
+        }
+      ],
+      "connectorOptions": [
+        "anschließend",
+        "dann",
+        "darauf",
+        "davor",
+        "seitdem",
+        "währenddessen"
+      ],
+      "extraWords": [
+        "anschließend",
+        "dann",
+        "darauf",
+        "davor",
+        "seitdem",
+        "währenddessen"
+      ]
+    },
+    "dann": {
+      "sentences": [
+        {
+          "id": "konjunktionaladverbien-zeit-dann-1-task",
+          "de": "Zuerst lerne ich Grammatik, dann übe ich Sprechen.",
+          "ru": "Сначала я учу грамматику, затем я тренирую разговорную речь."
+        },
+        {
+          "id": "konjunktionaladverbien-zeit-dann-2-task",
+          "de": "Am Morgen trinke ich Kaffee, dann fahre ich zur Arbeit.",
+          "ru": "Утром я пью кофе, затем я еду на работу."
+        },
+        {
+          "id": "konjunktionaladverbien-zeit-dann-3-task",
+          "de": "Vor dem Kurs wiederhole ich Wörter, dann mache ich Übungen.",
+          "ru": "Перед курсом я повторяю слова, затем я делаю упражнения."
+        },
+        {
+          "id": "konjunktionaladverbien-zeit-dann-4-task",
+          "de": "Im November kam ich nach Wien, dann lerne ich jeden Tag Deutsch.",
+          "ru": "В ноябре я приехал в Вену, затем я каждый день учу немецкий."
+        }
+      ],
+      "connectorOptions": [
+        "anschließend",
+        "danach",
+        "darauf",
+        "davor",
+        "seitdem",
+        "währenddessen"
+      ],
+      "extraWords": [
+        "anschließend",
+        "danach",
+        "darauf",
+        "davor",
+        "seitdem",
+        "währenddessen"
+      ]
+    },
+    "darauf": {
+      "sentences": [
+        {
+          "id": "konjunktionaladverbien-zeit-darauf-1-task",
+          "de": "Zuerst lerne ich Grammatik, darauf übe ich Sprechen.",
+          "ru": "Сначала я учу грамматику, затем я тренирую разговорную речь."
+        },
+        {
+          "id": "konjunktionaladverbien-zeit-darauf-2-task",
+          "de": "Am Morgen trinke ich Kaffee, darauf fahre ich zur Arbeit.",
+          "ru": "Утром я пью кофе, затем я еду на работу."
+        },
+        {
+          "id": "konjunktionaladverbien-zeit-darauf-3-task",
+          "de": "Vor dem Kurs wiederhole ich Wörter, darauf mache ich Übungen.",
+          "ru": "Перед курсом я повторяю слова, затем я делаю упражнения."
+        },
+        {
+          "id": "konjunktionaladverbien-zeit-darauf-4-task",
+          "de": "Im November kam ich nach Wien, darauf lerne ich jeden Tag Deutsch.",
+          "ru": "В ноябре я приехал в Вену, затем я каждый день учу немецкий."
+        }
+      ],
+      "connectorOptions": [
+        "anschließend",
+        "danach",
+        "dann",
+        "davor",
+        "seitdem",
+        "währenddessen"
+      ],
+      "extraWords": [
+        "anschließend",
+        "danach",
+        "dann",
+        "davor",
+        "seitdem",
+        "währenddessen"
+      ]
+    },
+    "davor": {
+      "sentences": [
+        {
+          "id": "konjunktionaladverbien-zeit-davor-1-task",
+          "de": "Um 18 Uhr gehe ich zum Kurs, davor mache ich Hausaufgaben.",
+          "ru": "В 18:00 я иду на курс, до этого делаю домашнее задание."
+        },
+        {
+          "id": "konjunktionaladverbien-zeit-davor-2-task",
+          "de": "Seit Februar arbeite ich als Arzt, davor habe ich Medizin studiert.",
+          "ru": "С февраля я работаю врачом, до этого изучал медицину."
+        },
+        {
+          "id": "konjunktionaladverbien-zeit-davor-3-task",
+          "de": "Jetzt lebe ich in Deutschland, davor habe ich in Österreich gelebt.",
+          "ru": "Сейчас я живу в Германии, до этого жил в Австрии."
+        },
+        {
+          "id": "konjunktionaladverbien-zeit-davor-4-task",
+          "de": "Vor der Prüfung wiederhole ich Wörter, davor lese ich die Regel.",
+          "ru": "Перед экзаменом я повторяю слова, до этого читаю правило."
+        }
+      ],
+      "connectorOptions": [
+        "anschließend",
+        "danach",
+        "dann",
+        "darauf",
+        "seitdem",
+        "währenddessen"
+      ],
+      "extraWords": [
+        "danach",
+        "wenn",
+        "weil",
+        "anschließend",
+        "dann",
+        "darauf"
+      ]
+    },
+    "währenddessen": {
+      "sentences": [
+        {
+          "id": "konjunktionaladverbien-zeit-w-hrenddessen-1-task",
+          "de": "Ich räume auf, währenddessen kannst du die Übung machen.",
+          "ru": "Я убираюсь, тем временем ты можешь сделать упражнение."
+        },
+        {
+          "id": "konjunktionaladverbien-zeit-w-hrenddessen-2-task",
+          "de": "Mein Bruder fuhr einkaufen, währenddessen kochte ich.",
+          "ru": "Мой брат поехал за покупками, тем временем я готовил."
+        },
+        {
+          "id": "konjunktionaladverbien-zeit-w-hrenddessen-3-task",
+          "de": "Der Lehrer erklärt die Regel, währenddessen machen die Schüler Notizen.",
+          "ru": "Учитель объясняет правило, тем временем ученики делают заметки."
+        },
+        {
+          "id": "konjunktionaladverbien-zeit-w-hrenddessen-4-task",
+          "de": "Sie las den Text, währenddessen suchte ich die Wörter.",
+          "ru": "Она читала текст, тем временем я искал слова."
+        }
+      ],
+      "connectorOptions": [
+        "anschließend",
+        "danach",
+        "dann",
+        "darauf",
+        "davor",
+        "seitdem"
+      ],
+      "extraWords": [
+        "während",
+        "danach",
+        "weil",
+        "anschließend",
+        "dann",
+        "darauf"
+      ]
+    },
+    "allerdings": {
+      "sentences": [
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-allerdings-1-task",
+          "de": "Ich würde gern kommen, allerdings habe ich keine Zeit.",
+          "ru": "Я бы охотно пришел, однако у меня нет времени."
+        },
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-allerdings-2-task",
+          "de": "Wir können losfahren, allerdings muss ich noch tanken.",
+          "ru": "Мы можем ехать, однако мне еще нужно заправиться."
+        },
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-allerdings-3-task",
+          "de": "Tanja hat gute Noten, allerdings nicht in Mathe.",
+          "ru": "У Тани хорошие оценки, однако не по математике."
+        },
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-allerdings-4-task",
+          "de": "Der Kurs ist nützlich, allerdings ist er teuer.",
+          "ru": "Курс полезный, однако он дорогой."
+        },
+        {
+          "id": "training-connector-gap-b1-b2-05",
+          "de": "Der Film war interessant, allerdings war ich müde.",
+          "ru": "Фильм был интересным, однако я устал."
+        }
+      ],
+      "connectorOptions": [
+        "außerdem",
+        "deshalb",
+        "weil",
+        "bloß",
+        "dabei",
+        "dennoch"
+      ],
+      "extraWords": [
+        "obwohl",
+        "aber",
+        "weil",
+        "außerdem",
+        "deshalb",
+        "bloß"
+      ]
+    },
+    "außerdem": {
+      "sentences": [
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-au-erdem-1-task",
+          "de": "Sie spricht gut Deutsch, außerdem lernt sie Englisch.",
+          "ru": "Она хорошо говорит по-немецки, кроме того, она учит английский."
+        },
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-au-erdem-2-task",
+          "de": "Ich brauche Mehl, außerdem brauche ich zwei Eier.",
+          "ru": "Мне нужна мука, кроме того, мне нужны два яйца."
+        },
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-au-erdem-3-task",
+          "de": "Maria spielt gut Fußball, außerdem hat sie eine Trainer-Lizenz.",
+          "ru": "Мария хорошо играет в футбол, кроме того, у нее есть тренерская лицензия."
+        },
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-au-erdem-4-task",
+          "de": "Der Kurs ist nützlich, außerdem ist er kostenlos.",
+          "ru": "Курс полезный, кроме того, он бесплатный."
+        }
+      ],
+      "connectorOptions": [
+        "allerdings",
+        "bloß",
+        "dabei",
+        "dennoch",
+        "jedoch",
+        "trotzdem"
+      ],
+      "extraWords": [
+        "und",
+        "aber",
+        "weil",
+        "allerdings",
+        "bloß",
+        "dabei"
+      ]
+    },
+    "bloß": {
+      "sentences": [
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-blo-1-task",
+          "de": "Ich fand den Film interessant, bloß war ich etwas müde.",
+          "ru": "Фильм показался мне интересным, только я был немного устал."
+        },
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-blo-2-task",
+          "de": "Ich liebe Milchreis, bloß bekomme ich von Milch Bauchschmerzen.",
+          "ru": "Я люблю молочную кашу, только от молока у меня болит живот."
+        },
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-blo-3-task",
+          "de": "Die Aufgabe ist klar, bloß ist sie sehr lang.",
+          "ru": "Задача понятная, только она очень длинная."
+        },
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-blo-4-task",
+          "de": "Ich helfe dir, bloß habe ich wenig Zeit.",
+          "ru": "Я помогу тебе, только у меня мало времени."
+        }
+      ],
+      "connectorOptions": [
+        "allerdings",
+        "außerdem",
+        "dabei",
+        "dennoch",
+        "jedoch",
+        "trotzdem"
+      ],
+      "extraWords": [
+        "obwohl",
+        "aber",
+        "weil",
+        "allerdings",
+        "außerdem",
+        "dabei"
+      ]
+    },
+    "dabei": {
+      "sentences": [
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-dabei-1-task",
+          "de": "Das Geschirr ist zerbrochen, dabei war es gut verpackt.",
+          "ru": "Посуда разбилась, хотя была хорошо упакована."
+        },
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-dabei-2-task",
+          "de": "Olaf hat die Prüfung bestanden, dabei hat er fast nie gelernt.",
+          "ru": "Олаф сдал экзамен, хотя почти не учился."
+        },
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-dabei-3-task",
+          "de": "Die Zeichnung ist zerrissen, dabei fand ich sie gelungen.",
+          "ru": "Рисунок порвался, хотя он мне нравился."
+        },
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-dabei-4-task",
+          "de": "Sie kam zu spät, dabei war sie früh losgegangen.",
+          "ru": "Она опоздала, хотя вышла рано."
+        }
+      ],
+      "connectorOptions": [
+        "allerdings",
+        "außerdem",
+        "bloß",
+        "dennoch",
+        "jedoch",
+        "trotzdem"
+      ],
+      "extraWords": [
+        "obwohl",
+        "aber",
+        "weil",
+        "allerdings",
+        "außerdem",
+        "bloß"
+      ]
+    },
+    "dennoch": {
+      "sentences": [
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-dennoch-1-task",
+          "de": "Es hat viel geregnet, dennoch war der Urlaub schön.",
+          "ru": "Шло много дождей, тем не менее отпуск был хорошим."
+        },
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-dennoch-2-task",
+          "de": "Amir spricht kaum Englisch, dennoch kam er in London zurecht.",
+          "ru": "Амир почти не говорит по-английски, тем не менее он справился в Лондоне."
+        },
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-dennoch-3-task",
+          "de": "Sarah lernte kaum, dennoch bestand sie die Prüfung.",
+          "ru": "Сара почти не училась, тем не менее сдала экзамен."
+        },
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-dennoch-4-task",
+          "de": "Die Aufgabe ist schwer, dennoch versuche ich es noch einmal.",
+          "ru": "Задача сложная, тем не менее я пробую еще раз."
+        },
+        {
+          "id": "training-connector-gap-b1-b2-02",
+          "de": "Ich bin müde, dennoch lerne ich weiter.",
+          "ru": "Я устал, тем не менее продолжаю учиться."
+        }
+      ],
+      "connectorOptions": [
+        "obwohl",
+        "weil",
+        "allerdings",
+        "außerdem",
+        "bloß",
+        "dabei"
+      ],
+      "extraWords": [
+        "obwohl",
+        "aber",
+        "weil",
+        "allerdings",
+        "außerdem",
+        "bloß"
+      ]
+    },
+    "jedoch": {
+      "sentences": [
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-jedoch-1-task",
+          "de": "Ich helfe dir gern, jedoch bin ich kein Profi.",
+          "ru": "Я охотно помогу тебе, однако я не профессионал."
+        },
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-jedoch-2-task",
+          "de": "Wir würden gern länger bleiben, jedoch fehlt uns die Zeit.",
+          "ru": "Мы хотели бы остаться дольше, однако у нас нет времени."
+        },
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-jedoch-3-task",
+          "de": "Wir haben Äpfel und Birnen, jedoch keine Kirschen.",
+          "ru": "У нас есть яблоки и груши, однако нет вишен."
+        },
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-jedoch-4-task",
+          "de": "Der Text ist kurz, jedoch ist er schwierig.",
+          "ru": "Текст короткий, однако он трудный."
+        },
+        {
+          "id": "training-connector-gap-b1-b2-06",
+          "de": "Das Zimmer ist klein, jedoch hat es einen Balkon.",
+          "ru": "Комната маленькая, однако у неё есть балкон."
+        }
+      ],
+      "connectorOptions": [
+        "weil",
+        "damit",
+        "allerdings",
+        "außerdem",
+        "bloß",
+        "dabei"
+      ],
+      "extraWords": [
+        "obwohl",
+        "aber",
+        "weil",
+        "damit",
+        "allerdings",
+        "außerdem"
+      ]
+    },
+    "trotzdem": {
+      "sentences": [
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-trotzdem-1-task",
+          "de": "Es regnete oft, trotzdem war der Urlaub schön.",
+          "ru": "Часто шел дождь, несмотря на это отпуск был хорошим."
+        },
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-trotzdem-2-task",
+          "de": "Tanja war die ganze Woche nicht in der Schule, trotzdem schrieb sie den Test.",
+          "ru": "Таня не была в школе всю неделю, несмотря на это написала тест."
+        },
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-trotzdem-3-task",
+          "de": "Ich bin müde, trotzdem lerne ich weiter.",
+          "ru": "Я устал, несмотря на это продолжаю учиться."
+        },
+        {
+          "id": "konjunktionaladverbien-zusatz-kontrast-trotzdem-4-task",
+          "de": "Die Aufgabe ist schwer, trotzdem löse ich sie.",
+          "ru": "Задание трудное, несмотря на это я его решаю."
+        }
+      ],
+      "connectorOptions": [
+        "allerdings",
+        "außerdem",
+        "bloß",
+        "dabei",
+        "dennoch",
+        "jedoch"
+      ],
+      "extraWords": [
+        "obwohl",
+        "aber",
+        "weil",
+        "allerdings",
+        "außerdem",
+        "bloß"
+      ]
+    },
+    "ansonsten": {
+      "sentences": [
+        {
+          "id": "konjunktionaladverbien-sonstige-ansonsten-1-task",
+          "de": "Gib mir deine Nummer, ansonsten kann ich dich nicht anrufen.",
+          "ru": "Дай мне свой номер, иначе я не смогу тебе позвонить."
+        },
+        {
+          "id": "konjunktionaladverbien-sonstige-ansonsten-2-task",
+          "de": "Wir brauchen noch zwei Teilnehmer, ansonsten findet der Kurs nicht statt.",
+          "ru": "Нам нужны еще два участника, иначе курс не состоится."
+        },
+        {
+          "id": "konjunktionaladverbien-sonstige-ansonsten-3-task",
+          "de": "Sprich bitte leiser, ansonsten fange ich nicht an.",
+          "ru": "Пожалуйста, говори тише, иначе я не начну."
+        },
+        {
+          "id": "konjunktionaladverbien-sonstige-ansonsten-4-task",
+          "de": "Wir müssen uns beeilen, ansonsten kommen wir zu spät.",
+          "ru": "Мы должны поторопиться, иначе опоздаем."
+        }
+      ],
+      "connectorOptions": [
+        "dafür",
+        "ferner",
+        "beziehungsweise",
+        "respektive",
+        "sonst",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "sonst",
+        "weil",
+        "aber",
+        "dafür",
+        "ferner",
+        "beziehungsweise"
+      ]
+    },
+    "dafür": {
+      "sentences": [
+        {
+          "id": "konjunktionaladverbien-sonstige-daf-r-1-task",
+          "de": "Wir wollen den Sonnenaufgang sehen, dafür stehen wir früh auf.",
+          "ru": "Мы хотим увидеть рассвет, для этого встаем рано."
+        },
+        {
+          "id": "konjunktionaladverbien-sonstige-daf-r-2-task",
+          "de": "Morgen wollen wir grillen, dafür müssen wir heute einkaufen.",
+          "ru": "Завтра мы хотим жарить на гриле, для этого сегодня нужно купить продукты."
+        },
+        {
+          "id": "konjunktionaladverbien-sonstige-daf-r-3-task",
+          "de": "Die Klasse hat einen Nachteil, dafür ist sie immer pünktlich.",
+          "ru": "У класса есть один недостаток, зато он всегда пунктуален."
+        },
+        {
+          "id": "konjunktionaladverbien-sonstige-daf-r-4-task",
+          "de": "Ich habe wenig Zeit, dafür habe ich einen guten Plan.",
+          "ru": "У меня мало времени, зато у меня есть хороший план."
+        }
+      ],
+      "connectorOptions": [
+        "ansonsten",
+        "ferner",
+        "beziehungsweise",
+        "respektive",
+        "sonst",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "deshalb",
+        "weil",
+        "aber",
+        "ansonsten",
+        "ferner",
+        "beziehungsweise"
+      ]
+    },
+    "ferner": {
+      "sentences": [
+        {
+          "id": "konjunktionaladverbien-sonstige-ferner-1-task",
+          "de": "Wir brauchen einen Hammer, ferner brauchen wir Nägel.",
+          "ru": "Нам нужен молоток, кроме того, нам нужны гвозди."
+        },
+        {
+          "id": "konjunktionaladverbien-sonstige-ferner-2-task",
+          "de": "Alle Schüler müssen eine Maske tragen, ferner müssen auch alle Lehrer eine tragen.",
+          "ru": "Все ученики должны носить маску, кроме того, все учителя тоже."
+        },
+        {
+          "id": "konjunktionaladverbien-sonstige-ferner-3-task",
+          "de": "Der Kurs ist nützlich, ferner ist er kostenlos.",
+          "ru": "Курс полезный, кроме того, он бесплатный."
+        },
+        {
+          "id": "konjunktionaladverbien-sonstige-ferner-4-task",
+          "de": "Wir wiederholen Grammatik, ferner üben wir das Sprechen.",
+          "ru": "Мы повторяем грамматику, кроме того, мы тренируем речь."
+        }
+      ],
+      "connectorOptions": [
+        "ansonsten",
+        "dafür",
+        "beziehungsweise",
+        "respektive",
+        "sonst",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "außerdem",
+        "und",
+        "aber",
+        "ansonsten",
+        "dafür",
+        "beziehungsweise"
+      ]
+    },
+    "beziehungsweise": {
+      "sentences": [
+        {
+          "id": "konjunktionaladverbien-sonstige-beziehungsweise-1-task",
+          "de": "Tanja wohnt in München, beziehungsweise am Rand von München.",
+          "ru": "Таня живет в Мюнхене, точнее на окраине Мюнхена."
+        },
+        {
+          "id": "konjunktionaladverbien-sonstige-beziehungsweise-2-task",
+          "de": "Lena und Max wohnen in Köln beziehungsweise Bonn.",
+          "ru": "Лена и Макс живут соответственно в Кёльне и Бонне."
+        },
+        {
+          "id": "konjunktionaladverbien-sonstige-beziehungsweise-3-task",
+          "de": "Wir suchen eine Mitarbeiterin beziehungsweise einen Mitarbeiter.",
+          "ru": "Мы ищем сотрудницу или сотрудника."
+        },
+        {
+          "id": "konjunktionaladverbien-sonstige-beziehungsweise-4-task",
+          "de": "Das Treffen ist online, beziehungsweise in einem Videoanruf.",
+          "ru": "Встреча будет онлайн, точнее в видеозвонке."
+        }
+      ],
+      "connectorOptions": [
+        "ansonsten",
+        "dafür",
+        "ferner",
+        "respektive",
+        "sonst",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "respektive",
+        "oder",
+        "aber",
+        "und",
+        "denn",
+        "ansonsten"
+      ]
+    },
+    "respektive": {
+      "sentences": [
+        {
+          "id": "konjunktionaladverbien-sonstige-respektive-1-task",
+          "de": "München erreichst du mit dem Flugzeug respektive mit der Bahn.",
+          "ru": "До Мюнхена можно добраться самолетом или, соответственно, поездом."
+        },
+        {
+          "id": "konjunktionaladverbien-sonstige-respektive-2-task",
+          "de": "Der Unterricht findet im Raum respektive online statt.",
+          "ru": "Занятия проходят в аудитории или, соответственно, онлайн."
+        },
+        {
+          "id": "konjunktionaladverbien-sonstige-respektive-3-task",
+          "de": "Wir suchen eine Kandidatin respektive einen Kandidaten.",
+          "ru": "Мы ищем кандидатку или, соответственно, кандидата."
+        },
+        {
+          "id": "konjunktionaladverbien-sonstige-respektive-4-task",
+          "de": "Er arbeitet im Büro respektive zu Hause.",
+          "ru": "Он работает в офисе или, соответственно, дома."
+        }
+      ],
+      "connectorOptions": [
+        "ansonsten",
+        "dafür",
+        "ferner",
+        "beziehungsweise",
+        "sonst",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "beziehungsweise",
+        "oder",
+        "aber",
+        "und",
+        "denn",
+        "weil"
+      ]
+    },
+    "sonst": {
+      "sentences": [
+        {
+          "id": "konjunktionaladverbien-sonstige-sonst-1-task",
+          "de": "Wir sollten jetzt gehen, sonst kommen wir zu spät.",
+          "ru": "Нам стоит идти сейчас, иначе мы опоздаем."
+        },
+        {
+          "id": "konjunktionaladverbien-sonstige-sonst-2-task",
+          "de": "Du musst üben, sonst vergisst du die Regel.",
+          "ru": "Тебе нужно тренироваться, иначе ты забудешь правило."
+        },
+        {
+          "id": "konjunktionaladverbien-sonstige-sonst-3-task",
+          "de": "Beeil dich, sonst fährt der Bus ab.",
+          "ru": "Поторопись, иначе автобус уедет."
+        },
+        {
+          "id": "konjunktionaladverbien-sonstige-sonst-4-task",
+          "de": "Schreib das Wort auf, sonst vergisst du es.",
+          "ru": "Запиши слово, иначе ты его забудешь."
+        }
+      ],
+      "connectorOptions": [
+        "ansonsten",
+        "dafür",
+        "ferner",
+        "beziehungsweise",
+        "respektive",
+        "einerseits ... andererseits"
+      ],
+      "extraWords": [
+        "ansonsten",
+        "weil",
+        "aber",
+        "dafür",
+        "ferner",
+        "beziehungsweise"
+      ]
+    }
+  }
+}

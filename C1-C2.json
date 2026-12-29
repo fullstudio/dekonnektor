@@ -1,0 +1,481 @@
+{
+  "version": 2,
+  "level": "C1-C2",
+  "connectors": {
+    "allein": {
+      "sentences": [
+        {
+          "id": "konjunktionen-a-z-2-allein-1-task",
+          "de": "Die Idee ist gut, allein der Zeitpunkt ist schlecht.",
+          "ru": "Идея хорошая, однако момент неподходящий."
+        },
+        {
+          "id": "konjunktionen-a-z-2-allein-2-task",
+          "de": "Der Plan ist richtig, allein die Umsetzung ist schwierig.",
+          "ru": "План правильный, однако реализация сложная."
+        },
+        {
+          "id": "konjunktionen-a-z-2-allein-3-task",
+          "de": "Die Lösung ist möglich, allein sie kostet viel Zeit.",
+          "ru": "Решение возможно, однако оно стоит много времени."
+        },
+        {
+          "id": "konjunktionen-a-z-2-allein-4-task",
+          "de": "Das Angebot klingt gut, allein mir fehlt das Geld.",
+          "ru": "Предложение звучит хорошо, однако у меня нет денег."
+        }
+      ],
+      "connectorOptions": [
+        "ausgenommen",
+        "außer",
+        "geschweige denn",
+        "beziehungsweise",
+        "respektive",
+        "indes"
+      ],
+      "extraWords": [
+        "ausgenommen",
+        "außer",
+        "geschweige",
+        "beziehungsweise",
+        "respektive",
+        "indes"
+      ]
+    },
+    "ausgenommen": {
+      "sentences": [
+        {
+          "id": "konjunktionen-a-z-2-ausgenommen-1-task",
+          "de": "Alle können teilnehmen, ausgenommen Kinder unter sechs Jahren.",
+          "ru": "Все могут участвовать, за исключением детей младше шести лет."
+        },
+        {
+          "id": "konjunktionen-a-z-2-ausgenommen-2-task",
+          "de": "Wir gehen spazieren, ausgenommen es regnet.",
+          "ru": "Мы пойдем гулять, кроме случая если пойдет дождь."
+        },
+        {
+          "id": "konjunktionen-a-z-2-ausgenommen-3-task",
+          "de": "Petra stimmt allen zu, ausgenommen du bist dagegen.",
+          "ru": "Петра соглашается со всеми, кроме случая если ты против."
+        },
+        {
+          "id": "konjunktionen-a-z-2-ausgenommen-4-task",
+          "de": "Wir versichern alle, ausgenommen Kinder zwischen sechs und zwölf Jahren.",
+          "ru": "Мы страхуем всех, за исключением детей от шести до двенадцати лет."
+        },
+        {
+          "id": "training-connector-gap-c1-c2-02",
+          "de": "Die Regel gilt für alle, ausgenommen den Vorsitzenden.",
+          "ru": "Правило действует для всех, за исключением председателя."
+        }
+      ],
+      "connectorOptions": [
+        "außer",
+        "allein",
+        "geschweige denn",
+        "beziehungsweise",
+        "respektive",
+        "ansonsten"
+      ],
+      "extraWords": [
+        "aber",
+        "weil",
+        "deshalb",
+        "außer",
+        "allein",
+        "beziehungsweise"
+      ]
+    },
+    "außer": {
+      "sentences": [
+        {
+          "id": "konjunktionen-a-z-2-au-er-1-task",
+          "de": "Wir fahren ans Meer, außer es stürmt.",
+          "ru": "Мы поедем к морю, если только не будет шторма."
+        },
+        {
+          "id": "konjunktionen-a-z-2-au-er-2-task",
+          "de": "Ich nehme den Zug, außer du holst mich ab.",
+          "ru": "Я поеду поездом, если только ты не заедешь за мной."
+        },
+        {
+          "id": "konjunktionen-a-z-2-au-er-3-task",
+          "de": "Sie fährt mit dem Rad, außer wenn es schneit.",
+          "ru": "Она ездит на велосипеде, кроме тех дней, когда идёт снег."
+        },
+        {
+          "id": "konjunktionen-a-z-2-au-er-4-task",
+          "de": "Er hat nichts herausgefunden, außer dass sie abgereist ist.",
+          "ru": "Он ничего не узнал, кроме того что она уехала."
+        },
+        {
+          "id": "training-connector-gap-c1-c2-03",
+          "de": "Der Vertrag verlängert sich, außer eine Partei kündigt rechtzeitig.",
+          "ru": "Договор продлевается, если только одна из сторон не расторгнет его вовремя."
+        }
+      ],
+      "connectorOptions": [
+        "ausgenommen",
+        "allein",
+        "geschweige denn",
+        "beziehungsweise",
+        "respektive",
+        "ansonsten"
+      ],
+      "extraWords": [
+        "aber",
+        "weil",
+        "deshalb",
+        "ausgenommen",
+        "allein",
+        "beziehungsweise"
+      ]
+    },
+    "geschweige denn": {
+      "sentences": [
+        {
+          "id": "konjunktionen-a-z-2-geschweige-denn-1-task",
+          "de": "Ich habe keine Zeit, geschweige denn genug Energie.",
+          "ru": "У меня нет времени, не говоря уже о достаточном количестве энергии."
+        },
+        {
+          "id": "konjunktionen-a-z-2-geschweige-denn-2-task",
+          "de": "Er kann kaum lesen, geschweige denn lange Texte schreiben.",
+          "ru": "Он едва умеет читать, не говоря уже о написании длинных текстов."
+        },
+        {
+          "id": "konjunktionen-a-z-2-geschweige-denn-3-task",
+          "de": "Wir haben kein Auto, geschweige denn ein großes Haus.",
+          "ru": "У нас нет машины, не говоря уже о большом доме."
+        },
+        {
+          "id": "konjunktionen-a-z-2-geschweige-denn-4-task",
+          "de": "Sie versteht A1 noch nicht, geschweige denn B2.",
+          "ru": "Она еще не понимает A1, не говоря уже о B2."
+        },
+        {
+          "id": "training-connector-gap-c1-c2-04",
+          "de": "Ich habe keine Zeit für eine Pause, geschweige denn für Urlaub.",
+          "ru": "У меня нет времени на паузу, не говоря уже об отпуске."
+        },
+        {
+          "id": "007",
+          "de": "Er hatte kaum Zeit zum Frühstücken, geschweige denn zum Zeitunglesen.",
+          "ru": "У него едва хватило времени на завтрак, не говоря уже о чтении газеты."
+        }
+      ],
+      "connectorOptions": [
+        "allein",
+        "ausgenommen",
+        "außer",
+        "beziehungsweise",
+        "respektive",
+        "ansonsten"
+      ],
+      "extraWords": [
+        "allein",
+        "ausgenommen",
+        "außer",
+        "beziehungsweise",
+        "respektive",
+        "ansonsten"
+      ]
+    },
+    "beziehungsweise": {
+      "sentences": [
+        {
+          "id": "konjunktionen-a-z-2-beziehungsweise-1-task",
+          "de": "Ich wohne in Wien, beziehungsweise im Randgebiet von Wien.",
+          "ru": "Я живу в Вене, точнее на окраине Вены."
+        },
+        {
+          "id": "konjunktionen-a-z-2-beziehungsweise-2-task",
+          "de": "Die Kurse finden Montag, beziehungsweise Dienstag statt.",
+          "ru": "Курсы проходят в понедельник, соответственно во вторник."
+        },
+        {
+          "id": "konjunktionen-a-z-2-beziehungsweise-3-task",
+          "de": "Wir suchen eine Lehrerin beziehungsweise einen Lehrer.",
+          "ru": "Мы ищем преподавательницу, соответственно преподавателя."
+        },
+        {
+          "id": "konjunktionen-a-z-2-beziehungsweise-4-task",
+          "de": "Er arbeitet online, beziehungsweise im Homeoffice.",
+          "ru": "Он работает онлайн, точнее из дома."
+        }
+      ],
+      "connectorOptions": [
+        "allein",
+        "ausgenommen",
+        "außer",
+        "geschweige denn",
+        "respektive",
+        "indes"
+      ],
+      "extraWords": [
+        "allein",
+        "ausgenommen",
+        "außer",
+        "respektive",
+        "aber",
+        "denn"
+      ]
+    },
+    "respektive": {
+      "sentences": [
+        {
+          "id": "konjunktionen-a-z-2-respektive-1-task",
+          "de": "Ich wohne in Wien, respektive im Randgebiet von Wien.",
+          "ru": "Я живу в Вене, точнее на окраине Вены."
+        },
+        {
+          "id": "konjunktionen-a-z-2-respektive-2-task",
+          "de": "Die Kurse finden Montag, respektive Dienstag statt.",
+          "ru": "Курсы проходят в понедельник, соответственно во вторник."
+        },
+        {
+          "id": "konjunktionen-a-z-2-respektive-3-task",
+          "de": "Wir suchen eine Lehrerin respektive einen Lehrer.",
+          "ru": "Мы ищем преподавательницу, соответственно преподавателя."
+        },
+        {
+          "id": "konjunktionen-a-z-2-respektive-4-task",
+          "de": "Er arbeitet online, respektive im Homeoffice.",
+          "ru": "Он работает онлайн, точнее из дома."
+        }
+      ],
+      "connectorOptions": [
+        "allein",
+        "ausgenommen",
+        "außer",
+        "geschweige denn",
+        "beziehungsweise",
+        "indes"
+      ],
+      "extraWords": [
+        "allein",
+        "ausgenommen",
+        "außer",
+        "beziehungsweise",
+        "indes",
+        "indessen"
+      ]
+    },
+    "indes": {
+      "sentences": [
+        {
+          "id": "subjunktionen-weitere-indes-1-task",
+          "de": "Indes ich arbeitete, las er ein Buch.",
+          "ru": "Пока я работал, он читал книгу."
+        },
+        {
+          "id": "subjunktionen-weitere-indes-2-task",
+          "de": "Indes sie kochte, räumte er die Küche auf.",
+          "ru": "Пока она готовила, он убирал кухню."
+        },
+        {
+          "id": "subjunktionen-weitere-indes-3-task",
+          "de": "Indes sie den Brief schrieb, wartete er draußen.",
+          "ru": "Пока она писала письмо, он ждал снаружи."
+        },
+        {
+          "id": "subjunktionen-weitere-indes-4-task",
+          "de": "Indes der Zug stand, stiegen die Fahrgäste aus.",
+          "ru": "Пока поезд стоял, пассажиры выходили."
+        },
+        {
+          "id": "008",
+          "de": "Die Nachfrage steigt, die Preise bleiben indes stabil.",
+          "ru": "Спрос растёт, однако цены остаются стабильными."
+        }
+      ],
+      "connectorOptions": [
+        "indessen",
+        "statt",
+        "gleichwie",
+        "allein",
+        "ausgenommen",
+        "außer"
+      ],
+      "extraWords": [
+        "während",
+        "aber",
+        "weil",
+        "danach",
+        "indessen",
+        "statt"
+      ]
+    },
+    "indessen": {
+      "sentences": [
+        {
+          "id": "subjunktionen-weitere-indessen-1-task",
+          "de": "Indessen ich lernte, trank Maria Kaffee.",
+          "ru": "Пока я учился, Мария пила кофе."
+        },
+        {
+          "id": "subjunktionen-weitere-indessen-2-task",
+          "de": "Indessen die Kinder spielten, kochten die Eltern.",
+          "ru": "Пока дети играли, родители готовили."
+        },
+        {
+          "id": "subjunktionen-weitere-indessen-3-task",
+          "de": "Indessen ich die Antwort prüfte, las sie die Regel.",
+          "ru": "Пока я проверял ответ, она читала правило."
+        },
+        {
+          "id": "subjunktionen-weitere-indessen-4-task",
+          "de": "Indessen er sprach, machte ich Notizen.",
+          "ru": "Пока он говорил, я делал заметки."
+        }
+      ],
+      "connectorOptions": [
+        "indes",
+        "statt",
+        "gleichwie",
+        "allein",
+        "ausgenommen",
+        "außer"
+      ],
+      "extraWords": [
+        "während",
+        "aber",
+        "weil",
+        "denn",
+        "dass",
+        "indes"
+      ]
+    },
+    "statt": {
+      "sentences": [
+        {
+          "id": "subjunktionen-weitere-statt-1-task",
+          "de": "Statt dass sie wartete, ging sie nach Hause.",
+          "ru": "Вместо того чтобы ждать, она пошла домой."
+        },
+        {
+          "id": "subjunktionen-weitere-statt-2-task",
+          "de": "Statt zu schlafen, lernte er weiter.",
+          "ru": "Вместо того чтобы спать, он продолжил учиться."
+        },
+        {
+          "id": "subjunktionen-weitere-statt-3-task",
+          "de": "Statt dass wir den Bus nahmen, gingen wir zu Fuß.",
+          "ru": "Вместо того чтобы ехать на автобусе, мы пошли пешком."
+        },
+        {
+          "id": "subjunktionen-weitere-statt-4-task",
+          "de": "Statt Kaffee zu trinken, trinke ich Tee.",
+          "ru": "Вместо того чтобы пить кофе, я пью чай."
+        }
+      ],
+      "connectorOptions": [
+        "indes",
+        "indessen",
+        "gleichwie",
+        "allein",
+        "ausgenommen",
+        "außer"
+      ],
+      "extraWords": [
+        "indes",
+        "indessen",
+        "gleichwie",
+        "allein",
+        "ausgenommen",
+        "außer"
+      ]
+    },
+    "gleichwie": {
+      "sentences": [
+        {
+          "id": "subjunktionen-weitere-gleichwie-1-task",
+          "de": "Gleichwie früher bleibt diese Form selten.",
+          "ru": "Как и раньше, эта форма остается редкой."
+        },
+        {
+          "id": "subjunktionen-weitere-gleichwie-2-task",
+          "de": "Gleichwie im Nachschlagewerk zeigt das Beispiel die Regel.",
+          "ru": "Так же как в справочнике, пример показывает правило."
+        },
+        {
+          "id": "subjunktionen-weitere-gleichwie-3-task",
+          "de": "Gleichwie in alten Texten klingt das Wort gehoben.",
+          "ru": "Как и в старых текстах, слово звучит книжно."
+        },
+        {
+          "id": "subjunktionen-weitere-gleichwie-4-task",
+          "de": "Gleichwie im Beispiel steht das Verb am Ende.",
+          "ru": "Так же как в примере, глагол стоит в конце."
+        }
+      ],
+      "connectorOptions": [
+        "indes",
+        "indessen",
+        "statt",
+        "allein",
+        "ausgenommen",
+        "außer"
+      ],
+      "extraWords": [
+        "wie",
+        "als",
+        "aber",
+        "denn",
+        "weil",
+        "dass"
+      ]
+    },
+    "ansonsten": {
+      "sentences": [
+        {
+          "id": "training-connector-gap-c1-c2-01",
+          "de": "Speichern Sie die Datei, ansonsten gehen die Änderungen verloren.",
+          "ru": "Сохраните файл, иначе изменения пропадут."
+        }
+      ],
+      "connectorOptions": [
+        "ausgenommen",
+        "geschweige denn",
+        "je ... desto",
+        "außer",
+        "allein",
+        "beziehungsweise"
+      ],
+      "extraWords": [
+        "ausgenommen",
+        "außer",
+        "allein",
+        "beziehungsweise",
+        "respektive",
+        "indes"
+      ]
+    },
+    "je ... desto": {
+      "sentences": [
+        {
+          "id": "training-connector-gap-c1-c2-05",
+          "de": "Je genauer man hinsieht, desto mehr Details erkennt man.",
+          "ru": "Чем внимательнее смотришь, тем больше деталей замечаешь."
+        }
+      ],
+      "connectorOptions": [
+        "ausgenommen",
+        "geschweige denn",
+        "ansonsten",
+        "außer",
+        "allein",
+        "beziehungsweise"
+      ],
+      "extraWords": [
+        "ausgenommen",
+        "ansonsten",
+        "außer",
+        "allein",
+        "beziehungsweise",
+        "respektive"
+      ]
+    }
+  }
+}

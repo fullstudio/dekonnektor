@@ -1,0 +1,841 @@
+{
+  "version": 2,
+  "level": "A1-A2",
+  "connectors": {
+    "außer": {
+      "sentences": [
+        {
+          "id": "konjunktionen-grundwissen-ausser-1",
+          "de": "Wir gehen spazieren, außer es regnet.",
+          "ru": "Мы пойдем гулять, если только не будет дождя."
+        },
+        {
+          "id": "konjunktionen-grundwissen-ausser-2",
+          "de": "Alle kommen mit, außer Paul.",
+          "ru": "Все идут с нами, кроме Пауля."
+        },
+        {
+          "id": "konjunktionen-grundwissen-ausser-3",
+          "de": "Ich komme morgen, außer der Bus hat Verspätung.",
+          "ru": "Я приду завтра, если только автобус не опоздает."
+        },
+        {
+          "id": "konjunktionen-grundwissen-ausser-4",
+          "de": "Du bist immer höflich, außer wenn du Hunger hast.",
+          "ru": "Ты всегда вежлив, кроме когда ты голоден."
+        },
+        {
+          "id": "training-connector-gap-27",
+          "de": "Ich bringe Brot mit, außer du hast schon welches gekauft.",
+          "ru": "Я принесу хлеб, если только ты уже не купил."
+        }
+      ],
+      "connectorOptions": [
+        "weil",
+        "obwohl",
+        "denn",
+        "und",
+        "oder",
+        "aber"
+      ],
+      "extraWords": [
+        "weil",
+        "aber",
+        "denn",
+        "sondern",
+        "oder",
+        "deshalb"
+      ]
+    },
+    "aber": {
+      "sentences": [
+        {
+          "id": "konjunktionen-a-z-1-aber-1-task",
+          "de": "Ich habe wenig Zeit, aber ich helfe dir trotzdem.",
+          "ru": "У меня мало времени, но я все равно помогу тебе."
+        },
+        {
+          "id": "konjunktionen-a-z-1-aber-2-task",
+          "de": "Der Text ist schwer, aber ich verstehe die Idee.",
+          "ru": "Текст сложный, но я понимаю идею."
+        },
+        {
+          "id": "konjunktionen-a-z-1-aber-3-task",
+          "de": "Maria ist müde, aber sie lernt weiter.",
+          "ru": "Мария устала, но она продолжает учиться."
+        },
+        {
+          "id": "konjunktionen-a-z-1-aber-4-task",
+          "de": "Das Zimmer ist klein, aber es ist sehr gemütlich.",
+          "ru": "Комната маленькая, но она очень уютная."
+        },
+        {
+          "id": "training-connector-gap-18",
+          "de": "Das Zimmer ist klein, aber gemütlich.",
+          "ru": "Комната маленькая, но уютная."
+        },
+        {
+          "id": "002",
+          "de": "Das Zimmer ist klein, aber es hat einen Balkon.",
+          "ru": "Комната маленькая, но в ней есть балкон."
+        }
+      ],
+      "connectorOptions": [
+        "sondern",
+        "denn",
+        "deshalb",
+        "außer",
+        "und",
+        "oder"
+      ],
+      "extraWords": [
+        "oder",
+        "sondern",
+        "und",
+        "denn",
+        "deshalb",
+        "außer"
+      ]
+    },
+    "oder": {
+      "sentences": [
+        {
+          "id": "konjunktionen-a-z-1-oder-1-task",
+          "de": "Wir gehen ins Kino oder wir bleiben zu Hause.",
+          "ru": "Мы пойдем в кино или останемся дома."
+        },
+        {
+          "id": "konjunktionen-a-z-1-oder-2-task",
+          "de": "Möchtest du Tee oder Kaffee?",
+          "ru": "Ты хочешь чай или кофе?"
+        },
+        {
+          "id": "konjunktionen-a-z-1-oder-3-task",
+          "de": "Beeil dich, oder wir kommen zu spät.",
+          "ru": "Поторопись, или мы опоздаем."
+        },
+        {
+          "id": "konjunktionen-a-z-1-oder-4-task",
+          "de": "Anna ruft mich an oder sie schreibt mir eine Nachricht.",
+          "ru": "Анна позвонит мне или напишет сообщение."
+        },
+        {
+          "id": "training-connector-gap-19",
+          "de": "Fährst du mit dem Bus oder mit dem Zug?",
+          "ru": "Ты поедешь автобусом или поездом?"
+        },
+        {
+          "id": "001",
+          "de": "Möchtest du am Fenster oder am Gang sitzen?",
+          "ru": "Ты хочешь сидеть у окна или у прохода?"
+        }
+      ],
+      "connectorOptions": [
+        "und",
+        "aber",
+        "sondern",
+        "außer",
+        "denn",
+        "doch"
+      ],
+      "extraWords": [
+        "weil",
+        "deshalb",
+        "trotzdem",
+        "und",
+        "aber",
+        "sondern"
+      ]
+    },
+    "sondern": {
+      "sentences": [
+        {
+          "id": "konjunktionen-a-z-1-sondern-1-task",
+          "de": "Ich fahre nicht nach Berlin, sondern nach Hamburg.",
+          "ru": "Я еду не в Берлин, а в Гамбург."
+        },
+        {
+          "id": "konjunktionen-a-z-1-sondern-2-task",
+          "de": "Sie trinkt keinen Kaffee, sondern Tee.",
+          "ru": "Она пьет не кофе, а чай."
+        },
+        {
+          "id": "konjunktionen-a-z-1-sondern-3-task",
+          "de": "Wir lernen nicht heute, sondern morgen.",
+          "ru": "Мы учимся не сегодня, а завтра."
+        },
+        {
+          "id": "konjunktionen-a-z-1-sondern-4-task",
+          "de": "Er kauft kein Auto, sondern ein Fahrrad.",
+          "ru": "Он покупает не машину, а велосипед."
+        },
+        {
+          "id": "training-connector-gap-17",
+          "de": "Ich trinke keinen Kaffee, sondern Tee.",
+          "ru": "Я не пью кофе, а чай."
+        }
+      ],
+      "connectorOptions": [
+        "aber",
+        "oder",
+        "und",
+        "außer",
+        "denn",
+        "doch"
+      ],
+      "extraWords": [
+        "weil",
+        "deshalb",
+        "trotzdem",
+        "aber",
+        "oder",
+        "und"
+      ]
+    },
+    "und": {
+      "sentences": [
+        {
+          "id": "konjunktionen-a-z-1-und-1-task",
+          "de": "Ich lerne Deutsch und höre deutsche Podcasts.",
+          "ru": "Я учу немецкий и слушаю немецкие подкасты."
+        },
+        {
+          "id": "konjunktionen-a-z-1-und-2-task",
+          "de": "Maria trinkt Tee und Peter trinkt Kaffee.",
+          "ru": "Мария пьет чай, а Петер пьет кофе."
+        },
+        {
+          "id": "konjunktionen-a-z-1-und-3-task",
+          "de": "Wir kaufen Brot und Milch.",
+          "ru": "Мы покупаем хлеб и молоко."
+        },
+        {
+          "id": "konjunktionen-a-z-1-und-4-task",
+          "de": "Die Musik wurde lauter und lauter.",
+          "ru": "Музыка становилась все громче и громче."
+        },
+        {
+          "id": "training-connector-gap-20",
+          "de": "Maria lernt Deutsch und hört Podcasts.",
+          "ru": "Мария учит немецкий и слушает подкасты."
+        }
+      ],
+      "connectorOptions": [
+        "oder",
+        "aber",
+        "denn",
+        "außer",
+        "doch",
+        "sondern"
+      ],
+      "extraWords": [
+        "weil",
+        "deshalb",
+        "trotzdem",
+        "oder",
+        "aber",
+        "denn"
+      ]
+    },
+    "denn": {
+      "sentences": [
+        {
+          "id": "konjunktionen-a-z-1-denn-1-task",
+          "de": "Ich bleibe zu Hause, denn ich bin krank.",
+          "ru": "Я остаюсь дома, потому что я болен."
+        },
+        {
+          "id": "konjunktionen-a-z-1-denn-2-task",
+          "de": "Wir kommen später, denn der Bus hat Verspätung.",
+          "ru": "Мы придем позже, потому что автобус опаздывает."
+        },
+        {
+          "id": "konjunktionen-a-z-1-denn-3-task",
+          "de": "Maria nimmt den Bus, denn es regnet stark.",
+          "ru": "Мария едет на автобусе, потому что идет сильный дождь."
+        },
+        {
+          "id": "konjunktionen-a-z-1-denn-4-task",
+          "de": "Ich rufe dich an, denn ich habe eine Frage.",
+          "ru": "Я звоню тебе, потому что у меня есть вопрос."
+        },
+        {
+          "id": "training-connector-gap-02",
+          "de": "Wir öffnen das Fenster, denn es ist warm.",
+          "ru": "Мы открываем окно, ведь тепло."
+        }
+      ],
+      "connectorOptions": [
+        "weil",
+        "deshalb",
+        "obwohl",
+        "außer",
+        "und",
+        "oder"
+      ],
+      "extraWords": [
+        "aber",
+        "oder",
+        "sondern",
+        "weil",
+        "deshalb",
+        "obwohl"
+      ]
+    },
+    "doch": {
+      "sentences": [
+        {
+          "id": "konjunktionen-a-z-1-doch-1-task",
+          "de": "Ich habe wenig Zeit, doch ich helfe dir trotzdem.",
+          "ru": "У меня мало времени, но я все равно помогу тебе."
+        },
+        {
+          "id": "konjunktionen-a-z-1-doch-2-task",
+          "de": "Der Text ist schwer, doch ich verstehe die Idee.",
+          "ru": "Текст сложный, но я понимаю идею."
+        },
+        {
+          "id": "konjunktionen-a-z-1-doch-3-task",
+          "de": "Maria ist müde, doch sie lernt weiter.",
+          "ru": "Мария устала, но она продолжает учиться."
+        },
+        {
+          "id": "konjunktionen-a-z-1-doch-4-task",
+          "de": "Das Zimmer ist klein, doch es ist sehr gemütlich.",
+          "ru": "Комната маленькая, но она очень уютная."
+        }
+      ],
+      "connectorOptions": [
+        "außer",
+        "denn",
+        "und",
+        "oder",
+        "aber",
+        "sondern"
+      ],
+      "extraWords": [
+        "aber",
+        "oder",
+        "sondern",
+        "außer",
+        "denn",
+        "und"
+      ]
+    },
+    "weil": {
+      "sentences": [
+        {
+          "id": "training-connector-gap-01",
+          "de": "Ich trage einen Mantel, weil es kalt ist.",
+          "ru": "Я ношу пальто, потому что холодно."
+        }
+      ],
+      "connectorOptions": [
+        "denn",
+        "deshalb",
+        "trotzdem",
+        "obwohl",
+        "damit",
+        "sodass"
+      ],
+      "extraWords": [
+        "denn",
+        "deshalb",
+        "trotzdem",
+        "obwohl",
+        "damit",
+        "sodass"
+      ]
+    },
+    "deshalb": {
+      "sentences": [
+        {
+          "id": "training-connector-gap-03",
+          "de": "Der Bus hat Verspätung, deshalb warten wir.",
+          "ru": "Автобус опаздывает, поэтому мы ждем."
+        }
+      ],
+      "connectorOptions": [
+        "weil",
+        "denn",
+        "obwohl",
+        "trotzdem",
+        "damit",
+        "sodass"
+      ],
+      "extraWords": [
+        "weil",
+        "denn",
+        "obwohl",
+        "trotzdem",
+        "damit",
+        "sodass"
+      ]
+    },
+    "trotzdem": {
+      "sentences": [
+        {
+          "id": "training-connector-gap-04",
+          "de": "Es regnet, trotzdem gehen wir spazieren.",
+          "ru": "Идет дождь, несмотря на это мы гуляем."
+        }
+      ],
+      "connectorOptions": [
+        "obwohl",
+        "weil",
+        "damit",
+        "denn",
+        "deshalb",
+        "sodass"
+      ],
+      "extraWords": [
+        "obwohl",
+        "weil",
+        "damit",
+        "denn",
+        "deshalb",
+        "sodass"
+      ]
+    },
+    "damit": {
+      "sentences": [
+        {
+          "id": "training-connector-gap-06",
+          "de": "Ich lerne Deutsch, damit ich besser sprechen kann.",
+          "ru": "Я учу немецкий, чтобы лучше говорить."
+        }
+      ],
+      "connectorOptions": [
+        "weil",
+        "sodass",
+        "denn",
+        "deshalb",
+        "trotzdem",
+        "obwohl"
+      ],
+      "extraWords": [
+        "weil",
+        "sodass",
+        "denn",
+        "deshalb",
+        "trotzdem",
+        "obwohl"
+      ]
+    },
+    "sodass": {
+      "sentences": [
+        {
+          "id": "training-connector-gap-07",
+          "de": "Ich spreche langsam, sodass mich alle verstehen.",
+          "ru": "Я говорю медленно, так что все меня понимают."
+        }
+      ],
+      "connectorOptions": [
+        "damit",
+        "weil",
+        "obwohl",
+        "denn",
+        "deshalb",
+        "trotzdem"
+      ],
+      "extraWords": [
+        "damit",
+        "weil",
+        "obwohl",
+        "denn",
+        "deshalb",
+        "trotzdem"
+      ]
+    },
+    "als": {
+      "sentences": [
+        {
+          "id": "training-connector-gap-31",
+          "de": "Der Rhein ist länger als die Elbe.",
+          "ru": "Рейн длиннее Эльбы."
+        },
+        {
+          "id": "subjunktionen-inhalt-frage-als-1-task",
+          "de": "Als ich ein Kind war, spielte ich hier oft.",
+          "ru": "Когда я был ребенком, я часто играл здесь."
+        },
+        {
+          "id": "subjunktionen-inhalt-frage-als-2-task",
+          "de": "Als der Unterricht endete, ging ich nach Hause.",
+          "ru": "Когда урок закончился, я пошел домой."
+        },
+        {
+          "id": "subjunktionen-inhalt-frage-als-3-task",
+          "de": "Als der Kurs begann, war ich nervös.",
+          "ru": "Когда курс начался, я нервничал."
+        },
+        {
+          "id": "subjunktionen-inhalt-frage-als-4-task",
+          "de": "Als ich ankam, waren alle schon da.",
+          "ru": "Когда я приехал, все уже были там."
+        }
+      ],
+      "connectorOptions": [
+        "ob",
+        "weil",
+        "denn",
+        "deshalb",
+        "trotzdem",
+        "obwohl"
+      ],
+      "extraWords": [
+        "wenn",
+        "ob",
+        "dass",
+        "weil",
+        "denn",
+        "deshalb"
+      ]
+    },
+    "ob": {
+      "sentences": [
+        {
+          "id": "training-connector-gap-32",
+          "de": "Ich weiß nicht, ob er kommt.",
+          "ru": "Я не знаю, придет ли он."
+        },
+        {
+          "id": "subjunktionen-inhalt-frage-ob-1-task",
+          "de": "Ich weiß nicht, ob er heute kommt.",
+          "ru": "Я не знаю, придет ли он сегодня."
+        },
+        {
+          "id": "subjunktionen-inhalt-frage-ob-2-task",
+          "de": "Maria fragt, ob du Zeit hast.",
+          "ru": "Мария спрашивает, есть ли у тебя время."
+        },
+        {
+          "id": "subjunktionen-inhalt-frage-ob-3-task",
+          "de": "Ich möchte wissen, ob die Aufgabe richtig ist.",
+          "ru": "Я хочу знать, правильное ли задание."
+        },
+        {
+          "id": "subjunktionen-inhalt-frage-ob-4-task",
+          "de": "Er prüft, ob der Bus schon da ist.",
+          "ru": "Он проверяет, приехал ли уже автобус."
+        }
+      ],
+      "connectorOptions": [
+        "weil",
+        "dass",
+        "denn",
+        "deshalb",
+        "trotzdem",
+        "obwohl"
+      ],
+      "extraWords": [
+        "dass",
+        "wenn",
+        "denn",
+        "als",
+        "weil",
+        "deshalb"
+      ]
+    },
+    "dass": {
+      "sentences": [
+        {
+          "id": "training-connector-gap-33",
+          "de": "Ich weiß, dass er kommt.",
+          "ru": "Я знаю, что он придет."
+        },
+        {
+          "id": "subjunktionen-inhalt-frage-dass-1-task",
+          "de": "Ich weiß, dass du heute kommst.",
+          "ru": "Я знаю, что ты сегодня придешь."
+        },
+        {
+          "id": "subjunktionen-inhalt-frage-dass-2-task",
+          "de": "Es ist wichtig, dass man regelmäßig übt.",
+          "ru": "Важно, чтобы человек регулярно тренировался."
+        },
+        {
+          "id": "subjunktionen-inhalt-frage-dass-3-task",
+          "de": "Maria sagt, dass sie morgen Zeit hat.",
+          "ru": "Мария говорит, что у нее завтра есть время."
+        },
+        {
+          "id": "subjunktionen-inhalt-frage-dass-4-task",
+          "de": "Ich glaube, dass diese Regel nützlich ist.",
+          "ru": "Я думаю, что это правило полезное."
+        }
+      ],
+      "connectorOptions": [
+        "ob",
+        "weil",
+        "denn",
+        "deshalb",
+        "trotzdem",
+        "obwohl"
+      ],
+      "extraWords": [
+        "ob",
+        "als",
+        "weil",
+        "denn",
+        "deshalb",
+        "trotzdem"
+      ]
+    },
+    "da": {
+      "sentences": [
+        {
+          "id": "training-connector-gap-35",
+          "de": "Ich rufe später an, da ich keine Zeit habe.",
+          "ru": "Поскольку у меня нет времени, я звоню позже."
+        }
+      ],
+      "connectorOptions": [
+        "denn",
+        "deshalb",
+        "trotzdem",
+        "weil",
+        "obwohl",
+        "damit"
+      ],
+      "extraWords": [
+        "denn",
+        "deshalb",
+        "trotzdem",
+        "weil",
+        "obwohl",
+        "damit"
+      ]
+    },
+    "obwohl": {
+      "sentences": [
+        {
+          "id": "training-connector-gap-36",
+          "de": "Ich helfe dir, obwohl ich wenig Zeit habe.",
+          "ru": "Я помогу тебе, хотя у меня мало времени."
+        }
+      ],
+      "connectorOptions": [
+        "weil",
+        "damit",
+        "denn",
+        "deshalb",
+        "trotzdem",
+        "sodass"
+      ],
+      "extraWords": [
+        "weil",
+        "damit",
+        "denn",
+        "deshalb",
+        "trotzdem",
+        "sodass"
+      ]
+    },
+    "bevor": {
+      "sentences": [
+        {
+          "id": "subjunktionen-zeit-1-bevor-1-task",
+          "de": "Ich packe die Koffer, bevor ich in den Urlaub fahre.",
+          "ru": "Я собираю чемоданы, прежде чем я еду в отпуск."
+        },
+        {
+          "id": "subjunktionen-zeit-1-bevor-2-task",
+          "de": "Er räumt die Küche auf, bevor die Gäste kommen.",
+          "ru": "Он убирает кухню, прежде чем приходят гости."
+        },
+        {
+          "id": "subjunktionen-zeit-1-bevor-3-task",
+          "de": "Ich lese die Regel, bevor ich die Aufgabe mache.",
+          "ru": "Я читаю правило, прежде чем делаю задание."
+        },
+        {
+          "id": "subjunktionen-zeit-1-bevor-4-task",
+          "de": "Ruf mich an, bevor du gehst.",
+          "ru": "Позвони мне, прежде чем ты уйдешь."
+        }
+      ],
+      "connectorOptions": [
+        "ehe",
+        "bis",
+        "nachdem",
+        "sobald",
+        "außer",
+        "aber"
+      ],
+      "extraWords": [
+        "ehe",
+        "bis",
+        "nachdem",
+        "wenn",
+        "danach",
+        "weil"
+      ]
+    },
+    "ehe": {
+      "sentences": [
+        {
+          "id": "subjunktionen-zeit-1-ehe-1-task",
+          "de": "Ich packe die Koffer, ehe ich in den Urlaub fahre.",
+          "ru": "Я собираю чемоданы, прежде чем я еду в отпуск."
+        },
+        {
+          "id": "subjunktionen-zeit-1-ehe-2-task",
+          "de": "Er räumt die Küche auf, ehe die Gäste kommen.",
+          "ru": "Он убирает кухню, прежде чем приходят гости."
+        },
+        {
+          "id": "subjunktionen-zeit-1-ehe-3-task",
+          "de": "Ehe du antwortest, denk ruhig nach.",
+          "ru": "Прежде чем ты ответишь, подумай спокойно."
+        },
+        {
+          "id": "subjunktionen-zeit-1-ehe-4-task",
+          "de": "Ich prüfe die Antwort, ehe ich sie schicke.",
+          "ru": "Я проверяю ответ, прежде чем отправлю его."
+        }
+      ],
+      "connectorOptions": [
+        "bevor",
+        "bis",
+        "nachdem",
+        "sobald",
+        "außer",
+        "aber"
+      ],
+      "extraWords": [
+        "bevor",
+        "bis",
+        "nachdem",
+        "wenn",
+        "danach",
+        "weil"
+      ]
+    },
+    "bis": {
+      "sentences": [
+        {
+          "id": "subjunktionen-zeit-1-bis-1-task",
+          "de": "Wir warten hier, bis der Bus kommt.",
+          "ru": "Мы ждем здесь, пока не приедет автобус."
+        },
+        {
+          "id": "subjunktionen-zeit-1-bis-2-task",
+          "de": "Ich bleibe zu Hause, bis ich gesund bin.",
+          "ru": "Я остаюсь дома, пока не выздоровею."
+        },
+        {
+          "id": "subjunktionen-zeit-1-bis-3-task",
+          "de": "Du lernst, bis die Aufgabe fertig ist.",
+          "ru": "Ты учишься, пока задание не будет готово."
+        },
+        {
+          "id": "subjunktionen-zeit-1-bis-4-task",
+          "de": "Wir üben, bis wir sicher sprechen.",
+          "ru": "Мы тренируемся, пока не будем говорить уверенно."
+        }
+      ],
+      "connectorOptions": [
+        "bevor",
+        "ehe",
+        "nachdem",
+        "sobald",
+        "außer",
+        "aber"
+      ],
+      "extraWords": [
+        "bevor",
+        "ehe",
+        "nachdem",
+        "sobald",
+        "außer",
+        "aber"
+      ]
+    },
+    "nachdem": {
+      "sentences": [
+        {
+          "id": "subjunktionen-zeit-1-nachdem-1-task",
+          "de": "Nachdem der Kurs beendet war, ging er nach Hause.",
+          "ru": "После того как курс закончился, он пошел домой."
+        },
+        {
+          "id": "subjunktionen-zeit-1-nachdem-2-task",
+          "de": "Nachdem ich gegessen hatte, lernte ich weiter.",
+          "ru": "После того как я поел, я продолжил учиться."
+        },
+        {
+          "id": "subjunktionen-zeit-1-nachdem-3-task",
+          "de": "Nachdem sie die Regel gelesen hatte, machte sie Übungen.",
+          "ru": "После того как она прочитала правило, она делала упражнения."
+        },
+        {
+          "id": "subjunktionen-zeit-1-nachdem-4-task",
+          "de": "Nachdem wir angekommen waren, rief ich dich an.",
+          "ru": "После того как мы приехали, я позвонил тебе."
+        }
+      ],
+      "connectorOptions": [
+        "bevor",
+        "ehe",
+        "bis",
+        "sobald",
+        "außer",
+        "aber"
+      ],
+      "extraWords": [
+        "bevor",
+        "ehe",
+        "bis",
+        "sobald",
+        "außer",
+        "aber"
+      ]
+    },
+    "sobald": {
+      "sentences": [
+        {
+          "id": "subjunktionen-zeit-1-sobald-1-task",
+          "de": "Ich rufe dich an, sobald ich fertig bin.",
+          "ru": "Я позвоню тебе, как только буду готов."
+        },
+        {
+          "id": "subjunktionen-zeit-1-sobald-2-task",
+          "de": "Sobald der Bus kommt, steigen wir ein.",
+          "ru": "Как только автобус приедет, мы сядем."
+        },
+        {
+          "id": "subjunktionen-zeit-1-sobald-3-task",
+          "de": "Ich helfe dir, sobald ich Zeit habe.",
+          "ru": "Я помогу тебе, как только у меня будет время."
+        },
+        {
+          "id": "subjunktionen-zeit-1-sobald-4-task",
+          "de": "Sobald sie uns sah, winkte sie.",
+          "ru": "Как только она нас увидела, она помахала."
+        },
+        {
+          "id": "003",
+          "de": "Ich rufe dich an, sobald der Zug ankommt.",
+          "ru": "Я позвоню тебе, как только прибудет поезд."
+        }
+      ],
+      "connectorOptions": [
+        "bevor",
+        "ehe",
+        "bis",
+        "nachdem",
+        "außer",
+        "aber"
+      ],
+      "extraWords": [
+        "bevor",
+        "ehe",
+        "bis",
+        "wenn",
+        "danach",
+        "weil"
+      ]
+    }
+  }
+}
