@@ -1,0 +1,5295 @@
+{
+ "version": 4,
+ "date": "2026-12-29",
+ "language": "uk",
+ "levels": {
+  "A1-A2": {
+   "außer": {
+    "connectorOptions": [
+     "aber",
+     "oder",
+     "sondern",
+     "denn",
+     "und",
+     "weil",
+     "damit",
+     "obwohl",
+     "sodass",
+     "bevor"
+    ],
+    "extraWords": [
+     "aber",
+     "oder",
+     "sondern",
+     "denn",
+     "und",
+     "allein",
+     "beziehungsweise",
+     "weil",
+     "damit",
+     "obwohl"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-grundwissen-ausser-1",
+      "de": "Wir gehen spazieren, außer es regnet.",
+      "text": "Ми підемо гуляти, хіба що піде дощ."
+     },
+     {
+      "id": "konjunktionen-grundwissen-ausser-2",
+      "de": "Alle kommen mit, außer Paul.",
+      "text": "Усі йдуть з нами, крім Пауля."
+     },
+     {
+      "id": "konjunktionen-grundwissen-ausser-3",
+      "de": "Ich komme morgen, außer der Bus hat Verspätung.",
+      "text": "Я прийду завтра, хіба що автобус запізниться."
+     },
+     {
+      "id": "konjunktionen-grundwissen-ausser-4",
+      "de": "Du bist immer höflich, außer wenn du Hunger hast.",
+      "text": "Ти завжди ввічливий, крім тих випадків, коли ти голодний."
+     },
+     {
+      "id": "training-connector-gap-27",
+      "de": "Ich bringe Brot mit, außer du hast schon welches gekauft.",
+      "text": "Я принесу хліб, хіба що ти вже купив."
+     },
+     {
+      "id": "v3-a1-a2-01",
+      "de": "Alle Läden sind zu, außer der Bäckerei am Bahnhof.",
+      "text": "Усі магазини зачинені, крім пекарні на вокзалі."
+     }
+    ]
+   },
+   "aber": {
+    "connectorOptions": [
+     "sondern",
+     "oder",
+     "denn",
+     "und",
+     "außer",
+     "damit",
+     "obwohl",
+     "sodass",
+     "bevor",
+     "nachdem"
+    ],
+    "extraWords": [
+     "sondern",
+     "oder",
+     "denn",
+     "und",
+     "außer",
+     "ausgenommen",
+     "beziehungsweise",
+     "damit",
+     "obwohl",
+     "wenn"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-1-aber-1-task",
+      "de": "Ich habe wenig Zeit, aber ich helfe dir trotzdem.",
+      "text": "У мене мало часу, але я все одно тобі допоможу."
+     },
+     {
+      "id": "konjunktionen-a-z-1-aber-2-task",
+      "de": "Der Text ist schwer, aber ich verstehe die Idee.",
+      "text": "Текст складний, але я розумію основну думку."
+     },
+     {
+      "id": "konjunktionen-a-z-1-aber-3-task",
+      "de": "Maria ist müde, aber sie lernt weiter.",
+      "text": "Марія втомлена, але вона вчиться далі."
+     },
+     {
+      "id": "konjunktionen-a-z-1-aber-4-task",
+      "de": "Das Zimmer ist klein, aber es ist sehr gemütlich.",
+      "text": "Кімната маленька, але вона дуже затишна."
+     },
+     {
+      "id": "training-connector-gap-18",
+      "de": "Das Zimmer ist klein, aber gemütlich.",
+      "text": "Кімната маленька, але затишна."
+     },
+     {
+      "id": "002",
+      "de": "Das Zimmer ist klein, aber es hat einen Balkon.",
+      "text": "Кімната маленька, але в ній є балкон."
+     },
+     {
+      "id": "v3-a1-a2-02",
+      "de": "Der Pullover ist schön, aber er ist mir zu groß.",
+      "text": "Светр гарний, але він мені завеликий."
+     }
+    ]
+   },
+   "oder": {
+    "connectorOptions": [
+     "sondern",
+     "denn",
+     "und",
+     "außer",
+     "aber",
+     "obwohl",
+     "sodass",
+     "bevor",
+     "nachdem",
+     "ob"
+    ],
+    "extraWords": [
+     "sondern",
+     "denn",
+     "und",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "aber",
+     "obwohl",
+     "wenn",
+     "während"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-1-oder-1-task",
+      "de": "Wir gehen ins Kino oder wir bleiben zu Hause.",
+      "text": "Ми підемо в кіно або залишимося вдома."
+     },
+     {
+      "id": "konjunktionen-a-z-1-oder-2-task",
+      "de": "Möchtest du Tee oder Kaffee?",
+      "text": "Ти хочеш чаю чи кави?"
+     },
+     {
+      "id": "konjunktionen-a-z-1-oder-3-task",
+      "de": "Beeil dich, oder wir kommen zu spät.",
+      "text": "Поквапся, або ми запізнимося."
+     },
+     {
+      "id": "konjunktionen-a-z-1-oder-4-task",
+      "de": "Anna ruft mich an oder sie schreibt mir eine Nachricht.",
+      "text": "Анна зателефонує мені або напише повідомлення."
+     },
+     {
+      "id": "training-connector-gap-19",
+      "de": "Fährst du mit dem Bus oder mit dem Zug?",
+      "text": "Ти їдеш автобусом чи поїздом?"
+     },
+     {
+      "id": "001",
+      "de": "Möchtest du am Fenster oder am Gang sitzen?",
+      "text": "Ти хочеш сидіти біля вікна чи біля проходу?"
+     },
+     {
+      "id": "v3-a1-a2-03",
+      "de": "Kochen wir heute selbst oder bestellen wir eine Pizza?",
+      "text": "Ми сьогодні готуємо самі чи замовляємо піцу?"
+     }
+    ]
+   },
+   "sondern": {
+    "connectorOptions": [
+     "aber",
+     "oder",
+     "denn",
+     "und",
+     "außer",
+     "sodass",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass"
+    ],
+    "extraWords": [
+     "aber",
+     "oder",
+     "denn",
+     "und",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "beziehungsweise",
+     "wenn",
+     "während"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-1-sondern-1-task",
+      "de": "Ich fahre nicht nach Berlin, sondern nach Hamburg.",
+      "text": "Я їду не до Берліна, а до Гамбурга."
+     },
+     {
+      "id": "konjunktionen-a-z-1-sondern-2-task",
+      "de": "Sie trinkt keinen Kaffee, sondern Tee.",
+      "text": "Вона п'є не каву, а чай."
+     },
+     {
+      "id": "konjunktionen-a-z-1-sondern-3-task",
+      "de": "Wir lernen nicht heute, sondern morgen.",
+      "text": "Ми вчимося не сьогодні, а завтра."
+     },
+     {
+      "id": "konjunktionen-a-z-1-sondern-4-task",
+      "de": "Er kauft kein Auto, sondern ein Fahrrad.",
+      "text": "Він купує не автомобіль, а велосипед."
+     },
+     {
+      "id": "training-connector-gap-17",
+      "de": "Ich trinke keinen Kaffee, sondern Tee.",
+      "text": "Я п'ю не каву, а чай."
+     },
+     {
+      "id": "v3-a1-a2-04",
+      "de": "Der Termin ist nicht am Montag, sondern am Mittwoch.",
+      "text": "Зустріч не в понеділок, а в середу."
+     }
+    ]
+   },
+   "und": {
+    "connectorOptions": [
+     "außer",
+     "aber",
+     "oder",
+     "sondern",
+     "denn",
+     "sodass",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass"
+    ],
+    "extraWords": [
+     "außer",
+     "allein",
+     "ausgenommen",
+     "aber",
+     "oder",
+     "sondern",
+     "denn",
+     "während",
+     "sodass",
+     "indem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-1-und-1-task",
+      "de": "Ich lerne Deutsch und höre deutsche Podcasts.",
+      "text": "Я вчу німецьку і слухаю німецькі подкасти."
+     },
+     {
+      "id": "konjunktionen-a-z-1-und-2-task",
+      "de": "Maria trinkt Tee und Peter trinkt Kaffee.",
+      "text": "Марія п'є чай, і Петер п'є каву."
+     },
+     {
+      "id": "konjunktionen-a-z-1-und-3-task",
+      "de": "Wir kaufen Brot und Milch.",
+      "text": "Ми купуємо хліб і молоко."
+     },
+     {
+      "id": "konjunktionen-a-z-1-und-4-task",
+      "de": "Der Sturm wurde stärker und stärker.",
+      "text": "Буря ставала сильнішою і сильнішою."
+     },
+     {
+      "id": "training-connector-gap-20",
+      "de": "Maria lernt Deutsch und hört Podcasts.",
+      "text": "Марія вчить німецьку і слухає подкасти."
+     },
+     {
+      "id": "v3-a1-a2-05",
+      "de": "Meine Schwester studiert in Graz und arbeitet am Wochenende.",
+      "text": "Моя сестра навчається у Граці і працює на вихідних."
+     }
+    ]
+   },
+   "denn": {
+    "connectorOptions": [
+     "weil",
+     "deshalb",
+     "außer",
+     "aber",
+     "oder",
+     "sondern",
+     "und",
+     "sodass",
+     "bevor",
+     "nachdem"
+    ],
+    "extraWords": [
+     "weil",
+     "deshalb",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "beziehungsweise",
+     "aber",
+     "oder",
+     "sondern",
+     "und"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-1-denn-1-task",
+      "de": "Ich bleibe zu Hause, denn ich bin krank.",
+      "text": "Я залишаюся вдома, бо я хворий."
+     },
+     {
+      "id": "konjunktionen-a-z-1-denn-2-task",
+      "de": "Wir kommen später, denn der Bus hat Verspätung.",
+      "text": "Ми приїдемо пізніше, бо автобус запізнюється."
+     },
+     {
+      "id": "konjunktionen-a-z-1-denn-3-task",
+      "de": "Maria nimmt den Bus, denn es regnet stark.",
+      "text": "Марія їде автобусом, бо йде сильний дощ."
+     },
+     {
+      "id": "konjunktionen-a-z-1-denn-4-task",
+      "de": "Ich rufe dich an, denn ich habe eine Frage.",
+      "text": "Я телефоную тобі, бо в мене є запитання."
+     },
+     {
+      "id": "training-connector-gap-02",
+      "de": "Wir öffnen das Fenster, denn es ist warm.",
+      "text": "Ми відчиняємо вікно, бо тепло."
+     },
+     {
+      "id": "v3-a1-a2-06",
+      "de": "Ich nehme den Regenschirm mit, denn am Abend soll es regnen.",
+      "text": "Я беру парасольку, бо ввечері обіцяють дощ."
+     }
+    ]
+   },
+   "doch": {
+    "connectorOptions": [
+     "oder",
+     "sondern",
+     "denn",
+     "und",
+     "außer",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis"
+    ],
+    "extraWords": [
+     "ausgenommen",
+     "beziehungsweise",
+     "oder",
+     "sondern",
+     "denn",
+     "und",
+     "außer",
+     "indem",
+     "bevor",
+     "nachdem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-1-doch-1-task",
+      "de": "Ich habe wenig Zeit, doch ich helfe dir trotzdem.",
+      "text": "У мене мало часу, проте я все одно тобі допоможу."
+     },
+     {
+      "id": "konjunktionen-a-z-1-doch-2-task",
+      "de": "Der Text ist schwer, doch ich verstehe die Idee.",
+      "text": "Текст складний, проте я розумію основну думку."
+     },
+     {
+      "id": "konjunktionen-a-z-1-doch-3-task",
+      "de": "Maria ist müde, doch sie lernt weiter.",
+      "text": "Марія втомлена, проте вона вчиться далі."
+     },
+     {
+      "id": "konjunktionen-a-z-1-doch-4-task",
+      "de": "Das Zimmer ist klein, doch es ist sehr gemütlich.",
+      "text": "Кімната маленька, проте вона дуже затишна."
+     },
+     {
+      "id": "v3-a1-a2-07",
+      "de": "Er sucht seit Wochen eine Wohnung, doch er findet nichts.",
+      "text": "Він уже кілька тижнів шукає квартиру, проте нічого не знаходить."
+     }
+    ]
+   },
+   "weil": {
+    "connectorOptions": [
+     "denn",
+     "deshalb",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "sobald",
+     "als",
+     "damit"
+    ],
+    "extraWords": [
+     "denn",
+     "deshalb",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-01",
+      "de": "Ich trage einen Mantel, weil es kalt ist.",
+      "text": "Я ношу пальто, тому що холодно."
+     },
+     {
+      "id": "v3-a1-a2-08",
+      "de": "Das Baby weint, weil es Hunger hat.",
+      "text": "Немовля плаче, тому що воно голодне."
+     }
+    ]
+   },
+   "deshalb": {
+    "connectorOptions": [
+     "weil",
+     "trotzdem",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "sobald",
+     "als",
+     "damit",
+     "obwohl"
+    ],
+    "extraWords": [
+     "weil",
+     "trotzdem",
+     "dafür",
+     "ansonsten",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-03",
+      "de": "Der Bus hat Verspätung, deshalb warten wir.",
+      "text": "Автобус запізнюється, тому ми чекаємо."
+     },
+     {
+      "id": "v3-a1-a2-09",
+      "de": "Der Akku ist leer, deshalb suche ich ein Ladegerät.",
+      "text": "Акумулятор розряджений, тому я шукаю зарядний пристрій."
+     }
+    ]
+   },
+   "trotzdem": {
+    "connectorOptions": [
+     "obwohl",
+     "deshalb",
+     "ob",
+     "dass",
+     "bis",
+     "sobald",
+     "als",
+     "weil",
+     "damit",
+     "sodass"
+    ],
+    "extraWords": [
+     "obwohl",
+     "deshalb",
+     "ansonsten",
+     "also",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-04",
+      "de": "Es regnet, trotzdem gehen wir spazieren.",
+      "text": "Іде дощ, а ми все одно йдемо гуляти."
+     },
+     {
+      "id": "v3-a1-a2-10",
+      "de": "Die Suppe ist noch heiß, trotzdem isst er sie schon.",
+      "text": "Суп ще гарячий, а він усе одно вже їсть його."
+     }
+    ]
+   },
+   "damit": {
+    "connectorOptions": [
+     "weil",
+     "deshalb",
+     "dass",
+     "bis",
+     "sobald",
+     "als",
+     "obwohl",
+     "bevor",
+     "nachdem",
+     "ob"
+    ],
+    "extraWords": [
+     "weil",
+     "deshalb",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt",
+     "obwohl",
+     "wenn"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-06",
+      "de": "Ich lerne Deutsch, damit ich besser sprechen kann.",
+      "text": "Я вчу німецьку, щоб краще говорити."
+     },
+     {
+      "id": "v3-a1-a2-11",
+      "de": "Ich stelle den Wecker, damit ich nicht verschlafe.",
+      "text": "Я ставлю будильник, щоб не проспати."
+     }
+    ]
+   },
+   "sodass": {
+    "connectorOptions": [
+     "deshalb",
+     "weil",
+     "bis",
+     "sobald",
+     "als",
+     "obwohl",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass"
+    ],
+    "extraWords": [
+     "deshalb",
+     "weil",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt",
+     "obwohl",
+     "wenn",
+     "während"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-07",
+      "de": "Ich spreche langsam, sodass mich alle verstehen.",
+      "text": "Я говорю повільно, тож мене всі розуміють."
+     },
+     {
+      "id": "v3-a1-a2-12",
+      "de": "Der Zug fiel aus, sodass wir ein Taxi nahmen.",
+      "text": "Поїзд скасували, тож ми взяли таксі."
+     }
+    ]
+   },
+   "als": {
+    "connectorOptions": [
+     "weil",
+     "damit",
+     "obwohl",
+     "sodass",
+     "bevor",
+     "ob",
+     "dass",
+     "bis",
+     "denn",
+     "und"
+    ],
+    "extraWords": [
+     "wohingegen",
+     "statt",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-31",
+      "de": "Der Rhein ist länger als die Elbe.",
+      "text": "Рейн довший за Ельбу."
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-als-1-task",
+      "de": "Als ich ein Kind war, spielte ich hier oft.",
+      "text": "Коли я був дитиною, я часто тут грався."
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-als-2-task",
+      "de": "Als der Unterricht endete, ging ich nach Hause.",
+      "text": "Коли урок закінчився, я пішов додому."
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-als-3-task",
+      "de": "Als der Kurs begann, war ich nervös.",
+      "text": "Коли курс почався, я нервував."
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-als-4-task",
+      "de": "Als ich ankam, waren alle schon da.",
+      "text": "Коли я прибув, усі вже були там."
+     },
+     {
+      "id": "v3-a1-a2-13",
+      "de": "Als es klingelte, stand ich unter der Dusche.",
+      "text": "Коли подзвонили у двері, я стояв під душем."
+     }
+    ]
+   },
+   "ob": {
+    "connectorOptions": [
+     "dass",
+     "sobald",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "sodass",
+     "bevor",
+     "nachdem",
+     "bis"
+    ],
+    "extraWords": [
+     "dass",
+     "sobald",
+     "als",
+     "statt",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-32",
+      "de": "Ich weiß nicht, ob er kommt.",
+      "text": "Я не знаю, чи він прийде."
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-ob-1-task",
+      "de": "Ich weiß nicht, ob er heute kommt.",
+      "text": "Я не знаю, чи він прийде сьогодні."
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-ob-2-task",
+      "de": "Maria fragt, ob du Zeit hast.",
+      "text": "Марія питає, чи маєш ти час."
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-ob-3-task",
+      "de": "Ich möchte wissen, ob die Aufgabe richtig ist.",
+      "text": "Я хочу знати, чи правильно виконано завдання."
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-ob-4-task",
+      "de": "Er prüft, ob der Bus schon da ist.",
+      "text": "Він перевіряє, чи автобус уже приїхав."
+     },
+     {
+      "id": "v3-a1-a2-14",
+      "de": "Kannst du nachsehen, ob die Tür abgeschlossen ist?",
+      "text": "Можеш подивитися, чи замкнені двері?"
+     }
+    ]
+   },
+   "dass": {
+    "connectorOptions": [
+     "ob",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "sodass",
+     "bevor",
+     "nachdem",
+     "bis",
+     "sobald"
+    ],
+    "extraWords": [
+     "ob",
+     "als",
+     "statt",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-33",
+      "de": "Ich weiß, dass er kommt.",
+      "text": "Я знаю, що він прийде."
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-dass-1-task",
+      "de": "Ich weiß, dass du heute kommst.",
+      "text": "Я знаю, що ти прийдеш сьогодні."
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-dass-2-task",
+      "de": "Es ist wichtig, dass man regelmäßig übt.",
+      "text": "Важливо, щоб людина регулярно вправлялася."
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-dass-3-task",
+      "de": "Maria sagt, dass sie morgen Zeit hat.",
+      "text": "Марія каже, що завтра вона має час."
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-dass-4-task",
+      "de": "Ich glaube, dass diese Regel nützlich ist.",
+      "text": "Я вважаю, що це правило корисне."
+     },
+     {
+      "id": "v3-a1-a2-15",
+      "de": "Ich hoffe, dass dir das Geschenk gefällt.",
+      "text": "Сподіваюся, що подарунок тобі сподобається."
+     }
+    ]
+   },
+   "da": {
+    "connectorOptions": [
+     "denn",
+     "deshalb",
+     "damit",
+     "obwohl",
+     "sodass",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis"
+    ],
+    "extraWords": [
+     "denn",
+     "deshalb",
+     "statt",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-35",
+      "de": "Ich rufe später an, da ich keine Zeit habe.",
+      "text": "Я зателефоную пізніше, оскільки не маю часу."
+     },
+     {
+      "id": "v3-a1-a2-16",
+      "de": "Da der Laden schon geschlossen war, gingen wir wieder nach Hause.",
+      "text": "Оскільки магазин був уже зачинений, ми повернулися додому."
+     }
+    ]
+   },
+   "obwohl": {
+    "connectorOptions": [
+     "trotzdem",
+     "weil",
+     "damit",
+     "sodass",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "sobald"
+    ],
+    "extraWords": [
+     "trotzdem",
+     "weil",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-36",
+      "de": "Ich helfe dir, obwohl ich wenig Zeit habe.",
+      "text": "Я допоможу тобі, хоча в мене мало часу."
+     },
+     {
+      "id": "v3-a1-a2-17",
+      "de": "Obwohl das Wasser kalt ist, schwimmen die Kinder im See.",
+      "text": "Хоча вода холодна, діти плавають в озері."
+     }
+    ]
+   },
+   "bevor": {
+    "connectorOptions": [
+     "nachdem",
+     "damit",
+     "obwohl",
+     "sodass",
+     "ob",
+     "dass",
+     "sobald",
+     "als",
+     "weil",
+     "aber"
+    ],
+    "extraWords": [
+     "davor",
+     "nachdem",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "ob",
+     "dass"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-1-bevor-1-task",
+      "de": "Ich lese den Vertrag genau, bevor ich ihn unterschreibe.",
+      "text": "Я уважно читаю договір, перш ніж підписати його."
+     },
+     {
+      "id": "subjunktionen-zeit-1-bevor-2-task",
+      "de": "Er räumt die Küche auf, bevor die Gäste kommen.",
+      "text": "Він прибирає кухню, перш ніж прийдуть гості."
+     },
+     {
+      "id": "subjunktionen-zeit-1-bevor-3-task",
+      "de": "Ich lese die Regel, bevor ich die Aufgabe mache.",
+      "text": "Я читаю правило, перш ніж виконувати завдання."
+     },
+     {
+      "id": "subjunktionen-zeit-1-bevor-4-task",
+      "de": "Ruf mich an, bevor du gehst.",
+      "text": "Зателефонуй мені, перш ніж підеш."
+     },
+     {
+      "id": "v3-a1-a2-18",
+      "de": "Bevor wir losfahren, prüfe ich die Reifen.",
+      "text": "Перш ніж ми вирушимо, я перевірю шини."
+     }
+    ]
+   },
+   "ehe": {
+    "connectorOptions": [
+     "obwohl",
+     "sodass",
+     "nachdem",
+     "ob",
+     "dass",
+     "sobald",
+     "als",
+     "weil",
+     "damit",
+     "aber"
+    ],
+    "extraWords": [
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "nachdem",
+     "ob",
+     "dass",
+     "wohingegen",
+     "sobald"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-1-ehe-1-task",
+      "de": "Ich spüle das Geschirr, ehe die Gäste kommen.",
+      "text": "Я мию посуд, перш ніж прийдуть гості."
+     },
+     {
+      "id": "subjunktionen-zeit-1-ehe-2-task",
+      "de": "Er räumt die Küche auf, ehe die Gäste kommen.",
+      "text": "Він прибирає кухню, поки не прийшли гості."
+     },
+     {
+      "id": "subjunktionen-zeit-1-ehe-3-task",
+      "de": "Ehe du antwortest, denk ruhig nach.",
+      "text": "Перш ніж відповісти, спокійно подумай."
+     },
+     {
+      "id": "subjunktionen-zeit-1-ehe-4-task",
+      "de": "Ich prüfe die Antwort, ehe ich sie schicke.",
+      "text": "Я перевіряю відповідь, перш ніж надіслати її."
+     },
+     {
+      "id": "v3-a1-a2-19",
+      "de": "Mach das Fenster zu, ehe es regnet.",
+      "text": "Зачини вікно, поки не пішов дощ."
+     }
+    ]
+   },
+   "bis": {
+    "connectorOptions": [
+     "sodass",
+     "nachdem",
+     "ob",
+     "dass",
+     "sobald",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "oder"
+    ],
+    "extraWords": [
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "nachdem",
+     "ob",
+     "dass",
+     "wohingegen",
+     "sobald",
+     "als"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-1-bis-1-task",
+      "de": "Wir warten hier, bis der Bus kommt.",
+      "text": "Ми чекаємо тут, доки не приїде автобус."
+     },
+     {
+      "id": "subjunktionen-zeit-1-bis-2-task",
+      "de": "Ich bleibe zu Hause, bis ich gesund bin.",
+      "text": "Я залишаюся вдома, доки не одужаю."
+     },
+     {
+      "id": "subjunktionen-zeit-1-bis-3-task",
+      "de": "Du lernst, bis die Aufgabe fertig ist.",
+      "text": "Ти вчишся, доки завдання не буде готове."
+     },
+     {
+      "id": "subjunktionen-zeit-1-bis-4-task",
+      "de": "Wir üben, bis wir sicher sprechen.",
+      "text": "Ми тренуємося, доки не заговоримо впевнено."
+     },
+     {
+      "id": "v3-a1-a2-20",
+      "de": "Das Baby schläft, bis der Hund bellt.",
+      "text": "Немовля спить, доки не загавкає собака."
+     }
+    ]
+   },
+   "nachdem": {
+    "connectorOptions": [
+     "bevor",
+     "sodass",
+     "ob",
+     "dass",
+     "bis",
+     "weil",
+     "damit",
+     "obwohl",
+     "sondern",
+     "denn"
+    ],
+    "extraWords": [
+     "danach",
+     "bevor",
+     "während",
+     "sodass",
+     "indem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "statt"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-1-nachdem-1-task",
+      "de": "Nachdem der Kurs beendet war, ging sie nach Hause.",
+      "text": "Після того як курс закінчився, вона пішла додому."
+     },
+     {
+      "id": "subjunktionen-zeit-1-nachdem-2-task",
+      "de": "Nachdem ich gegessen hatte, lernte ich weiter.",
+      "text": "Після того як я поїв, я вчився далі."
+     },
+     {
+      "id": "subjunktionen-zeit-1-nachdem-3-task",
+      "de": "Nachdem sie die Regel gelesen hatte, machte sie Übungen.",
+      "text": "Після того як вона прочитала правило, вона зробила вправи."
+     },
+     {
+      "id": "subjunktionen-zeit-1-nachdem-4-task",
+      "de": "Nachdem wir angekommen waren, rief ich dich an.",
+      "text": "Після того як ми прибули, я зателефонував тобі."
+     },
+     {
+      "id": "v3-a1-a2-21",
+      "de": "Nachdem wir gefrühstückt hatten, machten wir einen Ausflug.",
+      "text": "Після того як ми поснідали, ми поїхали на прогулянку."
+     }
+    ]
+   },
+   "sobald": {
+    "connectorOptions": [
+     "sodass",
+     "bevor",
+     "ob",
+     "dass",
+     "bis",
+     "weil",
+     "damit",
+     "obwohl",
+     "denn",
+     "und"
+    ],
+    "extraWords": [
+     "sodass",
+     "indem",
+     "bevor",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "statt",
+     "weil",
+     "damit"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-1-sobald-1-task",
+      "de": "Ich rufe dich an, sobald ich fertig bin.",
+      "text": "Я зателефоную тобі, щойно буду готовий."
+     },
+     {
+      "id": "subjunktionen-zeit-1-sobald-2-task",
+      "de": "Sobald der Bus kommt, steigen wir ein.",
+      "text": "Щойно приїде автобус, ми сядемо в нього."
+     },
+     {
+      "id": "subjunktionen-zeit-1-sobald-3-task",
+      "de": "Ich helfe dir, sobald ich Zeit habe.",
+      "text": "Я допоможу тобі, щойно матиму час."
+     },
+     {
+      "id": "subjunktionen-zeit-1-sobald-4-task",
+      "de": "Sobald sie uns sah, winkte sie.",
+      "text": "Щойно вона нас побачила, вона помахала рукою."
+     },
+     {
+      "id": "003",
+      "de": "Ich rufe dich an, sobald der Zug ankommt.",
+      "text": "Я зателефоную тобі, щойно прибуде поїзд."
+     },
+     {
+      "id": "v3-a1-a2-22",
+      "de": "Sobald das Paket da ist, gebe ich dir Bescheid.",
+      "text": "Щойно пакунок буде тут, я тебе повідомлю."
+     }
+    ]
+   }
+  },
+  "B1-B2": {
+   "einerseits ... andererseits": {
+    "connectorOptions": [
+     "entweder ... oder",
+     "weder ... noch",
+     "je ... desto",
+     "je ... umso",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass"
+    ],
+    "extraWords": [
+     "entweder",
+     "oder",
+     "weder",
+     "noch",
+     "je",
+     "desto",
+     "umso",
+     "weil",
+     "damit",
+     "obwohl"
+    ],
+    "sentences": [
+     {
+      "id": "mehrteilige-konjunktionen-a-z-einerseits-andererseits-1-task",
+      "de": "Einerseits ist die Wohnung günstig, andererseits liegt sie weit vom Zentrum.",
+      "text": "З одного боку, квартира недорога, з іншого — вона далеко від центру."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-einerseits-andererseits-2-task",
+      "de": "Einerseits möchte ich reisen, andererseits muss ich sparen.",
+      "text": "З одного боку, я хочу подорожувати, з іншого — мушу заощаджувати."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-einerseits-andererseits-3-task",
+      "de": "Einerseits ist die Aufgabe lang, andererseits ist sie nützlich.",
+      "text": "З одного боку, завдання довге, з іншого — воно корисне."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-einerseits-andererseits-4-task",
+      "de": "Einerseits bin ich müde, andererseits will ich weiterlernen.",
+      "text": "З одного боку, я втомлений, з іншого — хочу вчитися далі."
+     },
+     {
+      "id": "v3-b1-b2-01",
+      "de": "Einerseits möchte sie umziehen, andererseits mag sie ihre Nachbarn.",
+      "text": "З одного боку, вона хоче переїхати, з іншого — їй подобаються сусіди."
+     }
+    ]
+   },
+   "entweder ... oder": {
+    "connectorOptions": [
+     "einerseits ... andererseits",
+     "nicht nur ... sondern auch",
+     "sowohl ... als auch",
+     "weder ... noch",
+     "zwar ... aber",
+     "je ... desto",
+     "je ... umso",
+     "damit",
+     "obwohl",
+     "wenn"
+    ],
+    "extraWords": [
+     "nicht",
+     "nur",
+     "sondern",
+     "auch",
+     "sowohl",
+     "als",
+     "weder",
+     "noch",
+     "zwar",
+     "aber"
+    ],
+    "sentences": [
+     {
+      "id": "mehrteilige-konjunktionen-a-z-entweder-oder-1-task",
+      "de": "Wir können entweder zu Hause kochen oder eine Pizza bestellen.",
+      "text": "Ми можемо або готувати вдома, або замовити піцу."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-entweder-oder-2-task",
+      "de": "Entweder fahren wir heute oder wir bleiben zu Hause.",
+      "text": "Або ми їдемо сьогодні, або залишаємося вдома."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-entweder-oder-3-task",
+      "de": "Ich trinke entweder Tee oder Wasser.",
+      "text": "Я п'ю або чай, або воду."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-entweder-oder-4-task",
+      "de": "Sie lernt entweder am Morgen oder am Abend.",
+      "text": "Вона вчиться або вранці, або ввечері."
+     },
+     {
+      "id": "006",
+      "de": "Wir können entweder direkt fahren oder unterwegs eine Pause machen.",
+      "text": "Ми можемо або їхати без зупинок, або зробити перерву дорогою."
+     },
+     {
+      "id": "v3-b1-b2-02",
+      "de": "Entweder rufst du heute an oder du schreibst eine E-Mail.",
+      "text": "Або ти телефонуєш сьогодні, або пишеш електронного листа."
+     }
+    ]
+   },
+   "nicht nur ... sondern auch": {
+    "connectorOptions": [
+     "entweder ... oder",
+     "weder ... noch",
+     "zwar ... aber",
+     "je ... desto",
+     "je ... umso",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem"
+    ],
+    "extraWords": [
+     "weder",
+     "noch",
+     "zwar",
+     "aber",
+     "je",
+     "desto",
+     "umso",
+     "entweder",
+     "oder",
+     "obwohl"
+    ],
+    "sentences": [
+     {
+      "id": "mehrteilige-konjunktionen-a-z-nicht-nur-sondern-auch-1-task",
+      "de": "Sie ist nicht nur freundlich, sondern auch sehr hilfsbereit.",
+      "text": "Вона не лише привітна, а й дуже послужлива."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-nicht-nur-sondern-auch-2-task",
+      "de": "Deutsch ist nicht nur wichtig, sondern auch interessant.",
+      "text": "Німецька не лише важлива, а й цікава."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-nicht-nur-sondern-auch-3-task",
+      "de": "Er kann nicht nur lesen, sondern auch gut schreiben.",
+      "text": "Він уміє не лише читати, а й добре писати."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-nicht-nur-sondern-auch-4-task",
+      "de": "Wir üben nicht nur Grammatik, sondern auch Sprechen.",
+      "text": "Ми тренуємо не лише граматику, а й мовлення."
+     },
+     {
+      "id": "v3-b1-b2-03",
+      "de": "Das Café hat nicht nur guten Kuchen, sondern auch einen schönen Garten.",
+      "text": "У кафе є не лише смачні пироги, а й гарний сад."
+     }
+    ]
+   },
+   "sowohl ... als auch": {
+    "connectorOptions": [
+     "entweder ... oder",
+     "weder ... noch",
+     "zwar ... aber",
+     "je ... desto",
+     "je ... umso",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen"
+    ],
+    "extraWords": [
+     "weder",
+     "noch",
+     "zwar",
+     "aber",
+     "je",
+     "desto",
+     "umso",
+     "entweder",
+     "oder",
+     "wenn"
+    ],
+    "sentences": [
+     {
+      "id": "mehrteilige-konjunktionen-a-z-sowohl-als-auch-1-task",
+      "de": "Ich lerne sowohl Deutsch als auch Englisch.",
+      "text": "Я вчу як німецьку, так і англійську."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-sowohl-als-auch-2-task",
+      "de": "Sowohl Maria als auch Peter kommen heute.",
+      "text": "Сьогодні прийдуть як Марія, так і Петер."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-sowohl-als-auch-3-task",
+      "de": "Er ist sowohl freundlich als auch geduldig.",
+      "text": "Він як привітний, так і терплячий."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-sowohl-als-auch-4-task",
+      "de": "Wir brauchen sowohl Zeit als auch Übung.",
+      "text": "Нам потрібні як час, так і практика."
+     },
+     {
+      "id": "v3-b1-b2-04",
+      "de": "Der Film gefällt sowohl den Kindern als auch den Großeltern.",
+      "text": "Фільм подобається як дітям, так і бабусі з дідусем."
+     }
+    ]
+   },
+   "weder ... noch": {
+    "connectorOptions": [
+     "einerseits ... andererseits",
+     "entweder ... oder",
+     "nicht nur ... sondern auch",
+     "sowohl ... als auch",
+     "zwar ... aber",
+     "je ... desto",
+     "je ... umso",
+     "während",
+     "sodass",
+     "indem"
+    ],
+    "extraWords": [
+     "zwar",
+     "aber",
+     "je",
+     "desto",
+     "umso",
+     "einerseits",
+     "andererseits",
+     "entweder",
+     "oder",
+     "nicht"
+    ],
+    "sentences": [
+     {
+      "id": "mehrteilige-konjunktionen-a-z-weder-noch-1-task",
+      "de": "Ich trinke weder Kaffee noch schwarzen Tee.",
+      "text": "Я не п'ю ні кави, ні чорного чаю."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-weder-noch-2-task",
+      "de": "Er hat weder Zeit noch Lust.",
+      "text": "У нього немає ні часу, ні бажання."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-weder-noch-3-task",
+      "de": "Wir fahren weder heute noch morgen.",
+      "text": "Ми не їдемо ні сьогодні, ні завтра."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-weder-noch-4-task",
+      "de": "Sie versteht weder die Frage noch die Antwort.",
+      "text": "Вона не розуміє ні запитання, ні відповіді."
+     },
+     {
+      "id": "v3-b1-b2-05",
+      "de": "Im Hotel gab es weder Internet noch warmes Wasser.",
+      "text": "У готелі не було ні інтернету, ні гарячої води."
+     }
+    ]
+   },
+   "zwar ... aber": {
+    "connectorOptions": [
+     "entweder ... oder",
+     "nicht nur ... sondern auch",
+     "sowohl ... als auch",
+     "weder ... noch",
+     "je ... desto",
+     "je ... umso",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als"
+    ],
+    "extraWords": [
+     "je",
+     "desto",
+     "umso",
+     "entweder",
+     "oder",
+     "nicht",
+     "nur",
+     "sondern",
+     "auch",
+     "sowohl"
+    ],
+    "sentences": [
+     {
+      "id": "mehrteilige-konjunktionen-a-z-zwar-aber-1-task",
+      "de": "Der Text ist zwar schwer, aber sehr nützlich.",
+      "text": "Текст хоч і складний, але дуже корисний."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-zwar-aber-2-task",
+      "de": "Ich bin zwar müde, aber ich lerne weiter.",
+      "text": "Я хоч і втомлений, але вчуся далі."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-zwar-aber-3-task",
+      "de": "Das Zimmer ist zwar klein, aber gemütlich.",
+      "text": "Кімната хоч і маленька, але затишна."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-zwar-aber-4-task",
+      "de": "Er spricht zwar langsam, aber sehr deutlich.",
+      "text": "Він хоч і говорить повільно, але дуже чітко."
+     },
+     {
+      "id": "v3-b1-b2-06",
+      "de": "Die Wohnung ist zwar teuer, aber sie liegt sehr zentral.",
+      "text": "Квартира хоч і дорога, але розташована в самому центрі."
+     }
+    ]
+   },
+   "je ... desto": {
+    "connectorOptions": [
+     "einerseits ... andererseits",
+     "entweder ... oder",
+     "nicht nur ... sondern auch",
+     "sowohl ... als auch",
+     "weder ... noch",
+     "zwar ... aber",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil"
+    ],
+    "extraWords": [
+     "einerseits",
+     "andererseits",
+     "entweder",
+     "oder",
+     "nicht",
+     "nur",
+     "sondern",
+     "auch",
+     "sowohl",
+     "als"
+    ],
+    "sentences": [
+     {
+      "id": "mehrteilige-konjunktionen-je-desto-1",
+      "de": "Je mehr du übst, desto sicherer sprichst du.",
+      "text": "Що більше ти тренуєшся, то впевненіше говориш."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-je-desto-2",
+      "de": "Je länger ich lerne, desto besser verstehe ich die Regel.",
+      "text": "Що довше я вчуся, то краще розумію правило."
+     },
+     {
+      "id": "vergleich-korrelation-je-desto-1-task",
+      "de": "Je höher wir steigen, desto kälter wird es.",
+      "text": "Що вище ми піднімаємося, то холодніше стає."
+     },
+     {
+      "id": "vergleich-korrelation-je-desto-2-task",
+      "de": "Je länger die Reise dauert, desto müder werde ich.",
+      "text": "Що довше триває подорож, то більше я втомлююся."
+     },
+     {
+      "id": "vergleich-korrelation-je-desto-3-task",
+      "de": "Je schneller er spricht, desto weniger verstehe ich.",
+      "text": "Що швидше він говорить, то менше я розумію."
+     },
+     {
+      "id": "vergleich-korrelation-je-desto-4-task",
+      "de": "Je mehr Beispiele ich sehe, desto leichter wird die Grammatik.",
+      "text": "Що більше прикладів я бачу, то легшою стає граматика."
+     },
+     {
+      "id": "v3-b1-b2-07",
+      "de": "Je länger wir warteten, desto unruhiger wurden die Kinder.",
+      "text": "Що довше ми чекали, то неспокійнішими ставали діти."
+     }
+    ]
+   },
+   "je ... umso": {
+    "connectorOptions": [
+     "einerseits ... andererseits",
+     "entweder ... oder",
+     "nicht nur ... sondern auch",
+     "sowohl ... als auch",
+     "weder ... noch",
+     "zwar ... aber",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit"
+    ],
+    "extraWords": [
+     "einerseits",
+     "andererseits",
+     "entweder",
+     "oder",
+     "nicht",
+     "nur",
+     "sondern",
+     "auch",
+     "sowohl",
+     "als"
+    ],
+    "sentences": [
+     {
+      "id": "mehrteilige-konjunktionen-je-umso-1",
+      "de": "Je öfter wir sprechen, umso natürlicher klingt es.",
+      "text": "Що частіше ми говоримо, то природніше це звучить."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-je-umso-2",
+      "de": "Je weniger er schläft, umso müder wird er.",
+      "text": "Що менше він спить, то більше втомлюється."
+     },
+     {
+      "id": "vergleich-korrelation-je-umso-1-task",
+      "de": "Je mehr du liest, umso größer wird dein Wortschatz.",
+      "text": "Що більше ти читаєш, то більшим стає твій словниковий запас."
+     },
+     {
+      "id": "vergleich-korrelation-je-umso-2-task",
+      "de": "Je früher wir buchen, umso günstiger sind die Tickets.",
+      "text": "Що раніше ми забронюємо, то дешевші квитки."
+     },
+     {
+      "id": "vergleich-korrelation-je-umso-3-task",
+      "de": "Je weniger Stress ich habe, umso besser lerne ich.",
+      "text": "Що менше в мене стресу, то краще я вчуся."
+     },
+     {
+      "id": "vergleich-korrelation-je-umso-4-task",
+      "de": "Je klarer die Regel ist, umso schneller mache ich die Aufgabe.",
+      "text": "Що зрозуміліше правило, то швидше я виконую завдання."
+     },
+     {
+      "id": "v3-b1-b2-08",
+      "de": "Je früher du buchst, umso günstiger ist das Ticket.",
+      "text": "Що раніше ти забронюєш, то дешевший квиток."
+     }
+    ]
+   },
+   "als": {
+    "connectorOptions": [
+     "wie",
+     "da",
+     "weil",
+     "wohingegen",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem"
+    ],
+    "extraWords": [
+     "wie",
+     "da",
+     "ob",
+     "denn",
+     "weil",
+     "dass",
+     "bis",
+     "wohingegen",
+     "statt",
+     "damit"
+    ],
+    "sentences": [
+     {
+      "id": "vergleich-korrelation-als-1-task",
+      "de": "Als ich in Wien war, besuchte ich ein Museum.",
+      "text": "Коли я був у Відні, я відвідав музей."
+     },
+     {
+      "id": "vergleich-korrelation-als-2-task",
+      "de": "Dieser Koffer ist schwerer als meiner.",
+      "text": "Ця валіза важча за мою."
+     },
+     {
+      "id": "vergleich-korrelation-als-3-task",
+      "de": "Als ich das Ergebnis sah, freute ich mich.",
+      "text": "Коли я побачив результат, я зрадів."
+     },
+     {
+      "id": "vergleich-korrelation-als-4-task",
+      "de": "Diese Aufgabe ist leichter als die letzte.",
+      "text": "Це завдання легше за попереднє."
+     },
+     {
+      "id": "v3-b1-b2-09",
+      "de": "Zu Fuß bist du schneller dort als mit dem Auto.",
+      "text": "Пішки ти дістанешся туди швидше, ніж автомобілем."
+     }
+    ]
+   },
+   "wie": {
+    "connectorOptions": [
+     "da",
+     "weil",
+     "als",
+     "wohingegen",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem"
+    ],
+    "extraWords": [
+     "da",
+     "ob",
+     "denn",
+     "weil",
+     "als",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "statt"
+    ],
+    "sentences": [
+     {
+      "id": "vergleich-korrelation-wie-1-task",
+      "de": "Sie spricht genauso ruhig wie ihre Lehrerin.",
+      "text": "Вона говорить так само спокійно, як її вчителька."
+     },
+     {
+      "id": "vergleich-korrelation-wie-2-task",
+      "de": "Ich mache es so, wie du es erklärt hast.",
+      "text": "Я роблю це так, як ти пояснив."
+     },
+     {
+      "id": "vergleich-korrelation-wie-3-task",
+      "de": "Er läuft so schnell wie ein Profi.",
+      "text": "Він бігає так само швидко, як професіонал."
+     },
+     {
+      "id": "vergleich-korrelation-wie-4-task",
+      "de": "Die Übung ist nicht so schwer, wie ich dachte.",
+      "text": "Вправа не така складна, як я думав."
+     },
+     {
+      "id": "v3-b1-b2-10",
+      "de": "Der neue Drucker ist so leise wie ein Kühlschrank.",
+      "text": "Новий принтер такий самий тихий, як холодильник."
+     }
+    ]
+   },
+   "gleichwie": {
+    "connectorOptions": [
+     "da",
+     "weil",
+     "als",
+     "wohingegen",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem"
+    ],
+    "extraWords": [
+     "da",
+     "ob",
+     "denn",
+     "weil",
+     "als",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "statt"
+    ],
+    "sentences": [
+     {
+      "id": "vergleich-korrelation-gleichwie-1-task",
+      "de": "Gleichwie sein Bruder interessiert er sich für Musik.",
+      "text": "Подібно до свого брата, він цікавиться музикою."
+     },
+     {
+      "id": "vergleich-korrelation-gleichwie-2-task",
+      "de": "Gleichwie ein Vater sorgte der Lehrer für die Kinder.",
+      "text": "Подібно до батька, учитель піклувався про дітей."
+     },
+     {
+      "id": "vergleich-korrelation-gleichwie-3-task",
+      "de": "Gleichwie ein Fels stand er in der Menge.",
+      "text": "Подібно до скелі, він стояв у натовпі."
+     },
+     {
+      "id": "vergleich-korrelation-gleichwie-4-task",
+      "de": "Gleichwie die Eltern liebten die Kinder das Meer.",
+      "text": "Так само, як батьки, діти любили море."
+     },
+     {
+      "id": "v3-b1-b2-11",
+      "de": "Das Kind lachte gleichwie sein Vater.",
+      "text": "Дитина сміялася подібно до свого батька."
+     }
+    ]
+   },
+   "weil": {
+    "connectorOptions": [
+     "deshalb",
+     "wohingegen",
+     "als",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "denn",
+     "deshalb",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt",
+     "damit",
+     "obwohl",
+     "wenn"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-ursache-ziel-folge-weil-1-task",
+      "de": "Ich bleibe zu Hause, weil ich krank bin.",
+      "text": "Я залишаюся вдома, тому що я хворий."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-weil-2-task",
+      "de": "Wir kommen später, weil der Bus Verspätung hat.",
+      "text": "Ми приїдемо пізніше, тому що автобус запізнюється."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-weil-3-task",
+      "de": "Maria nimmt den Bus, weil es stark regnet.",
+      "text": "Марія їде автобусом, тому що йде сильний дощ."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-weil-4-task",
+      "de": "Ich rufe dich an, weil ich eine Frage habe.",
+      "text": "Я телефоную тобі, тому що маю запитання."
+     },
+     {
+      "id": "004",
+      "de": "Wir verschieben das Treffen, weil der Raum schon belegt ist.",
+      "text": "Ми переносимо зустріч, тому що приміщення вже зайняте."
+     },
+     {
+      "id": "v3-b1-b2-12",
+      "de": "Das Konzert wurde verlegt, weil die Halle zu klein war.",
+      "text": "Концерт перенесли до іншої зали, тому що ця була замала."
+     }
+    ]
+   },
+   "da": {
+    "connectorOptions": [
+     "deshalb",
+     "wohingegen",
+     "als",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "denn",
+     "deshalb",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-ursache-ziel-folge-da-1-task",
+      "de": "Da ich morgen früh arbeite, gehe ich heute früher schlafen.",
+      "text": "Оскільки завтра я рано працюю, сьогодні я ляжу спати раніше."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-da-2-task",
+      "de": "Da der Bus Verspätung hat, kommen wir später.",
+      "text": "Оскільки автобус запізнюється, ми приїдемо пізніше."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-da-3-task",
+      "de": "Maria nimmt den Bus, da es stark regnet.",
+      "text": "Марія їде автобусом, оскільки йде сильний дощ."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-da-4-task",
+      "de": "Ich rufe dich an, da ich eine Frage habe.",
+      "text": "Я телефоную тобі, оскільки маю запитання."
+     },
+     {
+      "id": "v3-b1-b2-13",
+      "de": "Da die Heizung ausgefallen ist, tragen alle im Büro eine Jacke.",
+      "text": "Оскільки опалення не працює, усі в офісі ходять у куртках."
+     }
+    ]
+   },
+   "zumal": {
+    "connectorOptions": [
+     "als",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "beziehungsweise",
+     "außerdem"
+    ],
+    "extraWords": [
+     "sobald",
+     "als",
+     "statt",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-ursache-ziel-folge-zumal-1-task",
+      "de": "Wir wiederholen die Regel, zumal sie oft in Prüfungen vorkommt.",
+      "text": "Ми повторюємо правило, тим паче що воно часто трапляється на іспитах."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-zumal-2-task",
+      "de": "Wir gehen zu Fuß, zumal der Bus heute nicht fährt.",
+      "text": "Ми йдемо пішки, тим паче що автобус сьогодні не ходить."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-zumal-3-task",
+      "de": "Maria nimmt den Bus, zumal es stark regnet.",
+      "text": "Марія їде автобусом, тим паче що йде сильний дощ."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-zumal-4-task",
+      "de": "Ruf ihn lieber an, zumal die Sache dringend ist.",
+      "text": "Краще зателефонуй йому, тим паче що справа термінова."
+     },
+     {
+      "id": "v3-b1-b2-14",
+      "de": "Nimm lieber den Zug, zumal die Autobahn gesperrt ist.",
+      "text": "Краще їдь поїздом, тим паче що автомагістраль перекрита."
+     }
+    ]
+   },
+   "damit": {
+    "connectorOptions": [
+     "weil",
+     "deshalb",
+     "als",
+     "obwohl",
+     "wenn",
+     "während",
+     "indem",
+     "wohingegen",
+     "beziehungsweise",
+     "sonst"
+    ],
+    "extraWords": [
+     "weil",
+     "deshalb",
+     "als",
+     "statt",
+     "obwohl",
+     "wenn",
+     "während",
+     "indem",
+     "bevor",
+     "nachdem"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-ursache-ziel-folge-damit-1-task",
+      "de": "Ich lerne Deutsch, damit ich in Österreich arbeiten kann.",
+      "text": "Я вчу німецьку, щоб працювати в Австрії."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-damit-2-task",
+      "de": "Sie spricht langsam, damit alle sie verstehen.",
+      "text": "Вона говорить повільно, щоб усі її розуміли."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-damit-3-task",
+      "de": "Wir üben jeden Tag, damit wir sicherer sprechen.",
+      "text": "Ми тренуємося щодня, щоб говорити впевненіше."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-damit-4-task",
+      "de": "Ich schreibe es auf, damit ich es nicht vergesse.",
+      "text": "Я записую це, щоб не забути."
+     },
+     {
+      "id": "v3-b1-b2-15",
+      "de": "Sie spricht leise, damit das Baby nicht aufwacht.",
+      "text": "Вона говорить тихо, щоб немовля не прокинулося."
+     }
+    ]
+   },
+   "sodass": {
+    "connectorOptions": [
+     "deshalb",
+     "weil",
+     "obwohl",
+     "wenn",
+     "während",
+     "indem",
+     "wohingegen",
+     "als",
+     "beziehungsweise",
+     "danach"
+    ],
+    "extraWords": [
+     "deshalb",
+     "weil",
+     "statt",
+     "obwohl",
+     "wenn",
+     "während",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-ursache-ziel-folge-sodass-1-task",
+      "de": "Es regnete stark, sodass wir zu Hause blieben.",
+      "text": "Ішов сильний дощ, тож ми залишилися вдома."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-sodass-2-task",
+      "de": "Der Text war klar, sodass ich alles verstand.",
+      "text": "Текст був зрозумілий, тож я все зрозумів."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-sodass-3-task",
+      "de": "Ich übte jeden Tag, sodass ich sicherer sprach.",
+      "text": "Я тренувався щодня, тож почав говорити впевненіше."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-sodass-4-task",
+      "de": "Sie sprach langsam, sodass alle sie verstanden.",
+      "text": "Вона говорила повільно, тож усі її розуміли."
+     },
+     {
+      "id": "training-connector-gap-b1-b2-01",
+      "de": "Der Weg war gesperrt, sodass wir umkehren mussten.",
+      "text": "Дорога була перекрита, тож нам довелося повернути назад."
+     },
+     {
+      "id": "v3-b1-b2-16",
+      "de": "Der Nebel war dicht, sodass die Fähre nicht fahren konnte.",
+      "text": "Туман був густий, тож пором не міг вирушити."
+     }
+    ]
+   },
+   "wenn": {
+    "connectorOptions": [
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "beziehungsweise",
+     "davor"
+    ],
+    "extraWords": [
+     "als",
+     "ob",
+     "weil",
+     "damit",
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-bedingung-wenn-1-task",
+      "de": "Wenn der Regen aufhört, gehen wir in den Park.",
+      "text": "Коли дощ закінчиться, ми підемо в парк."
+     },
+     {
+      "id": "subjunktionen-bedingung-wenn-2-task",
+      "de": "Wir gehen spazieren, wenn es nicht regnet.",
+      "text": "Ми підемо гуляти, якщо не буде дощу."
+     },
+     {
+      "id": "subjunktionen-bedingung-wenn-3-task",
+      "de": "Du bekommst Hilfe, wenn du fragst.",
+      "text": "Ти отримаєш допомогу, якщо попросиш."
+     },
+     {
+      "id": "subjunktionen-bedingung-wenn-4-task",
+      "de": "Ich komme früher, wenn ich es schaffe.",
+      "text": "Я прийду раніше, якщо встигну."
+     },
+     {
+      "id": "v3-b1-b2-17",
+      "de": "Wenn du Fragen hast, kannst du mir jederzeit schreiben.",
+      "text": "Якщо в тебе є запитання, можеш писати мені будь-коли."
+     }
+    ]
+   },
+   "falls": {
+    "connectorOptions": [
+     "damit",
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "beziehungsweise",
+     "währenddessen"
+    ],
+    "extraWords": [
+     "ob",
+     "damit",
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "dass",
+     "bis"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-bedingung-falls-1-task",
+      "de": "Falls der Aufzug nicht funktioniert, nehmen wir die Treppe.",
+      "text": "Якщо раптом ліфт не працюватиме, ми підемо сходами."
+     },
+     {
+      "id": "subjunktionen-bedingung-falls-2-task",
+      "de": "Wir gehen spazieren, falls es nicht regnet.",
+      "text": "Ми підемо гуляти, якщо раптом не буде дощу."
+     },
+     {
+      "id": "subjunktionen-bedingung-falls-3-task",
+      "de": "Du bekommst Hilfe, falls du fragst.",
+      "text": "Ти отримаєш допомогу, якщо раптом попросиш."
+     },
+     {
+      "id": "subjunktionen-bedingung-falls-4-task",
+      "de": "Ich komme früher, falls ich es schaffe.",
+      "text": "Я прийду раніше, якщо раптом встигну."
+     },
+     {
+      "id": "v3-b1-b2-18",
+      "de": "Falls der Schlüssel fehlt, klingle bitte bei den Nachbarn.",
+      "text": "Якщо раптом ключа не буде, подзвони, будь ласка, сусідам."
+     }
+    ]
+   },
+   "sofern": {
+    "connectorOptions": [
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "beziehungsweise",
+     "jedoch"
+    ],
+    "extraWords": [
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-bedingung-sofern-1-task",
+      "de": "Sofern alle zustimmen, beginnt das Projekt im Mai.",
+      "text": "Якщо всі погодяться, проєкт почнеться в травні."
+     },
+     {
+      "id": "subjunktionen-bedingung-sofern-2-task",
+      "de": "Wir gehen spazieren, sofern es nicht regnet.",
+      "text": "Ми підемо гуляти за умови, що не буде дощу."
+     },
+     {
+      "id": "subjunktionen-bedingung-sofern-3-task",
+      "de": "Du bekommst Hilfe, sofern du fragst.",
+      "text": "Ти отримаєш допомогу за умови, що попросиш."
+     },
+     {
+      "id": "subjunktionen-bedingung-sofern-4-task",
+      "de": "Ich komme früher, sofern ich es schaffe.",
+      "text": "Я прийду раніше за умови, що встигну."
+     },
+     {
+      "id": "v3-b1-b2-19",
+      "de": "Sofern das Wetter mitspielt, grillen wir am Samstag.",
+      "text": "Якщо погода не підведе, у суботу ми влаштуємо барбекю."
+     }
+    ]
+   },
+   "insofern": {
+    "connectorOptions": [
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "beziehungsweise",
+     "dafür"
+    ],
+    "extraWords": [
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "als"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-bedingung-insofern-1-task",
+      "de": "Ich helfe dir, insofern ich Zeit habe.",
+      "text": "Я допоможу тобі, якщо матиму час."
+     },
+     {
+      "id": "subjunktionen-bedingung-insofern-2-task",
+      "de": "Der Satz ist richtig, insofern die Wortstellung so bleibt.",
+      "text": "Речення правильне, якщо порядок слів залишається таким."
+     },
+     {
+      "id": "subjunktionen-bedingung-insofern-3-task",
+      "de": "Der Ausflug findet statt, insofern sich genug Leute anmelden.",
+      "text": "Екскурсія відбудеться, якщо запишеться достатньо людей."
+     },
+     {
+      "id": "subjunktionen-bedingung-insofern-4-task",
+      "de": "Wir nehmen den früheren Zug, insofern es noch Plätze gibt.",
+      "text": "Ми поїдемо ранішим поїздом, якщо ще є місця."
+     },
+     {
+      "id": "v3-b1-b2-20",
+      "de": "Der Vorschlag ist gut, insofern als er allen Zeit spart.",
+      "text": "Пропозиція добра в тому сенсі, що вона всім заощаджує час."
+     }
+    ]
+   },
+   "insoweit": {
+    "connectorOptions": [
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "beziehungsweise",
+     "ansonsten"
+    ],
+    "extraWords": [
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "als"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-bedingung-insoweit-1-task",
+      "de": "Die Aussage stimmt, insoweit wir die Fakten kennen.",
+      "text": "Твердження правильне тією мірою, якою нам відомі факти."
+     },
+     {
+      "id": "subjunktionen-bedingung-insoweit-2-task",
+      "de": "Ich stimme zu, insoweit es den Schülern hilft.",
+      "text": "Я погоджуюся тією мірою, якою це допомагає учням."
+     },
+     {
+      "id": "subjunktionen-bedingung-insoweit-3-task",
+      "de": "Die Kritik ist berechtigt, insoweit sie den Preis betrifft.",
+      "text": "Критика справедлива тією мірою, якою вона стосується ціни."
+     },
+     {
+      "id": "subjunktionen-bedingung-insoweit-4-task",
+      "de": "Der Arzt darf Auskunft geben, insoweit der Patient zustimmt.",
+      "text": "Лікар може надавати відомості тією мірою, якою пацієнт погоджується."
+     },
+     {
+      "id": "v3-b1-b2-21",
+      "de": "Wir übernehmen die Kosten, insoweit sie vereinbart waren.",
+      "text": "Ми беремо на себе витрати в тому обсязі, у якому їх було погоджено."
+     }
+    ]
+   },
+   "so": {
+    "connectorOptions": [
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "während",
+     "beziehungsweise",
+     "also"
+    ],
+    "extraWords": [
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "als",
+     "statt"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-bedingung-so-1-task",
+      "de": "So du Zeit hast, komm vorbei.",
+      "text": "Якщо матимеш час, заходь."
+     },
+     {
+      "id": "subjunktionen-bedingung-so-2-task",
+      "de": "So das Wetter gut bleibt, gehen wir spazieren.",
+      "text": "Якщо погода залишиться гарною, ми підемо гуляти."
+     },
+     {
+      "id": "subjunktionen-bedingung-so-3-task",
+      "de": "Du bekommst Hilfe, so du fragst.",
+      "text": "Ти отримаєш допомогу, коли попросиш."
+     },
+     {
+      "id": "subjunktionen-bedingung-so-4-task",
+      "de": "Ich komme früher, so ich es schaffe.",
+      "text": "Я прийду раніше, коли встигну."
+     },
+     {
+      "id": "v3-b1-b2-22",
+      "de": "So es die Zeit erlaubt, besuchen wir noch das Schloss.",
+      "text": "Якщо дозволить час, ми ще відвідаємо замок."
+     }
+    ]
+   },
+   "seit": {
+    "connectorOptions": [
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "nachdem",
+     "indem",
+     "bevor",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-2-seit-1-task",
+      "de": "Ich lerne Deutsch, seit ich in Österreich wohne.",
+      "text": "Я вчу німецьку, відколи живу в Австрії."
+     },
+     {
+      "id": "subjunktionen-zeit-2-seit-2-task",
+      "de": "Ich spreche sicherer, seit ich täglich übe.",
+      "text": "Я говорю впевненіше, відколи тренуюся щодня."
+     },
+     {
+      "id": "subjunktionen-zeit-2-seit-3-task",
+      "de": "Maria ist ruhiger, seit sie Yoga macht.",
+      "text": "Марія спокійніша, відколи займається йогою."
+     },
+     {
+      "id": "subjunktionen-zeit-2-seit-4-task",
+      "de": "Maria lernt Deutsch, seit sie in Wien lebt.",
+      "text": "Марія вчить німецьку, відколи живе у Відні."
+     },
+     {
+      "id": "v3-b1-b2-23",
+      "de": "Seit wir einen Hund haben, gehen wir mehr spazieren.",
+      "text": "Відколи в нас є собака, ми більше гуляємо."
+     }
+    ]
+   },
+   "seitdem": {
+    "connectorOptions": [
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "nachdem",
+     "bevor",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt",
+     "weil"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-2-seitdem-1-task",
+      "de": "Seitdem ich in Österreich wohne, lerne ich Deutsch.",
+      "text": "Відколи я живу в Австрії, я вчу німецьку."
+     },
+     {
+      "id": "subjunktionen-zeit-2-seitdem-2-task",
+      "de": "Seitdem ich täglich übe, spreche ich sicherer.",
+      "text": "Відколи я тренуюся щодня, я говорю впевненіше."
+     },
+     {
+      "id": "subjunktionen-zeit-2-seitdem-3-task",
+      "de": "Seitdem Maria Yoga macht, ist sie ruhiger.",
+      "text": "Відколи Марія займається йогою, вона спокійніша."
+     },
+     {
+      "id": "subjunktionen-zeit-2-seitdem-4-task",
+      "de": "Seitdem der Kurs begonnen hat, lerne ich mehr.",
+      "text": "Відколи почався курс, я вчуся більше."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-seitdem-1-task",
+      "de": "Im November kam ich nach Wien, seitdem lerne ich Deutsch.",
+      "text": "У листопаді я приїхав до Відня, відтоді вчу німецьку."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-seitdem-2-task",
+      "de": "Ich begann täglich zu üben, seitdem spreche ich sicherer.",
+      "text": "Я почав тренуватися щодня, відтоді говорю впевненіше."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-seitdem-3-task",
+      "de": "Maria hat einen neuen Job gefunden, seitdem hat sie mehr Zeit.",
+      "text": "Марія знайшла нову роботу, відтоді в неї більше часу."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-seitdem-4-task",
+      "de": "Der Kurs hat begonnen, seitdem lerne ich mehr.",
+      "text": "Курс почався, відтоді я вчуся більше."
+     },
+     {
+      "id": "v3-b1-b2-24",
+      "de": "Seitdem die Straße gesperrt ist, hört man die Vögel.",
+      "text": "Відколи вулицю перекрили, чути пташок."
+     }
+    ]
+   },
+   "solange": {
+    "connectorOptions": [
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "sodass",
+     "indem",
+     "beziehungsweise",
+     "außerdem",
+     "sonst",
+     "danach"
+    ],
+    "extraWords": [
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "als",
+     "statt",
+     "weil",
+     "damit",
+     "obwohl",
+     "sodass"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-2-solange-1-task",
+      "de": "Solange die Ampel rot ist, müssen wir warten.",
+      "text": "Поки горить червоне світло, ми мусимо чекати."
+     },
+     {
+      "id": "subjunktionen-zeit-2-solange-2-task",
+      "de": "Ich warte, solange du Hilfe brauchst.",
+      "text": "Я чекатиму, поки тобі потрібна допомога."
+     },
+     {
+      "id": "subjunktionen-zeit-2-solange-3-task",
+      "de": "Solange es regnet, bleiben wir zu Hause.",
+      "text": "Поки йде дощ, ми залишаємося вдома."
+     },
+     {
+      "id": "subjunktionen-zeit-2-solange-4-task",
+      "de": "Du kannst üben, solange du Zeit hast.",
+      "text": "Ти можеш тренуватися, поки маєш час."
+     },
+     {
+      "id": "v3-b1-b2-25",
+      "de": "Solange der Kuchen warm ist, schmeckt er am besten.",
+      "text": "Поки пиріг теплий, він найсмачніший."
+     }
+    ]
+   },
+   "sooft": {
+    "connectorOptions": [
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "beziehungsweise",
+     "sonst"
+    ],
+    "extraWords": [
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "als",
+     "statt",
+     "weil",
+     "damit",
+     "obwohl",
+     "während"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-2-sooft-1-task",
+      "de": "Sooft ich Zeit habe, lese ich deutsche Texte.",
+      "text": "Щоразу, коли маю час, я читаю німецькі тексти."
+     },
+     {
+      "id": "subjunktionen-zeit-2-sooft-2-task",
+      "de": "Sooft er kann, besucht er seine Eltern.",
+      "text": "Щоразу, коли може, він відвідує батьків."
+     },
+     {
+      "id": "subjunktionen-zeit-2-sooft-3-task",
+      "de": "Sooft Maria übt, wird sie sicherer.",
+      "text": "Щоразу, коли Марія тренується, вона стає впевненішою."
+     },
+     {
+      "id": "subjunktionen-zeit-2-sooft-4-task",
+      "de": "Sooft wir sprechen, lerne ich neue Wörter.",
+      "text": "Щоразу, коли ми розмовляємо, я вивчаю нові слова."
+     },
+     {
+      "id": "v3-b1-b2-26",
+      "de": "Sooft das Telefon klingelt, bellt der Hund.",
+      "text": "Щоразу, коли дзвонить телефон, собака гавкає."
+     }
+    ]
+   },
+   "während": {
+    "connectorOptions": [
+     "währenddessen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "sodass",
+     "indem",
+     "beziehungsweise",
+     "danach"
+    ],
+    "extraWords": [
+     "währenddessen",
+     "nachdem",
+     "dass",
+     "bis",
+     "sobald",
+     "als",
+     "statt",
+     "weil",
+     "damit",
+     "obwohl"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-2-w-hrend-1-task",
+      "de": "Ich höre Musik, während ich koche.",
+      "text": "Я слухаю музику, поки готую."
+     },
+     {
+      "id": "subjunktionen-zeit-2-w-hrend-2-task",
+      "de": "Während ich lerne, trinkt Maria Kaffee.",
+      "text": "Поки я вчуся, Марія п'є каву."
+     },
+     {
+      "id": "subjunktionen-zeit-2-w-hrend-3-task",
+      "de": "Während ich arbeite, liest er ein Buch.",
+      "text": "Поки я працюю, він читає книжку."
+     },
+     {
+      "id": "subjunktionen-zeit-2-w-hrend-4-task",
+      "de": "Sie kocht, während er die Küche aufräumt.",
+      "text": "Вона готує, поки він прибирає кухню."
+     },
+     {
+      "id": "v3-b1-b2-27",
+      "de": "Während das Wasser kocht, schneide ich das Gemüse.",
+      "text": "Поки вода закипає, я ріжу овочі."
+     }
+    ]
+   },
+   "sowie": {
+    "connectorOptions": [
+     "wohingegen",
+     "weil",
+     "damit",
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "beziehungsweise",
+     "davor",
+     "währenddessen"
+    ],
+    "extraWords": [
+     "bis",
+     "wohingegen",
+     "statt",
+     "weil",
+     "damit",
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "bevor"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-2-sowie-1-task",
+      "de": "Sowie ich fertig bin, rufe ich dich an.",
+      "text": "Тільки-но я буду готовий, я тобі зателефоную."
+     },
+     {
+      "id": "subjunktionen-zeit-2-sowie-2-task",
+      "de": "Sowie der Bus kommt, steigen wir ein.",
+      "text": "Тільки-но приїде автобус, ми сядемо в нього."
+     },
+     {
+      "id": "subjunktionen-zeit-2-sowie-3-task",
+      "de": "Ich helfe dir, sowie ich Zeit habe.",
+      "text": "Я допоможу тобі, тільки-но матиму час."
+     },
+     {
+      "id": "subjunktionen-zeit-2-sowie-4-task",
+      "de": "Sowie sie uns sah, winkte sie.",
+      "text": "Тільки-но вона нас побачила, вона помахала рукою."
+     },
+     {
+      "id": "v3-b1-b2-28",
+      "de": "Sowie die Tickets verfügbar sind, bekommst du eine Nachricht.",
+      "text": "Тільки-но квитки з'являться, ти отримаєш повідомлення."
+     }
+    ]
+   },
+   "obwohl": {
+    "connectorOptions": [
+     "trotzdem",
+     "weil",
+     "wohingegen",
+     "als",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "trotzdem",
+     "weil",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt",
+     "damit",
+     "wenn",
+     "während",
+     "sodass"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-konzessiv-obwohl-1-task",
+      "de": "Obwohl ich wenig Zeit habe, helfe ich dir.",
+      "text": "Хоча в мене мало часу, я допоможу тобі."
+     },
+     {
+      "id": "subjunktionen-konzessiv-obwohl-2-task",
+      "de": "Obwohl der Text schwer ist, verstehe ich die Idee.",
+      "text": "Хоча текст складний, я розумію основну думку."
+     },
+     {
+      "id": "subjunktionen-konzessiv-obwohl-3-task",
+      "de": "Obwohl Maria müde ist, lernt sie weiter.",
+      "text": "Хоча Марія втомлена, вона вчиться далі."
+     },
+     {
+      "id": "subjunktionen-konzessiv-obwohl-4-task",
+      "de": "Obwohl das Zimmer klein ist, ist es sehr gemütlich.",
+      "text": "Хоча кімната маленька, вона дуже затишна."
+     },
+     {
+      "id": "v3-b1-b2-29",
+      "de": "Obwohl er den Weg kannte, kam er zu spät.",
+      "text": "Хоча він знав дорогу, він запізнився."
+     }
+    ]
+   },
+   "obgleich": {
+    "connectorOptions": [
+     "trotzdem",
+     "weil",
+     "als",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "trotzdem",
+     "weil",
+     "sobald",
+     "als",
+     "statt",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-konzessiv-obgleich-1-task",
+      "de": "Obgleich die Zeit drängt, bleiben wir ruhig.",
+      "text": "Хоча час підганяє, ми залишаємося спокійними."
+     },
+     {
+      "id": "subjunktionen-konzessiv-obgleich-2-task",
+      "de": "Obgleich die Lösung gut ist, habe ich noch Vorschläge.",
+      "text": "Хоча рішення добре, у мене є ще пропозиції."
+     },
+     {
+      "id": "subjunktionen-konzessiv-obgleich-3-task",
+      "de": "Obgleich er müde ist, arbeitet er weiter.",
+      "text": "Хоча він утомлений, він працює далі."
+     },
+     {
+      "id": "subjunktionen-konzessiv-obgleich-4-task",
+      "de": "Obgleich die Aufgabe schwierig ist, ist sie nützlich.",
+      "text": "Хоча завдання складне, воно корисне."
+     },
+     {
+      "id": "v3-b1-b2-30",
+      "de": "Obgleich die Kritik hart war, blieb er freundlich.",
+      "text": "Хоча критика була різкою, він залишався привітним."
+     }
+    ]
+   },
+   "obschon": {
+    "connectorOptions": [
+     "als",
+     "weil",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "beziehungsweise",
+     "dafür"
+    ],
+    "extraWords": [
+     "als",
+     "statt",
+     "weil",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-konzessiv-obschon-1-task",
+      "de": "Obschon er krank war, kam er zur Schule.",
+      "text": "Хоча він був хворий, він прийшов до школи."
+     },
+     {
+      "id": "subjunktionen-konzessiv-obschon-2-task",
+      "de": "Obschon es heiß war, kamen viele Leute.",
+      "text": "Хоча було спекотно, прийшло багато людей."
+     },
+     {
+      "id": "subjunktionen-konzessiv-obschon-3-task",
+      "de": "Obschon der Weg steil war, erreichten sie den Gipfel vor Mittag.",
+      "text": "Хоча шлях був крутий, вони дісталися вершини до полудня."
+     },
+     {
+      "id": "subjunktionen-konzessiv-obschon-4-task",
+      "de": "Obschon die Form selten ist, verstehe ich sie.",
+      "text": "Хоча ця форма рідкісна, я її розумію."
+     },
+     {
+      "id": "v3-b1-b2-31",
+      "de": "Obschon das Haus alt ist, wirkt es sehr gepflegt.",
+      "text": "Хоча будинок старий, він має дуже доглянутий вигляд."
+     }
+    ]
+   },
+   "wenngleich": {
+    "connectorOptions": [
+     "weil",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "beziehungsweise",
+     "ansonsten"
+    ],
+    "extraWords": [
+     "statt",
+     "weil",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-konzessiv-wenngleich-1-task",
+      "de": "Wenngleich die Regel schwer ist, kann man sie üben.",
+      "text": "Хоча правило складне, його можна відпрацювати."
+     },
+     {
+      "id": "subjunktionen-konzessiv-wenngleich-2-task",
+      "de": "Wenngleich ihm die Arbeit wenig Freude macht, gibt er sich Mühe.",
+      "text": "Хоча робота не приносить йому особливої радості, він старається."
+     },
+     {
+      "id": "subjunktionen-konzessiv-wenngleich-3-task",
+      "de": "Wenngleich sie sich nicht mögen, arbeiten sie zusammen.",
+      "text": "Хоча вони не подобаються одне одному, вони працюють разом."
+     },
+     {
+      "id": "subjunktionen-konzessiv-wenngleich-4-task",
+      "de": "Wenngleich es gehoben klingt, kommt es in Texten vor.",
+      "text": "Хоча це звучить піднесено, у текстах це трапляється."
+     },
+     {
+      "id": "v3-b1-b2-32",
+      "de": "Wenngleich der Anfang schwer war, gab niemand auf.",
+      "text": "Хоча початок був важким, ніхто не здався."
+     }
+    ]
+   },
+   "wennschon": {
+    "connectorOptions": [
+     "weil",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "beziehungsweise",
+     "also"
+    ],
+    "extraWords": [
+     "weil",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-konzessiv-wennschon-1-task",
+      "de": "Wennschon die Form selten ist, solltest du sie erkennen.",
+      "text": "Хоча ця форма рідкісна, тобі варто її впізнавати."
+     },
+     {
+      "id": "subjunktionen-konzessiv-wennschon-2-task",
+      "de": "Wennschon wir wenig Zeit haben, üben wir jeden Tag.",
+      "text": "Хоча в нас мало часу, ми тренуємося щодня."
+     },
+     {
+      "id": "subjunktionen-konzessiv-wennschon-3-task",
+      "de": "Wennschon er wenig spricht, hört er genau zu.",
+      "text": "Хоча він мало говорить, він уважно слухає."
+     },
+     {
+      "id": "subjunktionen-konzessiv-wennschon-4-task",
+      "de": "Wennschon das Wort alt klingt, steht es in vielen Büchern.",
+      "text": "Хоча слово звучить старомодно, воно трапляється в багатьох книжках."
+     },
+     {
+      "id": "v3-b1-b2-33",
+      "de": "Wennschon das Essen kalt war, schmeckte es allen.",
+      "text": "Хоча їжа була холодна, вона всім сподобалася."
+     }
+    ]
+   },
+   "wohingegen": {
+    "connectorOptions": [
+     "damit",
+     "obwohl",
+     "wenn",
+     "sodass",
+     "indem",
+     "als",
+     "weil",
+     "beziehungsweise",
+     "deshalb",
+     "trotzdem"
+    ],
+    "extraWords": [
+     "damit",
+     "obwohl",
+     "wenn",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-konzessiv-wohingegen-1-task",
+      "de": "Mein Bruder hat schwarzes Haar, wohingegen meine Schwester blonde Haare hat.",
+      "text": "У мого брата чорне волосся, тоді як у моєї сестри світле."
+     },
+     {
+      "id": "subjunktionen-konzessiv-wohingegen-2-task",
+      "de": "Ich lerne morgens, wohingegen Maria abends lernt.",
+      "text": "Я вчуся вранці, тоді як Марія вчиться ввечері."
+     },
+     {
+      "id": "subjunktionen-konzessiv-wohingegen-3-task",
+      "de": "Der erste Text ist leicht, wohingegen der zweite schwer ist.",
+      "text": "Перший текст легкий, тоді як другий складний."
+     },
+     {
+      "id": "subjunktionen-konzessiv-wohingegen-4-task",
+      "de": "Peter spricht langsam, wohingegen Anna sehr schnell spricht.",
+      "text": "Петер говорить повільно, тоді як Анна говорить дуже швидко."
+     },
+     {
+      "id": "v3-b1-b2-34",
+      "de": "Im Süden scheint die Sonne, wohingegen es im Norden schneit.",
+      "text": "На півдні світить сонце, тоді як на півночі йде сніг."
+     }
+    ]
+   },
+   "indem": {
+    "connectorOptions": [
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "beziehungsweise",
+     "trotzdem"
+    ],
+    "extraWords": [
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-art-einschraenkung-indem-1-task",
+      "de": "Wir schützen die Umwelt, indem wir weniger Auto fahren.",
+      "text": "Ми захищаємо довкілля тим, що менше їздимо автомобілем."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-indem-2-task",
+      "de": "Du lernst Wörter, indem du sie oft wiederholst.",
+      "text": "Ти вчиш слова, часто їх повторюючи."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-indem-3-task",
+      "de": "Ich verbessere mein Deutsch, indem ich jeden Tag spreche.",
+      "text": "Я покращую свою німецьку тим, що розмовляю щодня."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-indem-4-task",
+      "de": "Sie spart Geld, indem sie zu Hause kocht.",
+      "text": "Вона заощаджує гроші тим, що готує вдома."
+     },
+     {
+      "id": "v3-b1-b2-35",
+      "de": "Du öffnest die Dose, indem du am Ring ziehst.",
+      "text": "Ти відкриваєш бляшанку, потягнувши за кільце."
+     }
+    ]
+   },
+   "soweit": {
+    "connectorOptions": [
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-art-einschraenkung-soweit-1-task",
+      "de": "Soweit ich weiß, ist das Kino heute geschlossen.",
+      "text": "Наскільки я знаю, кінотеатр сьогодні зачинений."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-soweit-2-task",
+      "de": "Soweit wir informiert sind, findet das Konzert statt.",
+      "text": "Наскільки нам відомо, концерт відбудеться."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-soweit-3-task",
+      "de": "Soweit mir bekannt ist, ist Herr Weber verreist.",
+      "text": "Наскільки мені відомо, пан Вебер у від'їзді."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-soweit-4-task",
+      "de": "Soweit ich es beurteilen kann, ist die Antwort richtig.",
+      "text": "Наскільки я можу судити, відповідь правильна."
+     },
+     {
+      "id": "v3-b1-b2-36",
+      "de": "Soweit ich sehe, sind alle Plätze besetzt.",
+      "text": "Наскільки я бачу, усі місця зайняті."
+     }
+    ]
+   },
+   "soviel": {
+    "connectorOptions": [
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-art-einschraenkung-soviel-1-task",
+      "de": "Soviel ich weiß, kommt Tom morgen vorbei.",
+      "text": "Наскільки я знаю, Том зайде завтра."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-soviel-2-task",
+      "de": "Soviel mir bekannt ist, hat das Museum montags geschlossen.",
+      "text": "Наскільки мені відомо, музей у понеділок зачинений."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-soviel-3-task",
+      "de": "Soviel ich mich erinnere, wohnt er in Graz.",
+      "text": "Наскільки я пам'ятаю, він живе у Граці."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-soviel-4-task",
+      "de": "Soviel ich mich auch bemühe, ich schaffe es nicht.",
+      "text": "Хоч скільки я стараюся, у мене не виходить."
+     },
+     {
+      "id": "v3-b1-b2-37",
+      "de": "Soviel man hört, zieht die Firma nach Linz um.",
+      "text": "Наскільки чути, фірма переїжджає до Лінца."
+     }
+    ]
+   },
+   "sowenig": {
+    "connectorOptions": [
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-art-einschraenkung-sowenig-1-task",
+      "de": "Sowenig er auch weiß, er redet immer viel.",
+      "text": "Хоч як мало він знає, він завжди багато говорить."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-sowenig-2-task",
+      "de": "Sowenig er auch schläft, er ist nie müde.",
+      "text": "Хоч як мало він спить, він ніколи не втомлений."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-sowenig-3-task",
+      "de": "Sowenig sie auch versteht, sie gibt nicht auf.",
+      "text": "Хоч як мало вона розуміє, вона не здається."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-sowenig-4-task",
+      "de": "Sowenig sie auch verdient, sie spart jeden Monat.",
+      "text": "Хоч як мало вона заробляє, вона щомісяця відкладає гроші."
+     },
+     {
+      "id": "v3-b1-b2-38",
+      "de": "Sowenig mir der Plan auch gefällt, ich mache mit.",
+      "text": "Хоч як мало мені подобається цей план, я беру участь."
+     }
+    ]
+   },
+   "wieweit": {
+    "connectorOptions": [
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-art-einschraenkung-wieweit-1-task",
+      "de": "Der Arzt prüft, wieweit sich das Knie beugen lässt.",
+      "text": "Лікар перевіряє, наскільки згинається коліно."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-wieweit-2-task",
+      "de": "Noch ist unklar, wieweit der Umbau die Nachbarn stört.",
+      "text": "Поки що незрозуміло, наскільки перебудова заважає сусідам."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-wieweit-3-task",
+      "de": "Man kann nicht feststellen, wieweit der Fehler das Ergebnis beeinflusst hat.",
+      "text": "Неможливо встановити, наскільки помилка вплинула на результат."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-wieweit-4-task",
+      "de": "Ich frage mich, wieweit diese Formulierung verständlich ist.",
+      "text": "Я питаю себе, наскільки зрозуміле це формулювання."
+     },
+     {
+      "id": "v3-b1-b2-39",
+      "de": "Es ist unklar, wieweit der Sturm die Ernte beschädigt hat.",
+      "text": "Незрозуміло, наскільки буря пошкодила врожай."
+     }
+    ]
+   },
+   "wo": {
+    "connectorOptions": [
+     "wohingegen",
+     "als",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "beziehungsweise",
+     "währenddessen"
+    ],
+    "extraWords": [
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt",
+     "damit"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-art-einschraenkung-wo-1-task",
+      "de": "Ich will dir helfen, wo du mir doch oft geholfen hast.",
+      "text": "Я хочу тобі допомогти, адже ти так часто мені допомагав."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-wo-2-task",
+      "de": "Nimm eine Jacke mit, wo es abends doch so kalt wird.",
+      "text": "Візьми з собою куртку, адже ввечері стає так холодно."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-wo-3-task",
+      "de": "Bleib noch ein bisschen, wo du doch schon da bist.",
+      "text": "Залишся ще трохи, раз ти вже тут."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-wo-4-task",
+      "de": "Warum fragst du mich, wo du es doch selbst weißt?",
+      "text": "Чому ти питаєш мене, якщо сам це знаєш?"
+     },
+     {
+      "id": "v3-b1-b2-40",
+      "de": "Warum nimmst du das Auto, wo du doch gleich um die Ecke wohnst?",
+      "text": "Навіщо ти береш автомобіль, якщо живеш зовсім поруч, за рогом?"
+     }
+    ]
+   },
+   "also": {
+    "connectorOptions": [
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "wohingegen"
+    ],
+    "extraWords": [
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "nachdem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-folge-also-1-task",
+      "de": "Der Laden hat schon zu, also kaufen wir morgen ein.",
+      "text": "Магазин уже зачинений, отже, ми підемо за покупками завтра."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-also-2-task",
+      "de": "Der Bus ist weg, also gehen wir zu Fuß.",
+      "text": "Автобус поїхав, отже, ми йдемо пішки."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-also-3-task",
+      "de": "Es ist spät, also müssen wir uns beeilen.",
+      "text": "Уже пізно, отже, ми мусимо поквапитися."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-also-4-task",
+      "de": "Im Zimmer brennt Licht, also ist jemand zu Hause.",
+      "text": "У кімнаті горить світло, отже, хтось є вдома."
+     },
+     {
+      "id": "v3-b1-b2-41",
+      "de": "Das Licht brennt noch, also ist jemand zu Hause.",
+      "text": "Світло ще горить, отже, хтось є вдома."
+     }
+    ]
+   },
+   "dadurch": {
+    "connectorOptions": [
+     "dafür",
+     "ansonsten",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "wohingegen"
+    ],
+    "extraWords": [
+     "dafür",
+     "ansonsten",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "ob"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-folge-dadurch-1-task",
+      "de": "Hanna übt jeden Tag, dadurch wird sie sicherer.",
+      "text": "Ганна тренується щодня, завдяки цьому вона стає впевненішою."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-dadurch-2-task",
+      "de": "Er liest viele deutsche Texte, dadurch wächst sein Wortschatz.",
+      "text": "Він читає багато німецьких текстів, завдяки цьому зростає його словниковий запас."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-dadurch-3-task",
+      "de": "Wir wiederholen die Regel, dadurch machen wir weniger Fehler.",
+      "text": "Ми повторюємо правило, завдяки цьому робимо менше помилок."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-dadurch-4-task",
+      "de": "Er trainiert jeden Tag, dadurch wird er immer schneller.",
+      "text": "Він тренується щодня, завдяки цьому стає дедалі швидшим."
+     },
+     {
+      "id": "v3-b1-b2-42",
+      "de": "Die Straße wurde verbreitert, dadurch gibt es weniger Staus.",
+      "text": "Вулицю розширили, завдяки цьому стало менше заторів."
+     }
+    ]
+   },
+   "darum": {
+    "connectorOptions": [
+     "weil",
+     "trotzdem",
+     "ansonsten",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür"
+    ],
+    "extraWords": [
+     "weil",
+     "trotzdem",
+     "ansonsten",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-folge-darum-1-task",
+      "de": "Mein Handy war leer, darum konnte ich nicht anrufen.",
+      "text": "Мій телефон розрядився, тому я не міг зателефонувати."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-darum-2-task",
+      "de": "Ich habe den Schlüssel vergessen, darum warte ich vor der Tür.",
+      "text": "Я забув ключ, тому чекаю біля дверей."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-darum-3-task",
+      "de": "Der Kuchen ist noch heiß, darum schneiden wir ihn später an.",
+      "text": "Пиріг ще гарячий, тому ми розріжемо його пізніше."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-darum-4-task",
+      "de": "Die Straße ist glatt, darum fährt er langsam.",
+      "text": "Дорога слизька, тому він їде повільно."
+     },
+     {
+      "id": "training-connector-gap-b1-b2-03",
+      "de": "Die Aufgabe ist schwer, darum frage ich.",
+      "text": "Завдання складне, тому я питаю."
+     },
+     {
+      "id": "v3-b1-b2-43",
+      "de": "Die Praxis hat heute zu, darum gehe ich morgen zum Arzt.",
+      "text": "Лікарська практика сьогодні зачинена, тому я піду до лікаря завтра."
+     }
+    ]
+   },
+   "deshalb": {
+    "connectorOptions": [
+     "weil",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten"
+    ],
+    "extraWords": [
+     "weil",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-folge-deshalb-1-task",
+      "de": "Das Baby schläft, deshalb sprechen wir leise.",
+      "text": "Немовля спить, тому ми говоримо тихо."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-deshalb-2-task",
+      "de": "Mein Zug fährt um sechs, deshalb stehe ich früh auf.",
+      "text": "Мій поїзд відправляється о шостій, тому я встаю рано."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-deshalb-3-task",
+      "de": "Es ist spät, deshalb müssen wir uns beeilen.",
+      "text": "Уже пізно, через це ми мусимо поквапитися."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-deshalb-4-task",
+      "de": "Die Heizung ist ausgefallen, deshalb tragen alle dicke Pullover.",
+      "text": "Опалення не працює, тому всі одягнені в теплі светри."
+     },
+     {
+      "id": "005",
+      "de": "Der Aufzug ist kaputt, deshalb nehmen wir die Treppe.",
+      "text": "Ліфт зламаний, тому ми йдемо сходами."
+     },
+     {
+      "id": "v3-b1-b2-44",
+      "de": "Morgen ist Feiertag, deshalb kaufen wir heute ein.",
+      "text": "Завтра свято, тому ми робимо покупки сьогодні."
+     }
+    ]
+   },
+   "deswegen": {
+    "connectorOptions": [
+     "weil",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten"
+    ],
+    "extraWords": [
+     "weil",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-folge-deswegen-1-task",
+      "de": "Nina hat morgen Geburtstag, deswegen backe ich einen Kuchen.",
+      "text": "У Ніни завтра день народження, тому я печу пиріг."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-deswegen-2-task",
+      "de": "Der Hund hat Angst vor Gewitter, deswegen bleibt er heute im Haus.",
+      "text": "Собака боїться грози, тому сьогодні вона залишається в домі."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-deswegen-3-task",
+      "de": "Ich habe meine Brille verloren, deswegen sehe ich schlecht.",
+      "text": "Я загубив окуляри, тому погано бачу."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-deswegen-4-task",
+      "de": "Die Suppe war zu salzig, deswegen hat sie niemand gegessen.",
+      "text": "Суп був занадто солоний, через це його ніхто не їв."
+     },
+     {
+      "id": "training-connector-gap-b1-b2-04",
+      "de": "Ich lerne jeden Tag, deswegen spreche ich sicherer.",
+      "text": "Я вчуся щодня, тому говорю впевненіше."
+     },
+     {
+      "id": "v3-b1-b2-45",
+      "de": "Mein Fahrrad hat einen Platten, deswegen komme ich zu Fuß.",
+      "text": "У мого велосипеда пробите колесо, тому я прийду пішки."
+     }
+    ]
+   },
+   "folglich": {
+    "connectorOptions": [
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "als"
+    ],
+    "extraWords": [
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "sobald"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-folge-folglich-1-task",
+      "de": "Das Lager ist leer, folglich müssen wir neue Ware bestellen.",
+      "text": "Склад порожній, отже, ми мусимо замовити новий товар."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-folglich-2-task",
+      "de": "Die Brücke ist gesperrt, folglich fahren wir einen Umweg.",
+      "text": "Міст закрито, отже, ми їдемо в об'їзд."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-folglich-3-task",
+      "de": "Der Mietvertrag endet im Juni, folglich suchen wir eine neue Wohnung.",
+      "text": "Договір оренди закінчується в червні, отже, ми шукаємо нове житло."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-folglich-4-task",
+      "de": "Die Zahlen stimmen nicht, folglich muss der Bericht korrigiert werden.",
+      "text": "Цифри не сходяться, отже, звіт треба виправити."
+     },
+     {
+      "id": "v3-b1-b2-46",
+      "de": "Niemand hat sich angemeldet, folglich fällt der Ausflug aus.",
+      "text": "Ніхто не записався, отже, екскурсія не відбудеться."
+     }
+    ]
+   },
+   "anschließend": {
+    "connectorOptions": [
+     "außerdem",
+     "sonst",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem"
+    ],
+    "extraWords": [
+     "außerdem",
+     "sonst",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zeit-anschlie-end-1-task",
+      "de": "Zuerst lerne ich Grammatik, anschließend übe ich das Sprechen.",
+      "text": "Спочатку я вчу граматику, після цього тренуюся говорити."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-anschlie-end-2-task",
+      "de": "Am Morgen trinke ich Kaffee, anschließend fahre ich zur Arbeit.",
+      "text": "Уранці я п'ю каву, після цього їду на роботу."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-anschlie-end-3-task",
+      "de": "Vor dem Kurs wiederhole ich Wörter, anschließend mache ich Übungen.",
+      "text": "Перед курсом я повторюю слова, після цього роблю вправи."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-anschlie-end-4-task",
+      "de": "Im November zog ich nach Wien, anschließend suchte ich eine Arbeit.",
+      "text": "У листопаді я переїхав до Відня, після цього шукав роботу."
+     },
+     {
+      "id": "v3-b1-b2-47",
+      "de": "Wir besichtigen die Altstadt, anschließend essen wir am Hafen.",
+      "text": "Ми оглядаємо старе місто, після цього обідаємо в порту."
+     }
+    ]
+   },
+   "danach": {
+    "connectorOptions": [
+     "davor",
+     "sonst",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem"
+    ],
+    "extraWords": [
+     "nachdem",
+     "davor",
+     "sonst",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zeit-danach-1-task",
+      "de": "Zuerst lerne ich Grammatik, danach übe ich das Sprechen.",
+      "text": "Спочатку я вчу граматику, потім тренуюся говорити."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-danach-2-task",
+      "de": "Am Morgen trinke ich Kaffee, danach fahre ich zur Arbeit.",
+      "text": "Уранці я п'ю каву, потім їду на роботу."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-danach-3-task",
+      "de": "Vor dem Kurs wiederhole ich Wörter, danach mache ich Übungen.",
+      "text": "Перед курсом я повторюю слова, потім роблю вправи."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-danach-4-task",
+      "de": "Im November kam ich nach Wien, danach lernte ich jeden Tag Deutsch.",
+      "text": "У листопаді я приїхав до Відня, після цього я щодня вчив німецьку."
+     },
+     {
+      "id": "v3-b1-b2-48",
+      "de": "Zuerst streichen wir die Wand, danach hängen wir die Bilder auf.",
+      "text": "Спочатку ми фарбуємо стіну, після цього вішаємо картини."
+     }
+    ]
+   },
+   "dann": {
+    "connectorOptions": [
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst"
+    ],
+    "extraWords": [
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zeit-dann-1-task",
+      "de": "Zuerst lerne ich Grammatik, dann übe ich das Sprechen.",
+      "text": "Спочатку я вчу граматику, тоді тренуюся говорити."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-dann-2-task",
+      "de": "Am Morgen trinke ich Kaffee, dann fahre ich zur Arbeit.",
+      "text": "Уранці я п'ю каву, тоді їду на роботу."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-dann-3-task",
+      "de": "Vor dem Kurs wiederhole ich Wörter, dann mache ich Übungen.",
+      "text": "Перед курсом я повторюю слова, тоді роблю вправи."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-dann-4-task",
+      "de": "Im November kam ich nach Wien, dann lernte ich jeden Tag Deutsch.",
+      "text": "У листопаді я приїхав до Відня, потім я щодня вчив німецьку."
+     },
+     {
+      "id": "v3-b1-b2-49",
+      "de": "Erst putzt er die Schuhe, dann geht er los.",
+      "text": "Спочатку він чистить взуття, потім вирушає."
+     }
+    ]
+   },
+   "darauf": {
+    "connectorOptions": [
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst"
+    ],
+    "extraWords": [
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zeit-darauf-1-task",
+      "de": "Er klingelte, darauf öffnete sie die Tür.",
+      "text": "Він подзвонив, після цього вона відчинила двері."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-darauf-2-task",
+      "de": "Der Lehrer stellte eine Frage, darauf wurde es still.",
+      "text": "Учитель поставив запитання, після цього стало тихо."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-darauf-3-task",
+      "de": "Das Licht ging aus, darauf suchten wir eine Kerze.",
+      "text": "Світло згасло, після цього ми почали шукати свічку."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-darauf-4-task",
+      "de": "Im November kam ich nach Wien, darauf lernte ich jeden Tag Deutsch.",
+      "text": "У листопаді я приїхав до Відня, слідом за цим я щодня вчив німецьку."
+     },
+     {
+      "id": "v3-b1-b2-50",
+      "de": "Der Dirigent hob den Stab, darauf begann das Orchester zu spielen.",
+      "text": "Диригент підняв паличку, після чого оркестр почав грати."
+     }
+    ]
+   },
+   "davor": {
+    "connectorOptions": [
+     "danach",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst"
+    ],
+    "extraWords": [
+     "bevor",
+     "danach",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zeit-davor-1-task",
+      "de": "Um 18 Uhr gehe ich zum Kurs, davor mache ich Hausaufgaben.",
+      "text": "О 18-й я йду на курс, а перед тим роблю домашнє завдання."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-davor-2-task",
+      "de": "Um zehn beginnt die Besprechung, davor trinke ich einen Tee.",
+      "text": "О десятій починається нарада, а перед тим я вип'ю чаю."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-davor-3-task",
+      "de": "Heute arbeitet sie im Büro, davor war sie Lehrerin.",
+      "text": "Зараз вона працює в офісі, а до того була вчителькою."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-davor-4-task",
+      "de": "Vor der Prüfung wiederhole ich Wörter, davor lese ich die Regel.",
+      "text": "Перед іспитом я повторюю слова, а перед тим читаю правило."
+     },
+     {
+      "id": "v3-b1-b2-51",
+      "de": "Um neun beginnt die Sitzung, davor trinke ich einen Tee.",
+      "text": "О дев'ятій починається засідання, а перед тим я вип'ю чаю."
+     }
+    ]
+   },
+   "währenddessen": {
+    "connectorOptions": [
+     "während",
+     "danach",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst"
+    ],
+    "extraWords": [
+     "während",
+     "danach",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zeit-w-hrenddessen-1-task",
+      "de": "Ich räume auf, währenddessen kannst du die Übung machen.",
+      "text": "Я прибираю, а ти тим часом можеш зробити вправу."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-w-hrenddessen-2-task",
+      "de": "Mein Bruder fuhr einkaufen, währenddessen kochte ich.",
+      "text": "Мій брат поїхав за покупками, а я тим часом готував."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-w-hrenddessen-3-task",
+      "de": "Der Lehrer erklärt die Regel, währenddessen machen die Schüler Notizen.",
+      "text": "Учитель пояснює правило, а учні тим часом роблять нотатки."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-w-hrenddessen-4-task",
+      "de": "Sie las den Text, währenddessen suchte ich die Wörter.",
+      "text": "Вона читала текст, а я тим часом шукав слова."
+     },
+     {
+      "id": "v3-b1-b2-52",
+      "de": "Papa parkt das Auto, währenddessen kaufe ich die Eintrittskarten.",
+      "text": "Тато паркує автомобіль, а я тим часом купую квитки."
+     }
+    ]
+   },
+   "allerdings": {
+    "connectorOptions": [
+     "obwohl",
+     "deshalb",
+     "dafür",
+     "ansonsten",
+     "also",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen"
+    ],
+    "extraWords": [
+     "obwohl",
+     "deshalb",
+     "dafür",
+     "ansonsten",
+     "also",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-allerdings-1-task",
+      "de": "Ich würde gern kommen, allerdings habe ich keine Zeit.",
+      "text": "Я б залюбки прийшов, однак не маю часу."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-allerdings-2-task",
+      "de": "Das Hotel liegt direkt am Meer, allerdings ist es teuer.",
+      "text": "Готель стоїть прямо біля моря, однак він дорогий."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-allerdings-3-task",
+      "de": "Tanja hat gute Noten, allerdings nicht in Mathe.",
+      "text": "У Тані добрі оцінки, однак не з математики."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-allerdings-4-task",
+      "de": "Der Kurs ist nützlich, allerdings ist er teuer.",
+      "text": "Курс корисний, однак він дорогий."
+     },
+     {
+      "id": "training-connector-gap-b1-b2-05",
+      "de": "Der Film war interessant, allerdings war ich müde.",
+      "text": "Фільм був цікавий, однак я був утомлений."
+     },
+     {
+      "id": "v3-b1-b2-53",
+      "de": "Das Hotel liegt direkt am Strand, allerdings ist es im Sommer sehr laut.",
+      "text": "Готель стоїть прямо на пляжі, однак улітку там дуже гамірно."
+     }
+    ]
+   },
+   "außerdem": {
+    "connectorOptions": [
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür"
+    ],
+    "extraWords": [
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-au-erdem-1-task",
+      "de": "Sie spricht gut Deutsch, außerdem lernt sie Englisch.",
+      "text": "Вона добре говорить німецькою, крім того, вчить англійську."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-au-erdem-2-task",
+      "de": "Ich brauche Mehl, außerdem brauche ich zwei Eier.",
+      "text": "Мені потрібне борошно, крім того, мені потрібні два яйця."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-au-erdem-3-task",
+      "de": "Das Fahrrad ist leicht, außerdem hat es gute Bremsen.",
+      "text": "Велосипед легкий, крім того, у нього хороші гальма."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-au-erdem-4-task",
+      "de": "Der Kurs ist nützlich, außerdem ist er kostenlos.",
+      "text": "Курс корисний, крім того, він безкоштовний."
+     },
+     {
+      "id": "v3-b1-b2-54",
+      "de": "Die Tasche ist leicht, außerdem passt sie unter jeden Sitz.",
+      "text": "Сумка легка, крім того, вона вміщається під будь-яке сидіння."
+     }
+    ]
+   },
+   "bloß": {
+    "connectorOptions": [
+     "also",
+     "deshalb",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "indem"
+    ],
+    "extraWords": [
+     "also",
+     "deshalb",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "indem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-blo-1-task",
+      "de": "Die Jacke gefällt mir, bloß passt sie mir nicht.",
+      "text": "Куртка мені подобається, тільки вона мені не підходить за розміром."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-blo-2-task",
+      "de": "Ich liebe Milchreis, bloß bekomme ich von Milch Bauchschmerzen.",
+      "text": "Я обожнюю молочний рис, тільки від молока в мене болить живіт."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-blo-3-task",
+      "de": "Die Aufgabe ist klar, bloß ist sie sehr lang.",
+      "text": "Завдання зрозуміле, тільки воно дуже довге."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-blo-4-task",
+      "de": "Ich helfe dir, bloß habe ich wenig Zeit.",
+      "text": "Я допоможу тобі, тільки в мене мало часу."
+     },
+     {
+      "id": "v3-b1-b2-55",
+      "de": "Der Mantel gefällt mir, bloß ist er viel zu teuer.",
+      "text": "Пальто мені подобається, тільки воно надто дороге."
+     }
+    ]
+   },
+   "dabei": {
+    "connectorOptions": [
+     "deshalb",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "also",
+     "wohingegen"
+    ],
+    "extraWords": [
+     "deshalb",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "also",
+     "bevor"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-dabei-1-task",
+      "de": "Der Drucker streikt schon wieder, dabei ist er ganz neu.",
+      "text": "Принтер знову не працює, а він же зовсім новий."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-dabei-2-task",
+      "de": "Lukas friert, dabei trägt er zwei Pullover.",
+      "text": "Лукас мерзне, а на ньому ж два светри."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-dabei-3-task",
+      "de": "Die Zeichnung ist zerrissen, dabei fand ich sie gelungen.",
+      "text": "Малюнок порваний, а я ж вважав його вдалим."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-dabei-4-task",
+      "de": "Sie kam zu spät, dabei war sie früh losgegangen.",
+      "text": "Вона запізнилася, а вийшла ж рано."
+     },
+     {
+      "id": "v3-b1-b2-56",
+      "de": "Sie friert schon wieder, dabei trägt sie zwei Pullover.",
+      "text": "Вона знову мерзне, а на ній же два светри."
+     }
+    ]
+   },
+   "dennoch": {
+    "connectorOptions": [
+     "obwohl",
+     "deshalb",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "also"
+    ],
+    "extraWords": [
+     "obwohl",
+     "deshalb",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "also"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-dennoch-1-task",
+      "de": "Der Weg war gefährlich, dennoch kehrte niemand um.",
+      "text": "Шлях був небезпечний, та попри це ніхто не повернув назад."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-dennoch-2-task",
+      "de": "Mia hat wenig Geld, dennoch reist sie viel.",
+      "text": "У Мії мало грошей, та попри це вона багато подорожує."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-dennoch-3-task",
+      "de": "Das Team spielte schwach, dennoch gewann es knapp.",
+      "text": "Команда грала слабко, та попри це виграла з мінімальною перевагою."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-dennoch-4-task",
+      "de": "Die Aufgabe ist schwer, dennoch versuche ich es noch einmal.",
+      "text": "Завдання складне, та попри це я спробую ще раз."
+     },
+     {
+      "id": "training-connector-gap-b1-b2-02",
+      "de": "Ich bin müde, dennoch lerne ich weiter.",
+      "text": "Я втомлений, та попри це вчуся далі."
+     },
+     {
+      "id": "v3-b1-b2-57",
+      "de": "Der Test war schwer, dennoch haben alle bestanden.",
+      "text": "Тест був складний, та попри це всі його склали."
+     }
+    ]
+   },
+   "jedoch": {
+    "connectorOptions": [
+     "obwohl",
+     "deshalb",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "also"
+    ],
+    "extraWords": [
+     "obwohl",
+     "deshalb",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "also"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-jedoch-1-task",
+      "de": "Der Laptop ist schnell, jedoch hält der Akku nicht lange.",
+      "text": "Ноутбук швидкий, проте акумулятор тримає недовго."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-jedoch-2-task",
+      "de": "Die Idee gefällt uns, jedoch fehlt das Geld dafür.",
+      "text": "Ідея нам подобається, проте на неї немає грошей."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-jedoch-3-task",
+      "de": "Im Regal stehen Tassen und Teller, jedoch keine Gläser.",
+      "text": "На полиці стоять чашки й тарілки, проте немає склянок."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-jedoch-4-task",
+      "de": "Der Text ist kurz, jedoch ist er schwierig.",
+      "text": "Текст короткий, проте складний."
+     },
+     {
+      "id": "training-connector-gap-b1-b2-06",
+      "de": "Das Zimmer ist klein, jedoch hat es einen Balkon.",
+      "text": "Кімната маленька, проте в ній є балкон."
+     },
+     {
+      "id": "v3-b1-b2-58",
+      "de": "Die Ausstellung ist klein, jedoch lohnt sich der Besuch.",
+      "text": "Виставка невелика, проте її варто відвідати."
+     }
+    ]
+   },
+   "trotzdem": {
+    "connectorOptions": [
+     "obwohl",
+     "deshalb",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "also",
+     "außerdem"
+    ],
+    "extraWords": [
+     "obwohl",
+     "deshalb",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "also",
+     "außerdem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-trotzdem-1-task",
+      "de": "Der Kaffee ist kalt, trotzdem trinke ich ihn.",
+      "text": "Кава холодна, а я все одно її п'ю."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-trotzdem-2-task",
+      "de": "Die Karten waren teuer, trotzdem kaufte Paul zwei.",
+      "text": "Квитки були дорогі, а Пауль усе одно купив два."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-trotzdem-3-task",
+      "de": "Ich bin müde, trotzdem lerne ich weiter.",
+      "text": "Я втомлений, а все одно вчуся далі."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-trotzdem-4-task",
+      "de": "Die Aufgabe ist schwer, trotzdem löse ich sie.",
+      "text": "Завдання складне, а я все одно його розв'язую."
+     },
+     {
+      "id": "v3-b1-b2-59",
+      "de": "Er hat sich beeilt, trotzdem war der Zug schon weg.",
+      "text": "Він поспішав, а поїзд усе одно вже поїхав."
+     }
+    ]
+   },
+   "ansonsten": {
+    "connectorOptions": [
+     "wenn",
+     "deshalb",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "also",
+     "trotzdem",
+     "außerdem"
+    ],
+    "extraWords": [
+     "wenn",
+     "deshalb",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "also",
+     "trotzdem",
+     "außerdem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-sonstige-ansonsten-1-task",
+      "de": "Zieh dich warm an, ansonsten wirst du krank.",
+      "text": "Одягнися тепло, інакше захворієш."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-ansonsten-2-task",
+      "de": "Speichere die Nummer, ansonsten vergisst du sie.",
+      "text": "Збережи номер, інакше ти його забудеш."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-ansonsten-3-task",
+      "de": "Sprich bitte leiser, ansonsten fange ich nicht an.",
+      "text": "Говори, будь ласка, тихіше, інакше я не почну."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-ansonsten-4-task",
+      "de": "Nimm ein Taxi, ansonsten verpasst du den Flug.",
+      "text": "Візьми таксі, інакше ти запізнишся на літак."
+     },
+     {
+      "id": "v3-b1-b2-60",
+      "de": "Gieß die Blumen heute noch, ansonsten vertrocknen sie.",
+      "text": "Полий квіти ще сьогодні, інакше вони засохнуть."
+     }
+    ]
+   },
+   "dafür": {
+    "connectorOptions": [
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach"
+    ],
+    "extraWords": [
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-sonstige-daf-r-1-task",
+      "de": "Wir wollen den Sonnenaufgang sehen, dafür stehen wir früh auf.",
+      "text": "Ми хочемо побачити схід сонця, для цього ми рано встаємо."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-daf-r-2-task",
+      "de": "Nächste Woche streichen wir die Küche, dafür brauchen wir noch Farbe.",
+      "text": "Наступного тижня ми фарбуємо кухню, для цього нам ще потрібна фарба."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-daf-r-3-task",
+      "de": "Die Wohnung ist klein, dafür ist sie sehr günstig.",
+      "text": "Квартира маленька, зате дуже недорога."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-daf-r-4-task",
+      "de": "Ich habe wenig Zeit, dafür habe ich einen guten Plan.",
+      "text": "У мене мало часу, зате є добрий план."
+     },
+     {
+      "id": "v3-b1-b2-61",
+      "de": "Das Zimmer hat keinen Balkon, dafür ist der Ausblick herrlich.",
+      "text": "У кімнаті немає балкона, зате краєвид чудовий."
+     }
+    ]
+   },
+   "ferner": {
+    "connectorOptions": [
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "sonst",
+     "danach",
+     "davor"
+    ],
+    "extraWords": [
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "sonst",
+     "danach",
+     "davor"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-sonstige-ferner-1-task",
+      "de": "Wir brauchen einen Hammer, ferner brauchen wir Nägel.",
+      "text": "Нам потрібен молоток, а також нам потрібні цвяхи."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-ferner-2-task",
+      "de": "Der Vertrag regelt den Lohn, ferner nennt er die Arbeitszeiten.",
+      "text": "Договір визначає зарплату, а також у ньому вказано робочий час."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-ferner-3-task",
+      "de": "Der Kurs ist nützlich, ferner ist er kostenlos.",
+      "text": "Курс корисний, а також він безкоштовний."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-ferner-4-task",
+      "de": "Wir wiederholen Grammatik, ferner üben wir das Sprechen.",
+      "text": "Ми повторюємо граматику, а також тренуємо мовлення."
+     },
+     {
+      "id": "v3-b1-b2-62",
+      "de": "Der Preis enthält das Frühstück, ferner sind alle Führungen inbegriffen.",
+      "text": "Ціна включає сніданок, а також у неї входять усі екскурсії."
+     }
+    ]
+   },
+   "beziehungsweise": {
+    "connectorOptions": [
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "jedoch"
+    ],
+    "extraWords": [
+     "aber",
+     "sondern",
+     "denn",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "als",
+     "statt",
+     "weil",
+     "damit"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-sonstige-beziehungsweise-1-task",
+      "de": "Tanja wohnt in München beziehungsweise am Rand von München.",
+      "text": "Таня живе в Мюнхені, точніше, на околиці Мюнхена."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-beziehungsweise-2-task",
+      "de": "Lena und Max wohnen in Köln beziehungsweise Bonn.",
+      "text": "Лена і Макс живуть відповідно в Кельні та Бонні."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-beziehungsweise-3-task",
+      "de": "Wir suchen eine Mitarbeiterin beziehungsweise einen Mitarbeiter.",
+      "text": "Ми шукаємо співробітницю або співробітника."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-beziehungsweise-4-task",
+      "de": "Das Treffen ist online beziehungsweise in einem Videoanruf.",
+      "text": "Зустріч онлайн, точніше, у відеодзвінку."
+     },
+     {
+      "id": "v3-b1-b2-63",
+      "de": "Die Kinder sind sechs beziehungsweise neun Jahre alt.",
+      "text": "Дітям відповідно шість і дев'ять років."
+     }
+    ]
+   },
+   "respektive": {
+    "connectorOptions": [
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "dafür"
+    ],
+    "extraWords": [
+     "aber",
+     "sondern",
+     "denn",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "statt",
+     "weil",
+     "damit",
+     "obwohl"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-sonstige-respektive-1-task",
+      "de": "München erreichst du mit dem Flugzeug respektive mit der Bahn.",
+      "text": "До Мюнхена можна дістатися літаком або поїздом."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-respektive-2-task",
+      "de": "Der Unterricht findet vor Ort respektive online statt.",
+      "text": "Заняття відбуваються на місці або онлайн."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-respektive-3-task",
+      "de": "Wir suchen eine Kandidatin respektive einen Kandidaten.",
+      "text": "Ми шукаємо кандидатку або кандидата."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-respektive-4-task",
+      "de": "Er arbeitet im Büro respektive zu Hause.",
+      "text": "Він працює в офісі або вдома."
+     },
+     {
+      "id": "v3-b1-b2-64",
+      "de": "Der Kurs dauert drei respektive fünf Tage.",
+      "text": "Курс триває відповідно три або п'ять днів."
+     }
+    ]
+   },
+   "sonst": {
+    "connectorOptions": [
+     "wenn",
+     "deshalb",
+     "also",
+     "trotzdem",
+     "außerdem",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür"
+    ],
+    "extraWords": [
+     "wenn",
+     "deshalb",
+     "also",
+     "trotzdem",
+     "außerdem",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-sonstige-sonst-1-task",
+      "de": "Stell die Milch in den Kühlschrank, sonst wird sie sauer.",
+      "text": "Постав молоко в холодильник, інакше воно скисне."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-sonst-2-task",
+      "de": "Du musst üben, sonst vergisst du die Regel.",
+      "text": "Ти маєш тренуватися, інакше забудеш правило."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-sonst-3-task",
+      "de": "Beeil dich, sonst fährt der Bus ab.",
+      "text": "Поквапся, інакше автобус поїде."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-sonst-4-task",
+      "de": "Schreib das Wort auf, sonst vergisst du es.",
+      "text": "Запиши слово, інакше ти його забудеш."
+     },
+     {
+      "id": "v3-b1-b2-65",
+      "de": "Schreib es dir auf, sonst vergisst du es wieder.",
+      "text": "Запиши це собі, інакше ти знову забудеш."
+     }
+    ]
+   }
+  },
+  "C1-C2": {
+   "allein": {
+    "connectorOptions": [
+     "außer",
+     "ausgenommen",
+     "beziehungsweise",
+     "statt",
+     "ansonsten",
+     "geschweige denn",
+     "respektive",
+     "indes",
+     "indessen",
+     "gleichwie"
+    ],
+    "extraWords": [
+     "oder",
+     "sondern",
+     "denn",
+     "und",
+     "außer",
+     "ausgenommen",
+     "beziehungsweise",
+     "weil",
+     "damit",
+     "obwohl"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-2-allein-1-task",
+      "de": "Der Wille war da, allein die Kraft reichte nicht.",
+      "text": "Бажання було, та тільки сил не вистачило."
+     },
+     {
+      "id": "konjunktionen-a-z-2-allein-2-task",
+      "de": "Der Plan ist richtig, allein die Umsetzung ist schwierig.",
+      "text": "План правильний, та тільки втілити його складно."
+     },
+     {
+      "id": "konjunktionen-a-z-2-allein-3-task",
+      "de": "Die Lösung ist möglich, allein sie kostet viel Zeit.",
+      "text": "Рішення можливе, та тільки воно потребує багато часу."
+     },
+     {
+      "id": "konjunktionen-a-z-2-allein-4-task",
+      "de": "Das Angebot klingt gut, allein mir fehlt das Geld.",
+      "text": "Пропозиція звучить добре, та тільки мені бракує грошей."
+     },
+     {
+      "id": "v3-c1-c2-01",
+      "de": "Er wollte helfen, allein ihm fehlte die Zeit.",
+      "text": "Він хотів допомогти, та тільки йому бракувало часу."
+     }
+    ]
+   },
+   "ausgenommen": {
+    "connectorOptions": [
+     "allein",
+     "beziehungsweise",
+     "statt",
+     "ansonsten",
+     "geschweige denn",
+     "respektive",
+     "indes",
+     "indessen",
+     "gleichwie",
+     "je ... desto"
+    ],
+    "extraWords": [
+     "oder",
+     "sondern",
+     "denn",
+     "und",
+     "allein",
+     "beziehungsweise",
+     "aber",
+     "damit",
+     "obwohl",
+     "wenn"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-2-ausgenommen-1-task",
+      "de": "Alle können teilnehmen, ausgenommen Kinder unter sechs Jahren.",
+      "text": "Участь можуть брати всі, за винятком дітей до шести років."
+     },
+     {
+      "id": "konjunktionen-a-z-2-ausgenommen-2-task",
+      "de": "Wir gehen spazieren, ausgenommen es regnet.",
+      "text": "Ми підемо гуляти, за винятком випадку, коли йтиме дощ."
+     },
+     {
+      "id": "konjunktionen-a-z-2-ausgenommen-3-task",
+      "de": "Petra stimmt allen zu, ausgenommen du bist dagegen.",
+      "text": "Петра з усіма погоджується, за винятком випадку, коли ти проти."
+     },
+     {
+      "id": "konjunktionen-a-z-2-ausgenommen-4-task",
+      "de": "Die Bibliothek ist täglich geöffnet, ausgenommen an Feiertagen.",
+      "text": "Бібліотека відчинена щодня, за винятком свят."
+     },
+     {
+      "id": "training-connector-gap-c1-c2-02",
+      "de": "Die Regel gilt für alle, ausgenommen den Vorsitzenden.",
+      "text": "Правило діє для всіх, за винятком голови."
+     },
+     {
+      "id": "v3-c1-c2-02",
+      "de": "Das Museum zeigt alle Werke, ausgenommen einige empfindliche Zeichnungen.",
+      "text": "Музей показує всі твори, за винятком кількох крихких малюнків."
+     }
+    ]
+   },
+   "außer": {
+    "connectorOptions": [
+     "allein",
+     "beziehungsweise",
+     "statt",
+     "ansonsten",
+     "geschweige denn",
+     "respektive",
+     "indes",
+     "indessen",
+     "gleichwie",
+     "je ... desto"
+    ],
+    "extraWords": [
+     "sondern",
+     "denn",
+     "und",
+     "allein",
+     "beziehungsweise",
+     "aber",
+     "oder",
+     "obwohl",
+     "wenn",
+     "während"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-2-au-er-1-task",
+      "de": "Wir fahren ans Meer, außer es stürmt.",
+      "text": "Ми поїдемо до моря, хіба що буде шторм."
+     },
+     {
+      "id": "konjunktionen-a-z-2-au-er-2-task",
+      "de": "Ich nehme den Zug, außer du holst mich ab.",
+      "text": "Я поїду поїздом, хіба що ти мене забереш."
+     },
+     {
+      "id": "konjunktionen-a-z-2-au-er-3-task",
+      "de": "Sie fährt mit dem Rad, außer wenn es schneit.",
+      "text": "Вона їздить велосипедом, крім тих випадків, коли йде сніг."
+     },
+     {
+      "id": "konjunktionen-a-z-2-au-er-4-task",
+      "de": "Über den Unfall weiß man nichts, außer dass niemand verletzt wurde.",
+      "text": "Про аварію нічого не відомо, крім того, що ніхто не постраждав."
+     },
+     {
+      "id": "training-connector-gap-c1-c2-03",
+      "de": "Der Vertrag verlängert sich, außer eine Partei kündigt rechtzeitig.",
+      "text": "Договір подовжується, хіба що одна зі сторін вчасно його розірве."
+     },
+     {
+      "id": "v3-c1-c2-03",
+      "de": "Niemand kannte das Passwort, außer dem Administrator.",
+      "text": "Ніхто не знав пароля, крім адміністратора."
+     }
+    ]
+   },
+   "geschweige denn": {
+    "connectorOptions": [
+     "außer",
+     "allein",
+     "ausgenommen",
+     "beziehungsweise",
+     "statt",
+     "ansonsten",
+     "respektive",
+     "indes",
+     "indessen",
+     "gleichwie"
+    ],
+    "extraWords": [
+     "und",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "beziehungsweise",
+     "aber",
+     "oder",
+     "sondern",
+     "wenn",
+     "während"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-2-geschweige-denn-1-task",
+      "de": "Ich habe keine Zeit, geschweige denn genug Energie.",
+      "text": "У мене немає часу, не кажучи вже про сили."
+     },
+     {
+      "id": "konjunktionen-a-z-2-geschweige-denn-2-task",
+      "de": "Er kann kaum lesen, geschweige denn lange Texte schreiben.",
+      "text": "Він ледве вміє читати, не кажучи вже про те, щоб писати довгі тексти."
+     },
+     {
+      "id": "konjunktionen-a-z-2-geschweige-denn-3-task",
+      "de": "Wir haben kein Auto, geschweige denn ein großes Haus.",
+      "text": "У нас немає автомобіля, не кажучи вже про великий будинок."
+     },
+     {
+      "id": "konjunktionen-a-z-2-geschweige-denn-4-task",
+      "de": "Sie versteht A1 noch nicht, geschweige denn B2.",
+      "text": "Вона ще не розуміє A1, не кажучи вже про B2."
+     },
+     {
+      "id": "training-connector-gap-c1-c2-04",
+      "de": "Ich habe keine Zeit für eine Pause, geschweige denn für Urlaub.",
+      "text": "У мене немає часу на перерву, не кажучи вже про відпустку."
+     },
+     {
+      "id": "007",
+      "de": "Er hatte kaum Zeit zum Frühstücken, geschweige denn zum Zeitunglesen.",
+      "text": "У нього ледве вистачило часу на сніданок, не кажучи вже про читання газети."
+     },
+     {
+      "id": "v3-c1-c2-04",
+      "de": "Sie kann kaum stehen, geschweige denn tanzen.",
+      "text": "Вона ледве стоїть, не кажучи вже про танці."
+     }
+    ]
+   },
+   "beziehungsweise": {
+    "connectorOptions": [
+     "außer",
+     "allein",
+     "ausgenommen",
+     "statt",
+     "ansonsten",
+     "indes",
+     "indessen",
+     "gleichwie",
+     "geschweige denn",
+     "je ... desto"
+    ],
+    "extraWords": [
+     "außer",
+     "allein",
+     "ausgenommen",
+     "aber",
+     "sondern",
+     "denn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-2-beziehungsweise-1-task",
+      "de": "Ich wohne in Wien beziehungsweise im Randgebiet von Wien.",
+      "text": "Я живу у Відні, точніше, на околиці Відня."
+     },
+     {
+      "id": "konjunktionen-a-z-2-beziehungsweise-2-task",
+      "de": "Die Kurse finden Montag beziehungsweise Dienstag statt.",
+      "text": "Курси проходять у понеділок або у вівторок."
+     },
+     {
+      "id": "konjunktionen-a-z-2-beziehungsweise-3-task",
+      "de": "Wir suchen eine Lehrerin beziehungsweise einen Lehrer.",
+      "text": "Ми шукаємо вчительку або вчителя."
+     },
+     {
+      "id": "konjunktionen-a-z-2-beziehungsweise-4-task",
+      "de": "Er arbeitet online beziehungsweise im Homeoffice.",
+      "text": "Він працює онлайн, точніше, з дому."
+     },
+     {
+      "id": "v3-c1-c2-05",
+      "de": "Die Anträge werden am Montag beziehungsweise am Dienstag bearbeitet.",
+      "text": "Заяви розглядають у понеділок або у вівторок."
+     }
+    ]
+   },
+   "respektive": {
+    "connectorOptions": [
+     "außer",
+     "allein",
+     "ausgenommen",
+     "statt",
+     "ansonsten",
+     "indes",
+     "indessen",
+     "gleichwie",
+     "geschweige denn",
+     "je ... desto"
+    ],
+    "extraWords": [
+     "außer",
+     "allein",
+     "ausgenommen",
+     "aber",
+     "sondern",
+     "denn",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-2-respektive-1-task",
+      "de": "Ich wohne in Wien respektive im Randgebiet von Wien.",
+      "text": "Я живу у Відні, або точніше, на околиці Відня."
+     },
+     {
+      "id": "konjunktionen-a-z-2-respektive-2-task",
+      "de": "Die Kurse finden Montag respektive Dienstag statt.",
+      "text": "Курси проходять у понеділок чи у вівторок."
+     },
+     {
+      "id": "konjunktionen-a-z-2-respektive-3-task",
+      "de": "Wir suchen eine Lehrerin respektive einen Lehrer.",
+      "text": "Ми шукаємо викладачку або викладача."
+     },
+     {
+      "id": "konjunktionen-a-z-2-respektive-4-task",
+      "de": "Er arbeitet online respektive im Homeoffice.",
+      "text": "Він працює онлайн, або точніше, з дому."
+     },
+     {
+      "id": "v3-c1-c2-06",
+      "de": "Die beiden Besten erhalten Gold respektive Silber.",
+      "text": "Двоє найкращих отримають відповідно золото і срібло."
+     }
+    ]
+   },
+   "indes": {
+    "connectorOptions": [
+     "statt",
+     "allein",
+     "ausgenommen",
+     "beziehungsweise",
+     "außer",
+     "ansonsten",
+     "gleichwie",
+     "geschweige denn",
+     "respektive",
+     "je ... desto"
+    ],
+    "extraWords": [
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "sobald",
+     "als",
+     "statt",
+     "weil"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-weitere-indes-1-task",
+      "de": "Indes ich arbeitete, las er ein Buch.",
+      "text": "У той час як я працював, він читав книжку."
+     },
+     {
+      "id": "subjunktionen-weitere-indes-2-task",
+      "de": "Indes sie kochte, räumte er die Küche auf.",
+      "text": "У той час як вона готувала, він прибирав кухню."
+     },
+     {
+      "id": "subjunktionen-weitere-indes-3-task",
+      "de": "Indes sie den Brief schrieb, wartete er draußen.",
+      "text": "У той час як вона писала листа, він чекав надворі."
+     },
+     {
+      "id": "subjunktionen-weitere-indes-4-task",
+      "de": "Indes der Zug stand, stiegen die Fahrgäste aus.",
+      "text": "У той час як поїзд стояв, пасажири виходили."
+     },
+     {
+      "id": "008",
+      "de": "Die Nachfrage steigt, die Preise bleiben indes stabil.",
+      "text": "Попит зростає, ціни ж залишаються стабільними."
+     },
+     {
+      "id": "v3-c1-c2-07",
+      "de": "Der Vertrag war unterschrieben, die Zweifel blieben indes bestehen.",
+      "text": "Договір було підписано, сумніви ж залишилися."
+     }
+    ]
+   },
+   "indessen": {
+    "connectorOptions": [
+     "statt",
+     "ausgenommen",
+     "beziehungsweise",
+     "außer",
+     "allein",
+     "ansonsten",
+     "gleichwie",
+     "geschweige denn",
+     "respektive",
+     "je ... desto"
+    ],
+    "extraWords": [
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "sobald",
+     "als",
+     "statt",
+     "weil",
+     "damit"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-weitere-indessen-1-task",
+      "de": "Indessen ich lernte, trank Maria Kaffee.",
+      "text": "У той час як я вчився, Марія пила каву."
+     },
+     {
+      "id": "subjunktionen-weitere-indessen-2-task",
+      "de": "Indessen die Kinder spielten, kochten die Eltern.",
+      "text": "У той час як діти гралися, батьки готували."
+     },
+     {
+      "id": "subjunktionen-weitere-indessen-3-task",
+      "de": "Indessen ich die Antwort prüfte, las sie die Regel.",
+      "text": "У той час як я перевіряв відповідь, вона читала правило."
+     },
+     {
+      "id": "subjunktionen-weitere-indessen-4-task",
+      "de": "Indessen er sprach, machte ich Notizen.",
+      "text": "У той час як він говорив, я робив нотатки."
+     },
+     {
+      "id": "v3-c1-c2-08",
+      "de": "Alle lobten das Projekt, die Finanzierung blieb indessen offen.",
+      "text": "Усі хвалили проєкт, фінансування ж залишалося невизначеним."
+     }
+    ]
+   },
+   "statt": {
+    "connectorOptions": [
+     "beziehungsweise",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "ansonsten",
+     "gleichwie",
+     "geschweige denn",
+     "respektive",
+     "indes",
+     "indessen"
+    ],
+    "extraWords": [
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als",
+     "weil",
+     "damit",
+     "obwohl"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-weitere-statt-1-task",
+      "de": "Statt dass sie wartete, ging sie nach Hause.",
+      "text": "Замість того щоб чекати, вона пішла додому."
+     },
+     {
+      "id": "subjunktionen-weitere-statt-2-task",
+      "de": "Statt zu schlafen, lernte er weiter.",
+      "text": "Замість того щоб спати, він учився далі."
+     },
+     {
+      "id": "subjunktionen-weitere-statt-3-task",
+      "de": "Statt dass wir den Bus nahmen, gingen wir zu Fuß.",
+      "text": "Замість того щоб їхати автобусом, ми пішли пішки."
+     },
+     {
+      "id": "subjunktionen-weitere-statt-4-task",
+      "de": "Statt Kaffee zu trinken, trinke ich Tee.",
+      "text": "Замість того щоб пити каву, я п'ю чай."
+     },
+     {
+      "id": "v3-c1-c2-09",
+      "de": "Er schrieb einen langen Brief, statt kurz anzurufen.",
+      "text": "Він написав довгого листа, замість того щоб просто зателефонувати."
+     }
+    ]
+   },
+   "gleichwie": {
+    "connectorOptions": [
+     "statt",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "beziehungsweise",
+     "ansonsten",
+     "geschweige denn",
+     "respektive",
+     "indes",
+     "indessen"
+    ],
+    "extraWords": [
+     "da",
+     "ob",
+     "denn",
+     "weil",
+     "als",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "statt"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-weitere-gleichwie-1-task",
+      "de": "Gleichwie der Vater wurde auch der Sohn Arzt.",
+      "text": "Так само, як батько, син теж став лікарем."
+     },
+     {
+      "id": "subjunktionen-weitere-gleichwie-2-task",
+      "de": "Gleichwie ein Vogel wollte sie frei sein.",
+      "text": "Подібно до пташки, вона хотіла бути вільною."
+     },
+     {
+      "id": "subjunktionen-weitere-gleichwie-3-task",
+      "de": "Gleichwie im Märchen ging am Ende alles gut aus.",
+      "text": "Так само, як у казці, наприкінці все закінчилося добре."
+     },
+     {
+      "id": "subjunktionen-weitere-gleichwie-4-task",
+      "de": "Gleichwie ein Löwe kämpfte er um sein Recht.",
+      "text": "Подібно до лева, він боровся за своє право."
+     },
+     {
+      "id": "v3-c1-c2-10",
+      "de": "Sie schwieg, gleichwie ihr Bruder geschwiegen hatte.",
+      "text": "Вона мовчала так само, як мовчав її брат."
+     }
+    ]
+   },
+   "ansonsten": {
+    "connectorOptions": [
+     "statt",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "beziehungsweise",
+     "geschweige denn",
+     "respektive",
+     "indes",
+     "indessen",
+     "gleichwie"
+    ],
+    "extraWords": [
+     "wenn",
+     "deshalb",
+     "also",
+     "trotzdem",
+     "außerdem",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-c1-c2-01",
+      "de": "Speichern Sie die Datei, ansonsten gehen die Änderungen verloren.",
+      "text": "Збережіть файл, інакше зміни буде втрачено."
+     },
+     {
+      "id": "v3-c1-c2-11",
+      "de": "Reichen Sie die Unterlagen bis Freitag ein, ansonsten verfällt der Anspruch.",
+      "text": "Подайте документи до п'ятниці, інакше право буде втрачено."
+     }
+    ]
+   },
+   "je ... desto": {
+    "connectorOptions": [
+     "statt",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "beziehungsweise",
+     "ansonsten",
+     "geschweige denn",
+     "respektive",
+     "indes",
+     "indessen"
+    ],
+    "extraWords": [
+     "sowohl",
+     "als",
+     "auch",
+     "weder",
+     "noch",
+     "zwar",
+     "aber",
+     "einerseits",
+     "andererseits",
+     "entweder"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-c1-c2-05",
+      "de": "Je genauer man hinsieht, desto mehr Details erkennt man.",
+      "text": "Що уважніше дивишся, то більше деталей помічаєш."
+     },
+     {
+      "id": "v3-c1-c2-12",
+      "de": "Je komplexer ein Text ist, desto wichtiger werden klare Verknüpfungen.",
+      "text": "Що складніший текст, то важливішими стають чіткі зв'язки."
+     }
+    ]
+   }
+  }
+ }
+}

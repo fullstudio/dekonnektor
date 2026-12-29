@@ -1,0 +1,5295 @@
+{
+ "version": 4,
+ "date": "2026-12-29",
+ "language": "de",
+ "levels": {
+  "A1-A2": {
+   "außer": {
+    "connectorOptions": [
+     "aber",
+     "oder",
+     "sondern",
+     "denn",
+     "und",
+     "weil",
+     "damit",
+     "obwohl",
+     "sodass",
+     "bevor"
+    ],
+    "extraWords": [
+     "aber",
+     "oder",
+     "sondern",
+     "denn",
+     "und",
+     "allein",
+     "beziehungsweise",
+     "weil",
+     "damit",
+     "obwohl"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-grundwissen-ausser-1",
+      "de": "Wir gehen spazieren, außer es regnet.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "konjunktionen-grundwissen-ausser-2",
+      "de": "Alle kommen mit, außer Paul.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "konjunktionen-grundwissen-ausser-3",
+      "de": "Ich komme morgen, außer der Bus hat Verspätung.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "konjunktionen-grundwissen-ausser-4",
+      "de": "Du bist immer höflich, außer wenn du Hunger hast.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "training-connector-gap-27",
+      "de": "Ich bringe Brot mit, außer du hast schon welches gekauft.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "v3-a1-a2-01",
+      "de": "Alle Läden sind zu, außer der Bäckerei am Bahnhof.",
+      "text": "Ausnahme"
+     }
+    ]
+   },
+   "aber": {
+    "connectorOptions": [
+     "sondern",
+     "oder",
+     "denn",
+     "und",
+     "außer",
+     "damit",
+     "obwohl",
+     "sodass",
+     "bevor",
+     "nachdem"
+    ],
+    "extraWords": [
+     "sondern",
+     "oder",
+     "denn",
+     "und",
+     "außer",
+     "ausgenommen",
+     "beziehungsweise",
+     "damit",
+     "obwohl",
+     "wenn"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-1-aber-1-task",
+      "de": "Ich habe wenig Zeit, aber ich helfe dir trotzdem.",
+      "text": "Gegensatz"
+     },
+     {
+      "id": "konjunktionen-a-z-1-aber-2-task",
+      "de": "Der Text ist schwer, aber ich verstehe die Idee.",
+      "text": "Gegensatz"
+     },
+     {
+      "id": "konjunktionen-a-z-1-aber-3-task",
+      "de": "Maria ist müde, aber sie lernt weiter.",
+      "text": "Gegensatz"
+     },
+     {
+      "id": "konjunktionen-a-z-1-aber-4-task",
+      "de": "Das Zimmer ist klein, aber es ist sehr gemütlich.",
+      "text": "Gegensatz"
+     },
+     {
+      "id": "training-connector-gap-18",
+      "de": "Das Zimmer ist klein, aber gemütlich.",
+      "text": "Gegensatz"
+     },
+     {
+      "id": "002",
+      "de": "Das Zimmer ist klein, aber es hat einen Balkon.",
+      "text": "Gegensatz"
+     },
+     {
+      "id": "v3-a1-a2-02",
+      "de": "Der Pullover ist schön, aber er ist mir zu groß.",
+      "text": "Gegensatz"
+     }
+    ]
+   },
+   "oder": {
+    "connectorOptions": [
+     "sondern",
+     "denn",
+     "und",
+     "außer",
+     "aber",
+     "obwohl",
+     "sodass",
+     "bevor",
+     "nachdem",
+     "ob"
+    ],
+    "extraWords": [
+     "sondern",
+     "denn",
+     "und",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "aber",
+     "obwohl",
+     "wenn",
+     "während"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-1-oder-1-task",
+      "de": "Wir gehen ins Kino oder wir bleiben zu Hause.",
+      "text": "Alternative"
+     },
+     {
+      "id": "konjunktionen-a-z-1-oder-2-task",
+      "de": "Möchtest du Tee oder Kaffee?",
+      "text": "Alternative"
+     },
+     {
+      "id": "konjunktionen-a-z-1-oder-3-task",
+      "de": "Beeil dich, oder wir kommen zu spät.",
+      "text": "Warnung: Was passiert sonst?"
+     },
+     {
+      "id": "konjunktionen-a-z-1-oder-4-task",
+      "de": "Anna ruft mich an oder sie schreibt mir eine Nachricht.",
+      "text": "Alternative"
+     },
+     {
+      "id": "training-connector-gap-19",
+      "de": "Fährst du mit dem Bus oder mit dem Zug?",
+      "text": "Alternative"
+     },
+     {
+      "id": "001",
+      "de": "Möchtest du am Fenster oder am Gang sitzen?",
+      "text": "Alternative"
+     },
+     {
+      "id": "v3-a1-a2-03",
+      "de": "Kochen wir heute selbst oder bestellen wir eine Pizza?",
+      "text": "Alternative"
+     }
+    ]
+   },
+   "sondern": {
+    "connectorOptions": [
+     "aber",
+     "oder",
+     "denn",
+     "und",
+     "außer",
+     "sodass",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass"
+    ],
+    "extraWords": [
+     "aber",
+     "oder",
+     "denn",
+     "und",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "beziehungsweise",
+     "wenn",
+     "während"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-1-sondern-1-task",
+      "de": "Ich fahre nicht nach Berlin, sondern nach Hamburg.",
+      "text": "Korrektur nach einer Verneinung"
+     },
+     {
+      "id": "konjunktionen-a-z-1-sondern-2-task",
+      "de": "Sie trinkt keinen Kaffee, sondern Tee.",
+      "text": "Korrektur nach einer Verneinung"
+     },
+     {
+      "id": "konjunktionen-a-z-1-sondern-3-task",
+      "de": "Wir lernen nicht heute, sondern morgen.",
+      "text": "Korrektur nach einer Verneinung"
+     },
+     {
+      "id": "konjunktionen-a-z-1-sondern-4-task",
+      "de": "Er kauft kein Auto, sondern ein Fahrrad.",
+      "text": "Korrektur nach einer Verneinung"
+     },
+     {
+      "id": "training-connector-gap-17",
+      "de": "Ich trinke keinen Kaffee, sondern Tee.",
+      "text": "Korrektur nach einer Verneinung"
+     },
+     {
+      "id": "v3-a1-a2-04",
+      "de": "Der Termin ist nicht am Montag, sondern am Mittwoch.",
+      "text": "Korrektur nach einer Verneinung"
+     }
+    ]
+   },
+   "und": {
+    "connectorOptions": [
+     "außer",
+     "aber",
+     "oder",
+     "sondern",
+     "denn",
+     "sodass",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass"
+    ],
+    "extraWords": [
+     "außer",
+     "allein",
+     "ausgenommen",
+     "aber",
+     "oder",
+     "sondern",
+     "denn",
+     "während",
+     "sodass",
+     "indem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-1-und-1-task",
+      "de": "Ich lerne Deutsch und höre deutsche Podcasts.",
+      "text": "Aufzählung oder Verbindung"
+     },
+     {
+      "id": "konjunktionen-a-z-1-und-2-task",
+      "de": "Maria trinkt Tee und Peter trinkt Kaffee.",
+      "text": "Aufzählung oder Verbindung"
+     },
+     {
+      "id": "konjunktionen-a-z-1-und-3-task",
+      "de": "Wir kaufen Brot und Milch.",
+      "text": "Aufzählung oder Verbindung"
+     },
+     {
+      "id": "konjunktionen-a-z-1-und-4-task",
+      "de": "Der Sturm wurde stärker und stärker.",
+      "text": "Aufzählung oder Verbindung"
+     },
+     {
+      "id": "training-connector-gap-20",
+      "de": "Maria lernt Deutsch und hört Podcasts.",
+      "text": "Aufzählung oder Verbindung"
+     },
+     {
+      "id": "v3-a1-a2-05",
+      "de": "Meine Schwester studiert in Graz und arbeitet am Wochenende.",
+      "text": "Aufzählung oder Verbindung"
+     }
+    ]
+   },
+   "denn": {
+    "connectorOptions": [
+     "weil",
+     "deshalb",
+     "außer",
+     "aber",
+     "oder",
+     "sondern",
+     "und",
+     "sodass",
+     "bevor",
+     "nachdem"
+    ],
+    "extraWords": [
+     "weil",
+     "deshalb",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "beziehungsweise",
+     "aber",
+     "oder",
+     "sondern",
+     "und"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-1-denn-1-task",
+      "de": "Ich bleibe zu Hause, denn ich bin krank.",
+      "text": "Grund (danach ein Hauptsatz)"
+     },
+     {
+      "id": "konjunktionen-a-z-1-denn-2-task",
+      "de": "Wir kommen später, denn der Bus hat Verspätung.",
+      "text": "Grund (danach ein Hauptsatz)"
+     },
+     {
+      "id": "konjunktionen-a-z-1-denn-3-task",
+      "de": "Maria nimmt den Bus, denn es regnet stark.",
+      "text": "Grund (danach ein Hauptsatz)"
+     },
+     {
+      "id": "konjunktionen-a-z-1-denn-4-task",
+      "de": "Ich rufe dich an, denn ich habe eine Frage.",
+      "text": "Grund (danach ein Hauptsatz)"
+     },
+     {
+      "id": "training-connector-gap-02",
+      "de": "Wir öffnen das Fenster, denn es ist warm.",
+      "text": "Grund (danach ein Hauptsatz)"
+     },
+     {
+      "id": "v3-a1-a2-06",
+      "de": "Ich nehme den Regenschirm mit, denn am Abend soll es regnen.",
+      "text": "Grund (danach ein Hauptsatz)"
+     }
+    ]
+   },
+   "doch": {
+    "connectorOptions": [
+     "oder",
+     "sondern",
+     "denn",
+     "und",
+     "außer",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis"
+    ],
+    "extraWords": [
+     "ausgenommen",
+     "beziehungsweise",
+     "oder",
+     "sondern",
+     "denn",
+     "und",
+     "außer",
+     "indem",
+     "bevor",
+     "nachdem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-1-doch-1-task",
+      "de": "Ich habe wenig Zeit, doch ich helfe dir trotzdem.",
+      "text": "Gegensatz"
+     },
+     {
+      "id": "konjunktionen-a-z-1-doch-2-task",
+      "de": "Der Text ist schwer, doch ich verstehe die Idee.",
+      "text": "Gegensatz"
+     },
+     {
+      "id": "konjunktionen-a-z-1-doch-3-task",
+      "de": "Maria ist müde, doch sie lernt weiter.",
+      "text": "Gegensatz"
+     },
+     {
+      "id": "konjunktionen-a-z-1-doch-4-task",
+      "de": "Das Zimmer ist klein, doch es ist sehr gemütlich.",
+      "text": "Gegensatz"
+     },
+     {
+      "id": "v3-a1-a2-07",
+      "de": "Er sucht seit Wochen eine Wohnung, doch er findet nichts.",
+      "text": "Gegensatz"
+     }
+    ]
+   },
+   "weil": {
+    "connectorOptions": [
+     "denn",
+     "deshalb",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "sobald",
+     "als",
+     "damit"
+    ],
+    "extraWords": [
+     "denn",
+     "deshalb",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-01",
+      "de": "Ich trage einen Mantel, weil es kalt ist.",
+      "text": "Grund (Verb am Ende)"
+     },
+     {
+      "id": "v3-a1-a2-08",
+      "de": "Das Baby weint, weil es Hunger hat.",
+      "text": "Grund (Verb am Ende)"
+     }
+    ]
+   },
+   "deshalb": {
+    "connectorOptions": [
+     "weil",
+     "trotzdem",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "sobald",
+     "als",
+     "damit",
+     "obwohl"
+    ],
+    "extraWords": [
+     "weil",
+     "trotzdem",
+     "dafür",
+     "ansonsten",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-03",
+      "de": "Der Bus hat Verspätung, deshalb warten wir.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v3-a1-a2-09",
+      "de": "Der Akku ist leer, deshalb suche ich ein Ladegerät.",
+      "text": "Folge (danach das Verb)"
+     }
+    ]
+   },
+   "trotzdem": {
+    "connectorOptions": [
+     "obwohl",
+     "deshalb",
+     "ob",
+     "dass",
+     "bis",
+     "sobald",
+     "als",
+     "weil",
+     "damit",
+     "sodass"
+    ],
+    "extraWords": [
+     "obwohl",
+     "deshalb",
+     "ansonsten",
+     "also",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-04",
+      "de": "Es regnet, trotzdem gehen wir spazieren.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "v3-a1-a2-10",
+      "de": "Die Suppe ist noch heiß, trotzdem isst er sie schon.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     }
+    ]
+   },
+   "damit": {
+    "connectorOptions": [
+     "weil",
+     "deshalb",
+     "dass",
+     "bis",
+     "sobald",
+     "als",
+     "obwohl",
+     "bevor",
+     "nachdem",
+     "ob"
+    ],
+    "extraWords": [
+     "weil",
+     "deshalb",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt",
+     "obwohl",
+     "wenn"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-06",
+      "de": "Ich lerne Deutsch, damit ich besser sprechen kann.",
+      "text": "Ziel oder Absicht"
+     },
+     {
+      "id": "v3-a1-a2-11",
+      "de": "Ich stelle den Wecker, damit ich nicht verschlafe.",
+      "text": "Ziel oder Absicht"
+     }
+    ]
+   },
+   "sodass": {
+    "connectorOptions": [
+     "deshalb",
+     "weil",
+     "bis",
+     "sobald",
+     "als",
+     "obwohl",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass"
+    ],
+    "extraWords": [
+     "deshalb",
+     "weil",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt",
+     "obwohl",
+     "wenn",
+     "während"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-07",
+      "de": "Ich spreche langsam, sodass mich alle verstehen.",
+      "text": "Folge (Verb am Ende)"
+     },
+     {
+      "id": "v3-a1-a2-12",
+      "de": "Der Zug fiel aus, sodass wir ein Taxi nahmen.",
+      "text": "Folge (Verb am Ende)"
+     }
+    ]
+   },
+   "als": {
+    "connectorOptions": [
+     "weil",
+     "damit",
+     "obwohl",
+     "sodass",
+     "bevor",
+     "ob",
+     "dass",
+     "bis",
+     "denn",
+     "und"
+    ],
+    "extraWords": [
+     "wohingegen",
+     "statt",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-31",
+      "de": "Der Rhein ist länger als die Elbe.",
+      "text": "Vergleich: beides ist verschieden"
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-als-1-task",
+      "de": "Als ich ein Kind war, spielte ich hier oft.",
+      "text": "Ein Zeitpunkt in der Vergangenheit"
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-als-2-task",
+      "de": "Als der Unterricht endete, ging ich nach Hause.",
+      "text": "Ein Zeitpunkt in der Vergangenheit"
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-als-3-task",
+      "de": "Als der Kurs begann, war ich nervös.",
+      "text": "Ein Zeitpunkt in der Vergangenheit"
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-als-4-task",
+      "de": "Als ich ankam, waren alle schon da.",
+      "text": "Ein Zeitpunkt in der Vergangenheit"
+     },
+     {
+      "id": "v3-a1-a2-13",
+      "de": "Als es klingelte, stand ich unter der Dusche.",
+      "text": "Ein Zeitpunkt in der Vergangenheit"
+     }
+    ]
+   },
+   "ob": {
+    "connectorOptions": [
+     "dass",
+     "sobald",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "sodass",
+     "bevor",
+     "nachdem",
+     "bis"
+    ],
+    "extraWords": [
+     "dass",
+     "sobald",
+     "als",
+     "statt",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-32",
+      "de": "Ich weiß nicht, ob er kommt.",
+      "text": "Indirekte Ja-Nein-Frage"
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-ob-1-task",
+      "de": "Ich weiß nicht, ob er heute kommt.",
+      "text": "Indirekte Ja-Nein-Frage"
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-ob-2-task",
+      "de": "Maria fragt, ob du Zeit hast.",
+      "text": "Indirekte Ja-Nein-Frage"
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-ob-3-task",
+      "de": "Ich möchte wissen, ob die Aufgabe richtig ist.",
+      "text": "Indirekte Ja-Nein-Frage"
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-ob-4-task",
+      "de": "Er prüft, ob der Bus schon da ist.",
+      "text": "Indirekte Ja-Nein-Frage"
+     },
+     {
+      "id": "v3-a1-a2-14",
+      "de": "Kannst du nachsehen, ob die Tür abgeschlossen ist?",
+      "text": "Indirekte Ja-Nein-Frage"
+     }
+    ]
+   },
+   "dass": {
+    "connectorOptions": [
+     "ob",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "sodass",
+     "bevor",
+     "nachdem",
+     "bis",
+     "sobald"
+    ],
+    "extraWords": [
+     "ob",
+     "als",
+     "statt",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-33",
+      "de": "Ich weiß, dass er kommt.",
+      "text": "Inhalt einer Aussage oder eines Gedankens"
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-dass-1-task",
+      "de": "Ich weiß, dass du heute kommst.",
+      "text": "Inhalt einer Aussage oder eines Gedankens"
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-dass-2-task",
+      "de": "Es ist wichtig, dass man regelmäßig übt.",
+      "text": "Inhalt einer Aussage oder eines Gedankens"
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-dass-3-task",
+      "de": "Maria sagt, dass sie morgen Zeit hat.",
+      "text": "Inhalt einer Aussage oder eines Gedankens"
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-dass-4-task",
+      "de": "Ich glaube, dass diese Regel nützlich ist.",
+      "text": "Inhalt einer Aussage oder eines Gedankens"
+     },
+     {
+      "id": "v3-a1-a2-15",
+      "de": "Ich hoffe, dass dir das Geschenk gefällt.",
+      "text": "Inhalt einer Aussage oder eines Gedankens"
+     }
+    ]
+   },
+   "da": {
+    "connectorOptions": [
+     "denn",
+     "deshalb",
+     "damit",
+     "obwohl",
+     "sodass",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis"
+    ],
+    "extraWords": [
+     "denn",
+     "deshalb",
+     "statt",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-35",
+      "de": "Ich rufe später an, da ich keine Zeit habe.",
+      "text": "Bekannter Grund (Verb am Ende)"
+     },
+     {
+      "id": "v3-a1-a2-16",
+      "de": "Da der Laden schon geschlossen war, gingen wir wieder nach Hause.",
+      "text": "Bekannter Grund (Verb am Ende)"
+     }
+    ]
+   },
+   "obwohl": {
+    "connectorOptions": [
+     "trotzdem",
+     "weil",
+     "damit",
+     "sodass",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "sobald"
+    ],
+    "extraWords": [
+     "trotzdem",
+     "weil",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-36",
+      "de": "Ich helfe dir, obwohl ich wenig Zeit habe.",
+      "text": "Gegengrund (Verb am Ende)"
+     },
+     {
+      "id": "v3-a1-a2-17",
+      "de": "Obwohl das Wasser kalt ist, schwimmen die Kinder im See.",
+      "text": "Gegengrund (Verb am Ende)"
+     }
+    ]
+   },
+   "bevor": {
+    "connectorOptions": [
+     "nachdem",
+     "damit",
+     "obwohl",
+     "sodass",
+     "ob",
+     "dass",
+     "sobald",
+     "als",
+     "weil",
+     "aber"
+    ],
+    "extraWords": [
+     "davor",
+     "nachdem",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "ob",
+     "dass"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-1-bevor-1-task",
+      "de": "Ich lese den Vertrag genau, bevor ich ihn unterschreibe.",
+      "text": "Das passiert später als die andere Handlung"
+     },
+     {
+      "id": "subjunktionen-zeit-1-bevor-2-task",
+      "de": "Er räumt die Küche auf, bevor die Gäste kommen.",
+      "text": "Das passiert später als die andere Handlung"
+     },
+     {
+      "id": "subjunktionen-zeit-1-bevor-3-task",
+      "de": "Ich lese die Regel, bevor ich die Aufgabe mache.",
+      "text": "Das passiert später als die andere Handlung"
+     },
+     {
+      "id": "subjunktionen-zeit-1-bevor-4-task",
+      "de": "Ruf mich an, bevor du gehst.",
+      "text": "Das passiert später als die andere Handlung"
+     },
+     {
+      "id": "v3-a1-a2-18",
+      "de": "Bevor wir losfahren, prüfe ich die Reifen.",
+      "text": "Das passiert später als die andere Handlung"
+     }
+    ]
+   },
+   "ehe": {
+    "connectorOptions": [
+     "obwohl",
+     "sodass",
+     "nachdem",
+     "ob",
+     "dass",
+     "sobald",
+     "als",
+     "weil",
+     "damit",
+     "aber"
+    ],
+    "extraWords": [
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "nachdem",
+     "ob",
+     "dass",
+     "wohingegen",
+     "sobald"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-1-ehe-1-task",
+      "de": "Ich spüle das Geschirr, ehe die Gäste kommen.",
+      "text": "Das passiert später als die andere Handlung"
+     },
+     {
+      "id": "subjunktionen-zeit-1-ehe-2-task",
+      "de": "Er räumt die Küche auf, ehe die Gäste kommen.",
+      "text": "Das passiert später als die andere Handlung"
+     },
+     {
+      "id": "subjunktionen-zeit-1-ehe-3-task",
+      "de": "Ehe du antwortest, denk ruhig nach.",
+      "text": "Das passiert später als die andere Handlung"
+     },
+     {
+      "id": "subjunktionen-zeit-1-ehe-4-task",
+      "de": "Ich prüfe die Antwort, ehe ich sie schicke.",
+      "text": "Das passiert später als die andere Handlung"
+     },
+     {
+      "id": "v3-a1-a2-19",
+      "de": "Mach das Fenster zu, ehe es regnet.",
+      "text": "Das passiert später als die andere Handlung"
+     }
+    ]
+   },
+   "bis": {
+    "connectorOptions": [
+     "sodass",
+     "nachdem",
+     "ob",
+     "dass",
+     "sobald",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "oder"
+    ],
+    "extraWords": [
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "nachdem",
+     "ob",
+     "dass",
+     "wohingegen",
+     "sobald",
+     "als"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-1-bis-1-task",
+      "de": "Wir warten hier, bis der Bus kommt.",
+      "text": "Endpunkt einer Zeit"
+     },
+     {
+      "id": "subjunktionen-zeit-1-bis-2-task",
+      "de": "Ich bleibe zu Hause, bis ich gesund bin.",
+      "text": "Endpunkt einer Zeit"
+     },
+     {
+      "id": "subjunktionen-zeit-1-bis-3-task",
+      "de": "Du lernst, bis die Aufgabe fertig ist.",
+      "text": "Endpunkt einer Zeit"
+     },
+     {
+      "id": "subjunktionen-zeit-1-bis-4-task",
+      "de": "Wir üben, bis wir sicher sprechen.",
+      "text": "Endpunkt einer Zeit"
+     },
+     {
+      "id": "v3-a1-a2-20",
+      "de": "Das Baby schläft, bis der Hund bellt.",
+      "text": "Endpunkt einer Zeit"
+     }
+    ]
+   },
+   "nachdem": {
+    "connectorOptions": [
+     "bevor",
+     "sodass",
+     "ob",
+     "dass",
+     "bis",
+     "weil",
+     "damit",
+     "obwohl",
+     "sondern",
+     "denn"
+    ],
+    "extraWords": [
+     "danach",
+     "bevor",
+     "während",
+     "sodass",
+     "indem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "statt"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-1-nachdem-1-task",
+      "de": "Nachdem der Kurs beendet war, ging sie nach Hause.",
+      "text": "Das ist schon vorher passiert"
+     },
+     {
+      "id": "subjunktionen-zeit-1-nachdem-2-task",
+      "de": "Nachdem ich gegessen hatte, lernte ich weiter.",
+      "text": "Das ist schon vorher passiert"
+     },
+     {
+      "id": "subjunktionen-zeit-1-nachdem-3-task",
+      "de": "Nachdem sie die Regel gelesen hatte, machte sie Übungen.",
+      "text": "Das ist schon vorher passiert"
+     },
+     {
+      "id": "subjunktionen-zeit-1-nachdem-4-task",
+      "de": "Nachdem wir angekommen waren, rief ich dich an.",
+      "text": "Das ist schon vorher passiert"
+     },
+     {
+      "id": "v3-a1-a2-21",
+      "de": "Nachdem wir gefrühstückt hatten, machten wir einen Ausflug.",
+      "text": "Das ist schon vorher passiert"
+     }
+    ]
+   },
+   "sobald": {
+    "connectorOptions": [
+     "sodass",
+     "bevor",
+     "ob",
+     "dass",
+     "bis",
+     "weil",
+     "damit",
+     "obwohl",
+     "denn",
+     "und"
+    ],
+    "extraWords": [
+     "sodass",
+     "indem",
+     "bevor",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "statt",
+     "weil",
+     "damit"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-1-sobald-1-task",
+      "de": "Ich rufe dich an, sobald ich fertig bin.",
+      "text": "Direkt danach, ohne Pause"
+     },
+     {
+      "id": "subjunktionen-zeit-1-sobald-2-task",
+      "de": "Sobald der Bus kommt, steigen wir ein.",
+      "text": "Direkt danach, ohne Pause"
+     },
+     {
+      "id": "subjunktionen-zeit-1-sobald-3-task",
+      "de": "Ich helfe dir, sobald ich Zeit habe.",
+      "text": "Direkt danach, ohne Pause"
+     },
+     {
+      "id": "subjunktionen-zeit-1-sobald-4-task",
+      "de": "Sobald sie uns sah, winkte sie.",
+      "text": "Direkt danach, ohne Pause"
+     },
+     {
+      "id": "003",
+      "de": "Ich rufe dich an, sobald der Zug ankommt.",
+      "text": "Direkt danach, ohne Pause"
+     },
+     {
+      "id": "v3-a1-a2-22",
+      "de": "Sobald das Paket da ist, gebe ich dir Bescheid.",
+      "text": "Direkt danach, ohne Pause"
+     }
+    ]
+   }
+  },
+  "B1-B2": {
+   "einerseits ... andererseits": {
+    "connectorOptions": [
+     "entweder ... oder",
+     "weder ... noch",
+     "je ... desto",
+     "je ... umso",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass"
+    ],
+    "extraWords": [
+     "entweder",
+     "oder",
+     "weder",
+     "noch",
+     "je",
+     "desto",
+     "umso",
+     "weil",
+     "damit",
+     "obwohl"
+    ],
+    "sentences": [
+     {
+      "id": "mehrteilige-konjunktionen-a-z-einerseits-andererseits-1-task",
+      "de": "Einerseits ist die Wohnung günstig, andererseits liegt sie weit vom Zentrum.",
+      "text": "Zwei Seiten einer Sache"
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-einerseits-andererseits-2-task",
+      "de": "Einerseits möchte ich reisen, andererseits muss ich sparen.",
+      "text": "Zwei Seiten einer Sache"
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-einerseits-andererseits-3-task",
+      "de": "Einerseits ist die Aufgabe lang, andererseits ist sie nützlich.",
+      "text": "Zwei Seiten einer Sache"
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-einerseits-andererseits-4-task",
+      "de": "Einerseits bin ich müde, andererseits will ich weiterlernen.",
+      "text": "Zwei Seiten einer Sache"
+     },
+     {
+      "id": "v3-b1-b2-01",
+      "de": "Einerseits möchte sie umziehen, andererseits mag sie ihre Nachbarn.",
+      "text": "Zwei Seiten einer Sache"
+     }
+    ]
+   },
+   "entweder ... oder": {
+    "connectorOptions": [
+     "einerseits ... andererseits",
+     "nicht nur ... sondern auch",
+     "sowohl ... als auch",
+     "weder ... noch",
+     "zwar ... aber",
+     "je ... desto",
+     "je ... umso",
+     "damit",
+     "obwohl",
+     "wenn"
+    ],
+    "extraWords": [
+     "nicht",
+     "nur",
+     "sondern",
+     "auch",
+     "sowohl",
+     "als",
+     "weder",
+     "noch",
+     "zwar",
+     "aber"
+    ],
+    "sentences": [
+     {
+      "id": "mehrteilige-konjunktionen-a-z-entweder-oder-1-task",
+      "de": "Wir können entweder zu Hause kochen oder eine Pizza bestellen.",
+      "text": "Nur eine von zwei Möglichkeiten"
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-entweder-oder-2-task",
+      "de": "Entweder fahren wir heute oder wir bleiben zu Hause.",
+      "text": "Nur eine von zwei Möglichkeiten"
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-entweder-oder-3-task",
+      "de": "Ich trinke entweder Tee oder Wasser.",
+      "text": "Nur eine von zwei Möglichkeiten"
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-entweder-oder-4-task",
+      "de": "Sie lernt entweder am Morgen oder am Abend.",
+      "text": "Nur eine von zwei Möglichkeiten"
+     },
+     {
+      "id": "006",
+      "de": "Wir können entweder direkt fahren oder unterwegs eine Pause machen.",
+      "text": "Nur eine von zwei Möglichkeiten"
+     },
+     {
+      "id": "v3-b1-b2-02",
+      "de": "Entweder rufst du heute an oder du schreibst eine E-Mail.",
+      "text": "Nur eine von zwei Möglichkeiten"
+     }
+    ]
+   },
+   "nicht nur ... sondern auch": {
+    "connectorOptions": [
+     "entweder ... oder",
+     "weder ... noch",
+     "zwar ... aber",
+     "je ... desto",
+     "je ... umso",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem"
+    ],
+    "extraWords": [
+     "weder",
+     "noch",
+     "zwar",
+     "aber",
+     "je",
+     "desto",
+     "umso",
+     "entweder",
+     "oder",
+     "obwohl"
+    ],
+    "sentences": [
+     {
+      "id": "mehrteilige-konjunktionen-a-z-nicht-nur-sondern-auch-1-task",
+      "de": "Sie ist nicht nur freundlich, sondern auch sehr hilfsbereit.",
+      "text": "Das Zweite kommt verstärkend dazu"
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-nicht-nur-sondern-auch-2-task",
+      "de": "Deutsch ist nicht nur wichtig, sondern auch interessant.",
+      "text": "Das Zweite kommt verstärkend dazu"
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-nicht-nur-sondern-auch-3-task",
+      "de": "Er kann nicht nur lesen, sondern auch gut schreiben.",
+      "text": "Das Zweite kommt verstärkend dazu"
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-nicht-nur-sondern-auch-4-task",
+      "de": "Wir üben nicht nur Grammatik, sondern auch Sprechen.",
+      "text": "Das Zweite kommt verstärkend dazu"
+     },
+     {
+      "id": "v3-b1-b2-03",
+      "de": "Das Café hat nicht nur guten Kuchen, sondern auch einen schönen Garten.",
+      "text": "Das Zweite kommt verstärkend dazu"
+     }
+    ]
+   },
+   "sowohl ... als auch": {
+    "connectorOptions": [
+     "entweder ... oder",
+     "weder ... noch",
+     "zwar ... aber",
+     "je ... desto",
+     "je ... umso",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen"
+    ],
+    "extraWords": [
+     "weder",
+     "noch",
+     "zwar",
+     "aber",
+     "je",
+     "desto",
+     "umso",
+     "entweder",
+     "oder",
+     "wenn"
+    ],
+    "sentences": [
+     {
+      "id": "mehrteilige-konjunktionen-a-z-sowohl-als-auch-1-task",
+      "de": "Ich lerne sowohl Deutsch als auch Englisch.",
+      "text": "Beides gilt"
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-sowohl-als-auch-2-task",
+      "de": "Sowohl Maria als auch Peter kommen heute.",
+      "text": "Beides gilt"
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-sowohl-als-auch-3-task",
+      "de": "Er ist sowohl freundlich als auch geduldig.",
+      "text": "Beides gilt"
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-sowohl-als-auch-4-task",
+      "de": "Wir brauchen sowohl Zeit als auch Übung.",
+      "text": "Beides gilt"
+     },
+     {
+      "id": "v3-b1-b2-04",
+      "de": "Der Film gefällt sowohl den Kindern als auch den Großeltern.",
+      "text": "Beides gilt"
+     }
+    ]
+   },
+   "weder ... noch": {
+    "connectorOptions": [
+     "einerseits ... andererseits",
+     "entweder ... oder",
+     "nicht nur ... sondern auch",
+     "sowohl ... als auch",
+     "zwar ... aber",
+     "je ... desto",
+     "je ... umso",
+     "während",
+     "sodass",
+     "indem"
+    ],
+    "extraWords": [
+     "zwar",
+     "aber",
+     "je",
+     "desto",
+     "umso",
+     "einerseits",
+     "andererseits",
+     "entweder",
+     "oder",
+     "nicht"
+    ],
+    "sentences": [
+     {
+      "id": "mehrteilige-konjunktionen-a-z-weder-noch-1-task",
+      "de": "Ich trinke weder Kaffee noch schwarzen Tee.",
+      "text": "Beides gilt nicht"
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-weder-noch-2-task",
+      "de": "Er hat weder Zeit noch Lust.",
+      "text": "Beides gilt nicht"
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-weder-noch-3-task",
+      "de": "Wir fahren weder heute noch morgen.",
+      "text": "Beides gilt nicht"
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-weder-noch-4-task",
+      "de": "Sie versteht weder die Frage noch die Antwort.",
+      "text": "Beides gilt nicht"
+     },
+     {
+      "id": "v3-b1-b2-05",
+      "de": "Im Hotel gab es weder Internet noch warmes Wasser.",
+      "text": "Beides gilt nicht"
+     }
+    ]
+   },
+   "zwar ... aber": {
+    "connectorOptions": [
+     "entweder ... oder",
+     "nicht nur ... sondern auch",
+     "sowohl ... als auch",
+     "weder ... noch",
+     "je ... desto",
+     "je ... umso",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als"
+    ],
+    "extraWords": [
+     "je",
+     "desto",
+     "umso",
+     "entweder",
+     "oder",
+     "nicht",
+     "nur",
+     "sondern",
+     "auch",
+     "sowohl"
+    ],
+    "sentences": [
+     {
+      "id": "mehrteilige-konjunktionen-a-z-zwar-aber-1-task",
+      "de": "Der Text ist zwar schwer, aber sehr nützlich.",
+      "text": "Einschränkung, dann der wichtigere Punkt"
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-zwar-aber-2-task",
+      "de": "Ich bin zwar müde, aber ich lerne weiter.",
+      "text": "Einschränkung, dann der wichtigere Punkt"
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-zwar-aber-3-task",
+      "de": "Das Zimmer ist zwar klein, aber gemütlich.",
+      "text": "Einschränkung, dann der wichtigere Punkt"
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-zwar-aber-4-task",
+      "de": "Er spricht zwar langsam, aber sehr deutlich.",
+      "text": "Einschränkung, dann der wichtigere Punkt"
+     },
+     {
+      "id": "v3-b1-b2-06",
+      "de": "Die Wohnung ist zwar teuer, aber sie liegt sehr zentral.",
+      "text": "Einschränkung, dann der wichtigere Punkt"
+     }
+    ]
+   },
+   "je ... desto": {
+    "connectorOptions": [
+     "einerseits ... andererseits",
+     "entweder ... oder",
+     "nicht nur ... sondern auch",
+     "sowohl ... als auch",
+     "weder ... noch",
+     "zwar ... aber",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil"
+    ],
+    "extraWords": [
+     "einerseits",
+     "andererseits",
+     "entweder",
+     "oder",
+     "nicht",
+     "nur",
+     "sondern",
+     "auch",
+     "sowohl",
+     "als"
+    ],
+    "sentences": [
+     {
+      "id": "mehrteilige-konjunktionen-je-desto-1",
+      "de": "Je mehr du übst, desto sicherer sprichst du.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "mehrteilige-konjunktionen-je-desto-2",
+      "de": "Je länger ich lerne, desto besser verstehe ich die Regel.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "vergleich-korrelation-je-desto-1-task",
+      "de": "Je höher wir steigen, desto kälter wird es.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "vergleich-korrelation-je-desto-2-task",
+      "de": "Je länger die Reise dauert, desto müder werde ich.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "vergleich-korrelation-je-desto-3-task",
+      "de": "Je schneller er spricht, desto weniger verstehe ich.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "vergleich-korrelation-je-desto-4-task",
+      "de": "Je mehr Beispiele ich sehe, desto leichter wird die Grammatik.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "v3-b1-b2-07",
+      "de": "Je länger wir warteten, desto unruhiger wurden die Kinder.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     }
+    ]
+   },
+   "je ... umso": {
+    "connectorOptions": [
+     "einerseits ... andererseits",
+     "entweder ... oder",
+     "nicht nur ... sondern auch",
+     "sowohl ... als auch",
+     "weder ... noch",
+     "zwar ... aber",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit"
+    ],
+    "extraWords": [
+     "einerseits",
+     "andererseits",
+     "entweder",
+     "oder",
+     "nicht",
+     "nur",
+     "sondern",
+     "auch",
+     "sowohl",
+     "als"
+    ],
+    "sentences": [
+     {
+      "id": "mehrteilige-konjunktionen-je-umso-1",
+      "de": "Je öfter wir sprechen, umso natürlicher klingt es.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "mehrteilige-konjunktionen-je-umso-2",
+      "de": "Je weniger er schläft, umso müder wird er.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "vergleich-korrelation-je-umso-1-task",
+      "de": "Je mehr du liest, umso größer wird dein Wortschatz.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "vergleich-korrelation-je-umso-2-task",
+      "de": "Je früher wir buchen, umso günstiger sind die Tickets.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "vergleich-korrelation-je-umso-3-task",
+      "de": "Je weniger Stress ich habe, umso besser lerne ich.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "vergleich-korrelation-je-umso-4-task",
+      "de": "Je klarer die Regel ist, umso schneller mache ich die Aufgabe.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "v3-b1-b2-08",
+      "de": "Je früher du buchst, umso günstiger ist das Ticket.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     }
+    ]
+   },
+   "als": {
+    "connectorOptions": [
+     "wie",
+     "da",
+     "weil",
+     "wohingegen",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem"
+    ],
+    "extraWords": [
+     "wie",
+     "da",
+     "ob",
+     "denn",
+     "weil",
+     "dass",
+     "bis",
+     "wohingegen",
+     "statt",
+     "damit"
+    ],
+    "sentences": [
+     {
+      "id": "vergleich-korrelation-als-1-task",
+      "de": "Als ich in Wien war, besuchte ich ein Museum.",
+      "text": "Ein Zeitpunkt in der Vergangenheit"
+     },
+     {
+      "id": "vergleich-korrelation-als-2-task",
+      "de": "Dieser Koffer ist schwerer als meiner.",
+      "text": "Vergleich: beides ist verschieden"
+     },
+     {
+      "id": "vergleich-korrelation-als-3-task",
+      "de": "Als ich das Ergebnis sah, freute ich mich.",
+      "text": "Ein Zeitpunkt in der Vergangenheit"
+     },
+     {
+      "id": "vergleich-korrelation-als-4-task",
+      "de": "Diese Aufgabe ist leichter als die letzte.",
+      "text": "Vergleich: beides ist verschieden"
+     },
+     {
+      "id": "v3-b1-b2-09",
+      "de": "Zu Fuß bist du schneller dort als mit dem Auto.",
+      "text": "Vergleich: beides ist verschieden"
+     }
+    ]
+   },
+   "wie": {
+    "connectorOptions": [
+     "da",
+     "weil",
+     "als",
+     "wohingegen",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem"
+    ],
+    "extraWords": [
+     "da",
+     "ob",
+     "denn",
+     "weil",
+     "als",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "statt"
+    ],
+    "sentences": [
+     {
+      "id": "vergleich-korrelation-wie-1-task",
+      "de": "Sie spricht genauso ruhig wie ihre Lehrerin.",
+      "text": "Vergleich: beides ist gleich"
+     },
+     {
+      "id": "vergleich-korrelation-wie-2-task",
+      "de": "Ich mache es so, wie du es erklärt hast.",
+      "text": "So, auf diese Weise"
+     },
+     {
+      "id": "vergleich-korrelation-wie-3-task",
+      "de": "Er läuft so schnell wie ein Profi.",
+      "text": "Vergleich: beides ist gleich"
+     },
+     {
+      "id": "vergleich-korrelation-wie-4-task",
+      "de": "Die Übung ist nicht so schwer, wie ich dachte.",
+      "text": "Vergleich: beides ist gleich"
+     },
+     {
+      "id": "v3-b1-b2-10",
+      "de": "Der neue Drucker ist so leise wie ein Kühlschrank.",
+      "text": "Vergleich: beides ist gleich"
+     }
+    ]
+   },
+   "gleichwie": {
+    "connectorOptions": [
+     "da",
+     "weil",
+     "als",
+     "wohingegen",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem"
+    ],
+    "extraWords": [
+     "da",
+     "ob",
+     "denn",
+     "weil",
+     "als",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "statt"
+    ],
+    "sentences": [
+     {
+      "id": "vergleich-korrelation-gleichwie-1-task",
+      "de": "Gleichwie sein Bruder interessiert er sich für Musik.",
+      "text": "Vergleich, gehoben"
+     },
+     {
+      "id": "vergleich-korrelation-gleichwie-2-task",
+      "de": "Gleichwie ein Vater sorgte der Lehrer für die Kinder.",
+      "text": "Vergleich, gehoben"
+     },
+     {
+      "id": "vergleich-korrelation-gleichwie-3-task",
+      "de": "Gleichwie ein Fels stand er in der Menge.",
+      "text": "Vergleich, gehoben"
+     },
+     {
+      "id": "vergleich-korrelation-gleichwie-4-task",
+      "de": "Gleichwie die Eltern liebten die Kinder das Meer.",
+      "text": "Vergleich, gehoben"
+     },
+     {
+      "id": "v3-b1-b2-11",
+      "de": "Das Kind lachte gleichwie sein Vater.",
+      "text": "Vergleich, gehoben"
+     }
+    ]
+   },
+   "weil": {
+    "connectorOptions": [
+     "deshalb",
+     "wohingegen",
+     "als",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "denn",
+     "deshalb",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt",
+     "damit",
+     "obwohl",
+     "wenn"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-ursache-ziel-folge-weil-1-task",
+      "de": "Ich bleibe zu Hause, weil ich krank bin.",
+      "text": "Grund (Verb am Ende)"
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-weil-2-task",
+      "de": "Wir kommen später, weil der Bus Verspätung hat.",
+      "text": "Grund (Verb am Ende)"
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-weil-3-task",
+      "de": "Maria nimmt den Bus, weil es stark regnet.",
+      "text": "Grund (Verb am Ende)"
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-weil-4-task",
+      "de": "Ich rufe dich an, weil ich eine Frage habe.",
+      "text": "Grund (Verb am Ende)"
+     },
+     {
+      "id": "004",
+      "de": "Wir verschieben das Treffen, weil der Raum schon belegt ist.",
+      "text": "Grund (Verb am Ende)"
+     },
+     {
+      "id": "v3-b1-b2-12",
+      "de": "Das Konzert wurde verlegt, weil die Halle zu klein war.",
+      "text": "Grund (Verb am Ende)"
+     }
+    ]
+   },
+   "da": {
+    "connectorOptions": [
+     "deshalb",
+     "wohingegen",
+     "als",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "denn",
+     "deshalb",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-ursache-ziel-folge-da-1-task",
+      "de": "Da ich morgen früh arbeite, gehe ich heute früher schlafen.",
+      "text": "Bekannter Grund (Verb am Ende)"
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-da-2-task",
+      "de": "Da der Bus Verspätung hat, kommen wir später.",
+      "text": "Bekannter Grund (Verb am Ende)"
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-da-3-task",
+      "de": "Maria nimmt den Bus, da es stark regnet.",
+      "text": "Bekannter Grund (Verb am Ende)"
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-da-4-task",
+      "de": "Ich rufe dich an, da ich eine Frage habe.",
+      "text": "Bekannter Grund (Verb am Ende)"
+     },
+     {
+      "id": "v3-b1-b2-13",
+      "de": "Da die Heizung ausgefallen ist, tragen alle im Büro eine Jacke.",
+      "text": "Bekannter Grund (Verb am Ende)"
+     }
+    ]
+   },
+   "zumal": {
+    "connectorOptions": [
+     "als",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "beziehungsweise",
+     "außerdem"
+    ],
+    "extraWords": [
+     "sobald",
+     "als",
+     "statt",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-ursache-ziel-folge-zumal-1-task",
+      "de": "Wir wiederholen die Regel, zumal sie oft in Prüfungen vorkommt.",
+      "text": "Zusätzlicher, wichtiger Grund"
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-zumal-2-task",
+      "de": "Wir gehen zu Fuß, zumal der Bus heute nicht fährt.",
+      "text": "Zusätzlicher, wichtiger Grund"
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-zumal-3-task",
+      "de": "Maria nimmt den Bus, zumal es stark regnet.",
+      "text": "Zusätzlicher, wichtiger Grund"
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-zumal-4-task",
+      "de": "Ruf ihn lieber an, zumal die Sache dringend ist.",
+      "text": "Zusätzlicher, wichtiger Grund"
+     },
+     {
+      "id": "v3-b1-b2-14",
+      "de": "Nimm lieber den Zug, zumal die Autobahn gesperrt ist.",
+      "text": "Zusätzlicher, wichtiger Grund"
+     }
+    ]
+   },
+   "damit": {
+    "connectorOptions": [
+     "weil",
+     "deshalb",
+     "als",
+     "obwohl",
+     "wenn",
+     "während",
+     "indem",
+     "wohingegen",
+     "beziehungsweise",
+     "sonst"
+    ],
+    "extraWords": [
+     "weil",
+     "deshalb",
+     "als",
+     "statt",
+     "obwohl",
+     "wenn",
+     "während",
+     "indem",
+     "bevor",
+     "nachdem"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-ursache-ziel-folge-damit-1-task",
+      "de": "Ich lerne Deutsch, damit ich in Österreich arbeiten kann.",
+      "text": "Ziel oder Absicht"
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-damit-2-task",
+      "de": "Sie spricht langsam, damit alle sie verstehen.",
+      "text": "Ziel oder Absicht"
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-damit-3-task",
+      "de": "Wir üben jeden Tag, damit wir sicherer sprechen.",
+      "text": "Ziel oder Absicht"
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-damit-4-task",
+      "de": "Ich schreibe es auf, damit ich es nicht vergesse.",
+      "text": "Ziel oder Absicht"
+     },
+     {
+      "id": "v3-b1-b2-15",
+      "de": "Sie spricht leise, damit das Baby nicht aufwacht.",
+      "text": "Ziel oder Absicht"
+     }
+    ]
+   },
+   "sodass": {
+    "connectorOptions": [
+     "deshalb",
+     "weil",
+     "obwohl",
+     "wenn",
+     "während",
+     "indem",
+     "wohingegen",
+     "als",
+     "beziehungsweise",
+     "danach"
+    ],
+    "extraWords": [
+     "deshalb",
+     "weil",
+     "statt",
+     "obwohl",
+     "wenn",
+     "während",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-ursache-ziel-folge-sodass-1-task",
+      "de": "Es regnete stark, sodass wir zu Hause blieben.",
+      "text": "Folge (Verb am Ende)"
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-sodass-2-task",
+      "de": "Der Text war klar, sodass ich alles verstand.",
+      "text": "Folge (Verb am Ende)"
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-sodass-3-task",
+      "de": "Ich übte jeden Tag, sodass ich sicherer sprach.",
+      "text": "Folge (Verb am Ende)"
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-sodass-4-task",
+      "de": "Sie sprach langsam, sodass alle sie verstanden.",
+      "text": "Folge (Verb am Ende)"
+     },
+     {
+      "id": "training-connector-gap-b1-b2-01",
+      "de": "Der Weg war gesperrt, sodass wir umkehren mussten.",
+      "text": "Folge (Verb am Ende)"
+     },
+     {
+      "id": "v3-b1-b2-16",
+      "de": "Der Nebel war dicht, sodass die Fähre nicht fahren konnte.",
+      "text": "Folge (Verb am Ende)"
+     }
+    ]
+   },
+   "wenn": {
+    "connectorOptions": [
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "beziehungsweise",
+     "davor"
+    ],
+    "extraWords": [
+     "als",
+     "ob",
+     "weil",
+     "damit",
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-bedingung-wenn-1-task",
+      "de": "Wenn der Regen aufhört, gehen wir in den Park.",
+      "text": "Zeitpunkt in der Zukunft"
+     },
+     {
+      "id": "subjunktionen-bedingung-wenn-2-task",
+      "de": "Wir gehen spazieren, wenn es nicht regnet.",
+      "text": "Bedingung"
+     },
+     {
+      "id": "subjunktionen-bedingung-wenn-3-task",
+      "de": "Du bekommst Hilfe, wenn du fragst.",
+      "text": "Bedingung"
+     },
+     {
+      "id": "subjunktionen-bedingung-wenn-4-task",
+      "de": "Ich komme früher, wenn ich es schaffe.",
+      "text": "Bedingung"
+     },
+     {
+      "id": "v3-b1-b2-17",
+      "de": "Wenn du Fragen hast, kannst du mir jederzeit schreiben.",
+      "text": "Bedingung"
+     }
+    ]
+   },
+   "falls": {
+    "connectorOptions": [
+     "damit",
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "beziehungsweise",
+     "währenddessen"
+    ],
+    "extraWords": [
+     "ob",
+     "damit",
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "dass",
+     "bis"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-bedingung-falls-1-task",
+      "de": "Falls der Aufzug nicht funktioniert, nehmen wir die Treppe.",
+      "text": "Bedingung, die vielleicht nicht eintritt"
+     },
+     {
+      "id": "subjunktionen-bedingung-falls-2-task",
+      "de": "Wir gehen spazieren, falls es nicht regnet.",
+      "text": "Bedingung, die vielleicht nicht eintritt"
+     },
+     {
+      "id": "subjunktionen-bedingung-falls-3-task",
+      "de": "Du bekommst Hilfe, falls du fragst.",
+      "text": "Bedingung, die vielleicht nicht eintritt"
+     },
+     {
+      "id": "subjunktionen-bedingung-falls-4-task",
+      "de": "Ich komme früher, falls ich es schaffe.",
+      "text": "Bedingung, die vielleicht nicht eintritt"
+     },
+     {
+      "id": "v3-b1-b2-18",
+      "de": "Falls der Schlüssel fehlt, klingle bitte bei den Nachbarn.",
+      "text": "Bedingung, die vielleicht nicht eintritt"
+     }
+    ]
+   },
+   "sofern": {
+    "connectorOptions": [
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "beziehungsweise",
+     "jedoch"
+    ],
+    "extraWords": [
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-bedingung-sofern-1-task",
+      "de": "Sofern alle zustimmen, beginnt das Projekt im Mai.",
+      "text": "Bedingung, etwas formeller"
+     },
+     {
+      "id": "subjunktionen-bedingung-sofern-2-task",
+      "de": "Wir gehen spazieren, sofern es nicht regnet.",
+      "text": "Bedingung, etwas formeller"
+     },
+     {
+      "id": "subjunktionen-bedingung-sofern-3-task",
+      "de": "Du bekommst Hilfe, sofern du fragst.",
+      "text": "Bedingung, etwas formeller"
+     },
+     {
+      "id": "subjunktionen-bedingung-sofern-4-task",
+      "de": "Ich komme früher, sofern ich es schaffe.",
+      "text": "Bedingung, etwas formeller"
+     },
+     {
+      "id": "v3-b1-b2-19",
+      "de": "Sofern das Wetter mitspielt, grillen wir am Samstag.",
+      "text": "Bedingung, etwas formeller"
+     }
+    ]
+   },
+   "insofern": {
+    "connectorOptions": [
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "beziehungsweise",
+     "dafür"
+    ],
+    "extraWords": [
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "als"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-bedingung-insofern-1-task",
+      "de": "Ich helfe dir, insofern ich Zeit habe.",
+      "text": "Bedingung oder Umfang"
+     },
+     {
+      "id": "subjunktionen-bedingung-insofern-2-task",
+      "de": "Der Satz ist richtig, insofern die Wortstellung so bleibt.",
+      "text": "Bedingung oder Umfang"
+     },
+     {
+      "id": "subjunktionen-bedingung-insofern-3-task",
+      "de": "Der Ausflug findet statt, insofern sich genug Leute anmelden.",
+      "text": "Bedingung oder Umfang"
+     },
+     {
+      "id": "subjunktionen-bedingung-insofern-4-task",
+      "de": "Wir nehmen den früheren Zug, insofern es noch Plätze gibt.",
+      "text": "Bedingung oder Umfang"
+     },
+     {
+      "id": "v3-b1-b2-20",
+      "de": "Der Vorschlag ist gut, insofern als er allen Zeit spart.",
+      "text": "Grund und Umfang: in dieser Hinsicht"
+     }
+    ]
+   },
+   "insoweit": {
+    "connectorOptions": [
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "beziehungsweise",
+     "ansonsten"
+    ],
+    "extraWords": [
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "als"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-bedingung-insoweit-1-task",
+      "de": "Die Aussage stimmt, insoweit wir die Fakten kennen.",
+      "text": "Umfang: nur in diesem Maß"
+     },
+     {
+      "id": "subjunktionen-bedingung-insoweit-2-task",
+      "de": "Ich stimme zu, insoweit es den Schülern hilft.",
+      "text": "Umfang: nur in diesem Maß"
+     },
+     {
+      "id": "subjunktionen-bedingung-insoweit-3-task",
+      "de": "Die Kritik ist berechtigt, insoweit sie den Preis betrifft.",
+      "text": "Umfang: nur in diesem Maß"
+     },
+     {
+      "id": "subjunktionen-bedingung-insoweit-4-task",
+      "de": "Der Arzt darf Auskunft geben, insoweit der Patient zustimmt.",
+      "text": "Umfang: nur in diesem Maß"
+     },
+     {
+      "id": "v3-b1-b2-21",
+      "de": "Wir übernehmen die Kosten, insoweit sie vereinbart waren.",
+      "text": "Umfang: nur in diesem Maß"
+     }
+    ]
+   },
+   "so": {
+    "connectorOptions": [
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "während",
+     "beziehungsweise",
+     "also"
+    ],
+    "extraWords": [
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "als",
+     "statt"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-bedingung-so-1-task",
+      "de": "So du Zeit hast, komm vorbei.",
+      "text": "Bedingung, veraltet und gehoben"
+     },
+     {
+      "id": "subjunktionen-bedingung-so-2-task",
+      "de": "So das Wetter gut bleibt, gehen wir spazieren.",
+      "text": "Bedingung, veraltet und gehoben"
+     },
+     {
+      "id": "subjunktionen-bedingung-so-3-task",
+      "de": "Du bekommst Hilfe, so du fragst.",
+      "text": "Bedingung, veraltet und gehoben"
+     },
+     {
+      "id": "subjunktionen-bedingung-so-4-task",
+      "de": "Ich komme früher, so ich es schaffe.",
+      "text": "Bedingung, veraltet und gehoben"
+     },
+     {
+      "id": "v3-b1-b2-22",
+      "de": "So es die Zeit erlaubt, besuchen wir noch das Schloss.",
+      "text": "Bedingung, veraltet und gehoben"
+     }
+    ]
+   },
+   "seit": {
+    "connectorOptions": [
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "nachdem",
+     "indem",
+     "bevor",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-2-seit-1-task",
+      "de": "Ich lerne Deutsch, seit ich in Österreich wohne.",
+      "text": "Beginn in der Vergangenheit, gilt bis heute"
+     },
+     {
+      "id": "subjunktionen-zeit-2-seit-2-task",
+      "de": "Ich spreche sicherer, seit ich täglich übe.",
+      "text": "Beginn in der Vergangenheit, gilt bis heute"
+     },
+     {
+      "id": "subjunktionen-zeit-2-seit-3-task",
+      "de": "Maria ist ruhiger, seit sie Yoga macht.",
+      "text": "Beginn in der Vergangenheit, gilt bis heute"
+     },
+     {
+      "id": "subjunktionen-zeit-2-seit-4-task",
+      "de": "Maria lernt Deutsch, seit sie in Wien lebt.",
+      "text": "Beginn in der Vergangenheit, gilt bis heute"
+     },
+     {
+      "id": "v3-b1-b2-23",
+      "de": "Seit wir einen Hund haben, gehen wir mehr spazieren.",
+      "text": "Beginn in der Vergangenheit, gilt bis heute"
+     }
+    ]
+   },
+   "seitdem": {
+    "connectorOptions": [
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "nachdem",
+     "bevor",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt",
+     "weil"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-2-seitdem-1-task",
+      "de": "Seitdem ich in Österreich wohne, lerne ich Deutsch.",
+      "text": "Beginn in der Vergangenheit, gilt bis heute"
+     },
+     {
+      "id": "subjunktionen-zeit-2-seitdem-2-task",
+      "de": "Seitdem ich täglich übe, spreche ich sicherer.",
+      "text": "Beginn in der Vergangenheit, gilt bis heute"
+     },
+     {
+      "id": "subjunktionen-zeit-2-seitdem-3-task",
+      "de": "Seitdem Maria Yoga macht, ist sie ruhiger.",
+      "text": "Beginn in der Vergangenheit, gilt bis heute"
+     },
+     {
+      "id": "subjunktionen-zeit-2-seitdem-4-task",
+      "de": "Seitdem der Kurs begonnen hat, lerne ich mehr.",
+      "text": "Beginn in der Vergangenheit, gilt bis heute"
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-seitdem-1-task",
+      "de": "Im November kam ich nach Wien, seitdem lerne ich Deutsch.",
+      "text": "Beginn in der Vergangenheit, gilt bis heute"
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-seitdem-2-task",
+      "de": "Ich begann täglich zu üben, seitdem spreche ich sicherer.",
+      "text": "Beginn in der Vergangenheit, gilt bis heute"
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-seitdem-3-task",
+      "de": "Maria hat einen neuen Job gefunden, seitdem hat sie mehr Zeit.",
+      "text": "Beginn in der Vergangenheit, gilt bis heute"
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-seitdem-4-task",
+      "de": "Der Kurs hat begonnen, seitdem lerne ich mehr.",
+      "text": "Beginn in der Vergangenheit, gilt bis heute"
+     },
+     {
+      "id": "v3-b1-b2-24",
+      "de": "Seitdem die Straße gesperrt ist, hört man die Vögel.",
+      "text": "Beginn in der Vergangenheit, gilt bis heute"
+     }
+    ]
+   },
+   "solange": {
+    "connectorOptions": [
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "sodass",
+     "indem",
+     "beziehungsweise",
+     "außerdem",
+     "sonst",
+     "danach"
+    ],
+    "extraWords": [
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "als",
+     "statt",
+     "weil",
+     "damit",
+     "obwohl",
+     "sodass"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-2-solange-1-task",
+      "de": "Solange die Ampel rot ist, müssen wir warten.",
+      "text": "Gleiche Dauer"
+     },
+     {
+      "id": "subjunktionen-zeit-2-solange-2-task",
+      "de": "Ich warte, solange du Hilfe brauchst.",
+      "text": "Gleiche Dauer"
+     },
+     {
+      "id": "subjunktionen-zeit-2-solange-3-task",
+      "de": "Solange es regnet, bleiben wir zu Hause.",
+      "text": "Gleiche Dauer"
+     },
+     {
+      "id": "subjunktionen-zeit-2-solange-4-task",
+      "de": "Du kannst üben, solange du Zeit hast.",
+      "text": "Gleiche Dauer"
+     },
+     {
+      "id": "v3-b1-b2-25",
+      "de": "Solange der Kuchen warm ist, schmeckt er am besten.",
+      "text": "Gleiche Dauer"
+     }
+    ]
+   },
+   "sooft": {
+    "connectorOptions": [
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "beziehungsweise",
+     "sonst"
+    ],
+    "extraWords": [
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "als",
+     "statt",
+     "weil",
+     "damit",
+     "obwohl",
+     "während"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-2-sooft-1-task",
+      "de": "Sooft ich Zeit habe, lese ich deutsche Texte.",
+      "text": "Jedes Mal"
+     },
+     {
+      "id": "subjunktionen-zeit-2-sooft-2-task",
+      "de": "Sooft er kann, besucht er seine Eltern.",
+      "text": "Jedes Mal"
+     },
+     {
+      "id": "subjunktionen-zeit-2-sooft-3-task",
+      "de": "Sooft Maria übt, wird sie sicherer.",
+      "text": "Jedes Mal"
+     },
+     {
+      "id": "subjunktionen-zeit-2-sooft-4-task",
+      "de": "Sooft wir sprechen, lerne ich neue Wörter.",
+      "text": "Jedes Mal"
+     },
+     {
+      "id": "v3-b1-b2-26",
+      "de": "Sooft das Telefon klingelt, bellt der Hund.",
+      "text": "Jedes Mal"
+     }
+    ]
+   },
+   "während": {
+    "connectorOptions": [
+     "währenddessen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "sodass",
+     "indem",
+     "beziehungsweise",
+     "danach"
+    ],
+    "extraWords": [
+     "währenddessen",
+     "nachdem",
+     "dass",
+     "bis",
+     "sobald",
+     "als",
+     "statt",
+     "weil",
+     "damit",
+     "obwohl"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-2-w-hrend-1-task",
+      "de": "Ich höre Musik, während ich koche.",
+      "text": "Zwei Handlungen zur gleichen Zeit"
+     },
+     {
+      "id": "subjunktionen-zeit-2-w-hrend-2-task",
+      "de": "Während ich lerne, trinkt Maria Kaffee.",
+      "text": "Zwei Handlungen zur gleichen Zeit"
+     },
+     {
+      "id": "subjunktionen-zeit-2-w-hrend-3-task",
+      "de": "Während ich arbeite, liest er ein Buch.",
+      "text": "Zwei Handlungen zur gleichen Zeit"
+     },
+     {
+      "id": "subjunktionen-zeit-2-w-hrend-4-task",
+      "de": "Sie kocht, während er die Küche aufräumt.",
+      "text": "Zwei Handlungen zur gleichen Zeit"
+     },
+     {
+      "id": "v3-b1-b2-27",
+      "de": "Während das Wasser kocht, schneide ich das Gemüse.",
+      "text": "Zwei Handlungen zur gleichen Zeit"
+     }
+    ]
+   },
+   "sowie": {
+    "connectorOptions": [
+     "wohingegen",
+     "weil",
+     "damit",
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "beziehungsweise",
+     "davor",
+     "währenddessen"
+    ],
+    "extraWords": [
+     "bis",
+     "wohingegen",
+     "statt",
+     "weil",
+     "damit",
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "bevor"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-2-sowie-1-task",
+      "de": "Sowie ich fertig bin, rufe ich dich an.",
+      "text": "Direkt danach, ohne Pause"
+     },
+     {
+      "id": "subjunktionen-zeit-2-sowie-2-task",
+      "de": "Sowie der Bus kommt, steigen wir ein.",
+      "text": "Direkt danach, ohne Pause"
+     },
+     {
+      "id": "subjunktionen-zeit-2-sowie-3-task",
+      "de": "Ich helfe dir, sowie ich Zeit habe.",
+      "text": "Direkt danach, ohne Pause"
+     },
+     {
+      "id": "subjunktionen-zeit-2-sowie-4-task",
+      "de": "Sowie sie uns sah, winkte sie.",
+      "text": "Direkt danach, ohne Pause"
+     },
+     {
+      "id": "v3-b1-b2-28",
+      "de": "Sowie die Tickets verfügbar sind, bekommst du eine Nachricht.",
+      "text": "Direkt danach, ohne Pause"
+     }
+    ]
+   },
+   "obwohl": {
+    "connectorOptions": [
+     "trotzdem",
+     "weil",
+     "wohingegen",
+     "als",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "trotzdem",
+     "weil",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt",
+     "damit",
+     "wenn",
+     "während",
+     "sodass"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-konzessiv-obwohl-1-task",
+      "de": "Obwohl ich wenig Zeit habe, helfe ich dir.",
+      "text": "Gegengrund (Verb am Ende)"
+     },
+     {
+      "id": "subjunktionen-konzessiv-obwohl-2-task",
+      "de": "Obwohl der Text schwer ist, verstehe ich die Idee.",
+      "text": "Gegengrund (Verb am Ende)"
+     },
+     {
+      "id": "subjunktionen-konzessiv-obwohl-3-task",
+      "de": "Obwohl Maria müde ist, lernt sie weiter.",
+      "text": "Gegengrund (Verb am Ende)"
+     },
+     {
+      "id": "subjunktionen-konzessiv-obwohl-4-task",
+      "de": "Obwohl das Zimmer klein ist, ist es sehr gemütlich.",
+      "text": "Gegengrund (Verb am Ende)"
+     },
+     {
+      "id": "v3-b1-b2-29",
+      "de": "Obwohl er den Weg kannte, kam er zu spät.",
+      "text": "Gegengrund (Verb am Ende)"
+     }
+    ]
+   },
+   "obgleich": {
+    "connectorOptions": [
+     "trotzdem",
+     "weil",
+     "als",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "trotzdem",
+     "weil",
+     "sobald",
+     "als",
+     "statt",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-konzessiv-obgleich-1-task",
+      "de": "Obgleich die Zeit drängt, bleiben wir ruhig.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
+     },
+     {
+      "id": "subjunktionen-konzessiv-obgleich-2-task",
+      "de": "Obgleich die Lösung gut ist, habe ich noch Vorschläge.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
+     },
+     {
+      "id": "subjunktionen-konzessiv-obgleich-3-task",
+      "de": "Obgleich er müde ist, arbeitet er weiter.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
+     },
+     {
+      "id": "subjunktionen-konzessiv-obgleich-4-task",
+      "de": "Obgleich die Aufgabe schwierig ist, ist sie nützlich.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
+     },
+     {
+      "id": "v3-b1-b2-30",
+      "de": "Obgleich die Kritik hart war, blieb er freundlich.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
+     }
+    ]
+   },
+   "obschon": {
+    "connectorOptions": [
+     "als",
+     "weil",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "beziehungsweise",
+     "dafür"
+    ],
+    "extraWords": [
+     "als",
+     "statt",
+     "weil",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-konzessiv-obschon-1-task",
+      "de": "Obschon er krank war, kam er zur Schule.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
+     },
+     {
+      "id": "subjunktionen-konzessiv-obschon-2-task",
+      "de": "Obschon es heiß war, kamen viele Leute.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
+     },
+     {
+      "id": "subjunktionen-konzessiv-obschon-3-task",
+      "de": "Obschon der Weg steil war, erreichten sie den Gipfel vor Mittag.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
+     },
+     {
+      "id": "subjunktionen-konzessiv-obschon-4-task",
+      "de": "Obschon die Form selten ist, verstehe ich sie.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
+     },
+     {
+      "id": "v3-b1-b2-31",
+      "de": "Obschon das Haus alt ist, wirkt es sehr gepflegt.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
+     }
+    ]
+   },
+   "wenngleich": {
+    "connectorOptions": [
+     "weil",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "beziehungsweise",
+     "ansonsten"
+    ],
+    "extraWords": [
+     "statt",
+     "weil",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-konzessiv-wenngleich-1-task",
+      "de": "Wenngleich die Regel schwer ist, kann man sie üben.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
+     },
+     {
+      "id": "subjunktionen-konzessiv-wenngleich-2-task",
+      "de": "Wenngleich ihm die Arbeit wenig Freude macht, gibt er sich Mühe.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
+     },
+     {
+      "id": "subjunktionen-konzessiv-wenngleich-3-task",
+      "de": "Wenngleich sie sich nicht mögen, arbeiten sie zusammen.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
+     },
+     {
+      "id": "subjunktionen-konzessiv-wenngleich-4-task",
+      "de": "Wenngleich es gehoben klingt, kommt es in Texten vor.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
+     },
+     {
+      "id": "v3-b1-b2-32",
+      "de": "Wenngleich der Anfang schwer war, gab niemand auf.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
+     }
+    ]
+   },
+   "wennschon": {
+    "connectorOptions": [
+     "weil",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "beziehungsweise",
+     "also"
+    ],
+    "extraWords": [
+     "weil",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-konzessiv-wennschon-1-task",
+      "de": "Wennschon die Form selten ist, solltest du sie erkennen.",
+      "text": "Gegengrund, selten (Verb am Ende)"
+     },
+     {
+      "id": "subjunktionen-konzessiv-wennschon-2-task",
+      "de": "Wennschon wir wenig Zeit haben, üben wir jeden Tag.",
+      "text": "Gegengrund, selten (Verb am Ende)"
+     },
+     {
+      "id": "subjunktionen-konzessiv-wennschon-3-task",
+      "de": "Wennschon er wenig spricht, hört er genau zu.",
+      "text": "Gegengrund, selten (Verb am Ende)"
+     },
+     {
+      "id": "subjunktionen-konzessiv-wennschon-4-task",
+      "de": "Wennschon das Wort alt klingt, steht es in vielen Büchern.",
+      "text": "Gegengrund, selten (Verb am Ende)"
+     },
+     {
+      "id": "v3-b1-b2-33",
+      "de": "Wennschon das Essen kalt war, schmeckte es allen.",
+      "text": "Gegengrund, selten (Verb am Ende)"
+     }
+    ]
+   },
+   "wohingegen": {
+    "connectorOptions": [
+     "damit",
+     "obwohl",
+     "wenn",
+     "sodass",
+     "indem",
+     "als",
+     "weil",
+     "beziehungsweise",
+     "deshalb",
+     "trotzdem"
+    ],
+    "extraWords": [
+     "damit",
+     "obwohl",
+     "wenn",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-konzessiv-wohingegen-1-task",
+      "de": "Mein Bruder hat schwarzes Haar, wohingegen meine Schwester blonde Haare hat.",
+      "text": "Vergleich von zwei Gegensätzen"
+     },
+     {
+      "id": "subjunktionen-konzessiv-wohingegen-2-task",
+      "de": "Ich lerne morgens, wohingegen Maria abends lernt.",
+      "text": "Vergleich von zwei Gegensätzen"
+     },
+     {
+      "id": "subjunktionen-konzessiv-wohingegen-3-task",
+      "de": "Der erste Text ist leicht, wohingegen der zweite schwer ist.",
+      "text": "Vergleich von zwei Gegensätzen"
+     },
+     {
+      "id": "subjunktionen-konzessiv-wohingegen-4-task",
+      "de": "Peter spricht langsam, wohingegen Anna sehr schnell spricht.",
+      "text": "Vergleich von zwei Gegensätzen"
+     },
+     {
+      "id": "v3-b1-b2-34",
+      "de": "Im Süden scheint die Sonne, wohingegen es im Norden schneit.",
+      "text": "Vergleich von zwei Gegensätzen"
+     }
+    ]
+   },
+   "indem": {
+    "connectorOptions": [
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "beziehungsweise",
+     "trotzdem"
+    ],
+    "extraWords": [
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-art-einschraenkung-indem-1-task",
+      "de": "Wir schützen die Umwelt, indem wir weniger Auto fahren.",
+      "text": "Art und Weise: Wie macht man das?"
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-indem-2-task",
+      "de": "Du lernst Wörter, indem du sie oft wiederholst.",
+      "text": "Art und Weise: Wie macht man das?"
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-indem-3-task",
+      "de": "Ich verbessere mein Deutsch, indem ich jeden Tag spreche.",
+      "text": "Art und Weise: Wie macht man das?"
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-indem-4-task",
+      "de": "Sie spart Geld, indem sie zu Hause kocht.",
+      "text": "Art und Weise: Wie macht man das?"
+     },
+     {
+      "id": "v3-b1-b2-35",
+      "de": "Du öffnest die Dose, indem du am Ring ziehst.",
+      "text": "Art und Weise: Wie macht man das?"
+     }
+    ]
+   },
+   "soweit": {
+    "connectorOptions": [
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-art-einschraenkung-soweit-1-task",
+      "de": "Soweit ich weiß, ist das Kino heute geschlossen.",
+      "text": "Einschränkung: nach meinem Wissen"
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-soweit-2-task",
+      "de": "Soweit wir informiert sind, findet das Konzert statt.",
+      "text": "Einschränkung: nach meinem Wissen"
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-soweit-3-task",
+      "de": "Soweit mir bekannt ist, ist Herr Weber verreist.",
+      "text": "Einschränkung: nach meinem Wissen"
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-soweit-4-task",
+      "de": "Soweit ich es beurteilen kann, ist die Antwort richtig.",
+      "text": "Einschränkung: nach meinem Wissen"
+     },
+     {
+      "id": "v3-b1-b2-36",
+      "de": "Soweit ich sehe, sind alle Plätze besetzt.",
+      "text": "Einschränkung: nach meinem Wissen"
+     }
+    ]
+   },
+   "soviel": {
+    "connectorOptions": [
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-art-einschraenkung-soviel-1-task",
+      "de": "Soviel ich weiß, kommt Tom morgen vorbei.",
+      "text": "Einschränkung: nach meinem Wissen"
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-soviel-2-task",
+      "de": "Soviel mir bekannt ist, hat das Museum montags geschlossen.",
+      "text": "Einschränkung: nach meinem Wissen"
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-soviel-3-task",
+      "de": "Soviel ich mich erinnere, wohnt er in Graz.",
+      "text": "Einschränkung: nach meinem Wissen"
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-soviel-4-task",
+      "de": "Soviel ich mich auch bemühe, ich schaffe es nicht.",
+      "text": "Eine große Mühe ändert nichts am Ergebnis"
+     },
+     {
+      "id": "v3-b1-b2-37",
+      "de": "Soviel man hört, zieht die Firma nach Linz um.",
+      "text": "Einschränkung: nach meinem Wissen"
+     }
+    ]
+   },
+   "sowenig": {
+    "connectorOptions": [
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-art-einschraenkung-sowenig-1-task",
+      "de": "Sowenig er auch weiß, er redet immer viel.",
+      "text": "Eine kleine Menge ändert nichts am Ergebnis"
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-sowenig-2-task",
+      "de": "Sowenig er auch schläft, er ist nie müde.",
+      "text": "Eine kleine Menge ändert nichts am Ergebnis"
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-sowenig-3-task",
+      "de": "Sowenig sie auch versteht, sie gibt nicht auf.",
+      "text": "Eine kleine Menge ändert nichts am Ergebnis"
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-sowenig-4-task",
+      "de": "Sowenig sie auch verdient, sie spart jeden Monat.",
+      "text": "Eine kleine Menge ändert nichts am Ergebnis"
+     },
+     {
+      "id": "v3-b1-b2-38",
+      "de": "Sowenig mir der Plan auch gefällt, ich mache mit.",
+      "text": "Eine kleine Menge ändert nichts am Ergebnis"
+     }
+    ]
+   },
+   "wieweit": {
+    "connectorOptions": [
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-art-einschraenkung-wieweit-1-task",
+      "de": "Der Arzt prüft, wieweit sich das Knie beugen lässt.",
+      "text": "Indirekte Frage nach dem Umfang"
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-wieweit-2-task",
+      "de": "Noch ist unklar, wieweit der Umbau die Nachbarn stört.",
+      "text": "Indirekte Frage nach dem Umfang"
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-wieweit-3-task",
+      "de": "Man kann nicht feststellen, wieweit der Fehler das Ergebnis beeinflusst hat.",
+      "text": "Indirekte Frage nach dem Umfang"
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-wieweit-4-task",
+      "de": "Ich frage mich, wieweit diese Formulierung verständlich ist.",
+      "text": "Indirekte Frage nach dem Umfang"
+     },
+     {
+      "id": "v3-b1-b2-39",
+      "de": "Es ist unklar, wieweit der Sturm die Ernte beschädigt hat.",
+      "text": "Indirekte Frage nach dem Umfang"
+     }
+    ]
+   },
+   "wo": {
+    "connectorOptions": [
+     "wohingegen",
+     "als",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "beziehungsweise",
+     "währenddessen"
+    ],
+    "extraWords": [
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt",
+     "damit"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-art-einschraenkung-wo-1-task",
+      "de": "Ich will dir helfen, wo du mir doch oft geholfen hast.",
+      "text": "Grund, der allen bekannt ist"
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-wo-2-task",
+      "de": "Nimm eine Jacke mit, wo es abends doch so kalt wird.",
+      "text": "Grund, der allen bekannt ist"
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-wo-3-task",
+      "de": "Bleib noch ein bisschen, wo du doch schon da bist.",
+      "text": "Grund, der allen bekannt ist"
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-wo-4-task",
+      "de": "Warum fragst du mich, wo du es doch selbst weißt?",
+      "text": "Grund, der allen bekannt ist"
+     },
+     {
+      "id": "v3-b1-b2-40",
+      "de": "Warum nimmst du das Auto, wo du doch gleich um die Ecke wohnst?",
+      "text": "Grund, der dagegen spricht und allen bekannt ist"
+     }
+    ]
+   },
+   "also": {
+    "connectorOptions": [
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "wohingegen"
+    ],
+    "extraWords": [
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "nachdem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-folge-also-1-task",
+      "de": "Der Laden hat schon zu, also kaufen wir morgen ein.",
+      "text": "Schlussfolgerung"
+     },
+     {
+      "id": "konjunktionaladverbien-folge-also-2-task",
+      "de": "Der Bus ist weg, also gehen wir zu Fuß.",
+      "text": "Schlussfolgerung"
+     },
+     {
+      "id": "konjunktionaladverbien-folge-also-3-task",
+      "de": "Es ist spät, also müssen wir uns beeilen.",
+      "text": "Schlussfolgerung"
+     },
+     {
+      "id": "konjunktionaladverbien-folge-also-4-task",
+      "de": "Im Zimmer brennt Licht, also ist jemand zu Hause.",
+      "text": "Schlussfolgerung aus einem Hinweis"
+     },
+     {
+      "id": "v3-b1-b2-41",
+      "de": "Das Licht brennt noch, also ist jemand zu Hause.",
+      "text": "Schlussfolgerung aus einem Hinweis"
+     }
+    ]
+   },
+   "dadurch": {
+    "connectorOptions": [
+     "dafür",
+     "ansonsten",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "wohingegen"
+    ],
+    "extraWords": [
+     "dafür",
+     "ansonsten",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "ob"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-folge-dadurch-1-task",
+      "de": "Hanna übt jeden Tag, dadurch wird sie sicherer.",
+      "text": "Mittel und Ergebnis"
+     },
+     {
+      "id": "konjunktionaladverbien-folge-dadurch-2-task",
+      "de": "Er liest viele deutsche Texte, dadurch wächst sein Wortschatz.",
+      "text": "Mittel und Ergebnis"
+     },
+     {
+      "id": "konjunktionaladverbien-folge-dadurch-3-task",
+      "de": "Wir wiederholen die Regel, dadurch machen wir weniger Fehler.",
+      "text": "Mittel und Ergebnis"
+     },
+     {
+      "id": "konjunktionaladverbien-folge-dadurch-4-task",
+      "de": "Er trainiert jeden Tag, dadurch wird er immer schneller.",
+      "text": "Mittel und Ergebnis"
+     },
+     {
+      "id": "v3-b1-b2-42",
+      "de": "Die Straße wurde verbreitert, dadurch gibt es weniger Staus.",
+      "text": "Mittel und Ergebnis"
+     }
+    ]
+   },
+   "darum": {
+    "connectorOptions": [
+     "weil",
+     "trotzdem",
+     "ansonsten",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür"
+    ],
+    "extraWords": [
+     "weil",
+     "trotzdem",
+     "ansonsten",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-folge-darum-1-task",
+      "de": "Mein Handy war leer, darum konnte ich nicht anrufen.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-folge-darum-2-task",
+      "de": "Ich habe den Schlüssel vergessen, darum warte ich vor der Tür.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-folge-darum-3-task",
+      "de": "Der Kuchen ist noch heiß, darum schneiden wir ihn später an.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-folge-darum-4-task",
+      "de": "Die Straße ist glatt, darum fährt er langsam.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "training-connector-gap-b1-b2-03",
+      "de": "Die Aufgabe ist schwer, darum frage ich.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v3-b1-b2-43",
+      "de": "Die Praxis hat heute zu, darum gehe ich morgen zum Arzt.",
+      "text": "Folge (danach das Verb)"
+     }
+    ]
+   },
+   "deshalb": {
+    "connectorOptions": [
+     "weil",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten"
+    ],
+    "extraWords": [
+     "weil",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-folge-deshalb-1-task",
+      "de": "Das Baby schläft, deshalb sprechen wir leise.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-folge-deshalb-2-task",
+      "de": "Mein Zug fährt um sechs, deshalb stehe ich früh auf.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-folge-deshalb-3-task",
+      "de": "Es ist spät, deshalb müssen wir uns beeilen.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-folge-deshalb-4-task",
+      "de": "Die Heizung ist ausgefallen, deshalb tragen alle dicke Pullover.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "005",
+      "de": "Der Aufzug ist kaputt, deshalb nehmen wir die Treppe.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v3-b1-b2-44",
+      "de": "Morgen ist Feiertag, deshalb kaufen wir heute ein.",
+      "text": "Folge (danach das Verb)"
+     }
+    ]
+   },
+   "deswegen": {
+    "connectorOptions": [
+     "weil",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten"
+    ],
+    "extraWords": [
+     "weil",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-folge-deswegen-1-task",
+      "de": "Nina hat morgen Geburtstag, deswegen backe ich einen Kuchen.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-folge-deswegen-2-task",
+      "de": "Der Hund hat Angst vor Gewitter, deswegen bleibt er heute im Haus.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-folge-deswegen-3-task",
+      "de": "Ich habe meine Brille verloren, deswegen sehe ich schlecht.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-folge-deswegen-4-task",
+      "de": "Die Suppe war zu salzig, deswegen hat sie niemand gegessen.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "training-connector-gap-b1-b2-04",
+      "de": "Ich lerne jeden Tag, deswegen spreche ich sicherer.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v3-b1-b2-45",
+      "de": "Mein Fahrrad hat einen Platten, deswegen komme ich zu Fuß.",
+      "text": "Folge (danach das Verb)"
+     }
+    ]
+   },
+   "folglich": {
+    "connectorOptions": [
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "als"
+    ],
+    "extraWords": [
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "sobald"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-folge-folglich-1-task",
+      "de": "Das Lager ist leer, folglich müssen wir neue Ware bestellen.",
+      "text": "Logische Folge"
+     },
+     {
+      "id": "konjunktionaladverbien-folge-folglich-2-task",
+      "de": "Die Brücke ist gesperrt, folglich fahren wir einen Umweg.",
+      "text": "Logische Folge"
+     },
+     {
+      "id": "konjunktionaladverbien-folge-folglich-3-task",
+      "de": "Der Mietvertrag endet im Juni, folglich suchen wir eine neue Wohnung.",
+      "text": "Logische Folge"
+     },
+     {
+      "id": "konjunktionaladverbien-folge-folglich-4-task",
+      "de": "Die Zahlen stimmen nicht, folglich muss der Bericht korrigiert werden.",
+      "text": "Logische Folge"
+     },
+     {
+      "id": "v3-b1-b2-46",
+      "de": "Niemand hat sich angemeldet, folglich fällt der Ausflug aus.",
+      "text": "Logische Folge"
+     }
+    ]
+   },
+   "anschließend": {
+    "connectorOptions": [
+     "außerdem",
+     "sonst",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem"
+    ],
+    "extraWords": [
+     "außerdem",
+     "sonst",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zeit-anschlie-end-1-task",
+      "de": "Zuerst lerne ich Grammatik, anschließend übe ich das Sprechen.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-anschlie-end-2-task",
+      "de": "Am Morgen trinke ich Kaffee, anschließend fahre ich zur Arbeit.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-anschlie-end-3-task",
+      "de": "Vor dem Kurs wiederhole ich Wörter, anschließend mache ich Übungen.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-anschlie-end-4-task",
+      "de": "Im November zog ich nach Wien, anschließend suchte ich eine Arbeit.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "v3-b1-b2-47",
+      "de": "Wir besichtigen die Altstadt, anschließend essen wir am Hafen.",
+      "text": "Der nächste Schritt"
+     }
+    ]
+   },
+   "danach": {
+    "connectorOptions": [
+     "davor",
+     "sonst",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem"
+    ],
+    "extraWords": [
+     "nachdem",
+     "davor",
+     "sonst",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zeit-danach-1-task",
+      "de": "Zuerst lerne ich Grammatik, danach übe ich das Sprechen.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-danach-2-task",
+      "de": "Am Morgen trinke ich Kaffee, danach fahre ich zur Arbeit.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-danach-3-task",
+      "de": "Vor dem Kurs wiederhole ich Wörter, danach mache ich Übungen.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-danach-4-task",
+      "de": "Im November kam ich nach Wien, danach lernte ich jeden Tag Deutsch.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "v3-b1-b2-48",
+      "de": "Zuerst streichen wir die Wand, danach hängen wir die Bilder auf.",
+      "text": "Der nächste Schritt"
+     }
+    ]
+   },
+   "dann": {
+    "connectorOptions": [
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst"
+    ],
+    "extraWords": [
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zeit-dann-1-task",
+      "de": "Zuerst lerne ich Grammatik, dann übe ich das Sprechen.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-dann-2-task",
+      "de": "Am Morgen trinke ich Kaffee, dann fahre ich zur Arbeit.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-dann-3-task",
+      "de": "Vor dem Kurs wiederhole ich Wörter, dann mache ich Übungen.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-dann-4-task",
+      "de": "Im November kam ich nach Wien, dann lernte ich jeden Tag Deutsch.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "v3-b1-b2-49",
+      "de": "Erst putzt er die Schuhe, dann geht er los.",
+      "text": "Der nächste Schritt"
+     }
+    ]
+   },
+   "darauf": {
+    "connectorOptions": [
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst"
+    ],
+    "extraWords": [
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zeit-darauf-1-task",
+      "de": "Er klingelte, darauf öffnete sie die Tür.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-darauf-2-task",
+      "de": "Der Lehrer stellte eine Frage, darauf wurde es still.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-darauf-3-task",
+      "de": "Das Licht ging aus, darauf suchten wir eine Kerze.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-darauf-4-task",
+      "de": "Im November kam ich nach Wien, darauf lernte ich jeden Tag Deutsch.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "v3-b1-b2-50",
+      "de": "Der Dirigent hob den Stab, darauf begann das Orchester zu spielen.",
+      "text": "Der nächste Schritt"
+     }
+    ]
+   },
+   "davor": {
+    "connectorOptions": [
+     "danach",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst"
+    ],
+    "extraWords": [
+     "bevor",
+     "danach",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zeit-davor-1-task",
+      "de": "Um 18 Uhr gehe ich zum Kurs, davor mache ich Hausaufgaben.",
+      "text": "Der Schritt vorher"
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-davor-2-task",
+      "de": "Um zehn beginnt die Besprechung, davor trinke ich einen Tee.",
+      "text": "Der Schritt vorher"
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-davor-3-task",
+      "de": "Heute arbeitet sie im Büro, davor war sie Lehrerin.",
+      "text": "Der Schritt vorher"
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-davor-4-task",
+      "de": "Vor der Prüfung wiederhole ich Wörter, davor lese ich die Regel.",
+      "text": "Der Schritt vorher"
+     },
+     {
+      "id": "v3-b1-b2-51",
+      "de": "Um neun beginnt die Sitzung, davor trinke ich einen Tee.",
+      "text": "Der Schritt vorher"
+     }
+    ]
+   },
+   "währenddessen": {
+    "connectorOptions": [
+     "während",
+     "danach",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst"
+    ],
+    "extraWords": [
+     "während",
+     "danach",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zeit-w-hrenddessen-1-task",
+      "de": "Ich räume auf, währenddessen kannst du die Übung machen.",
+      "text": "Zur gleichen Zeit (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-w-hrenddessen-2-task",
+      "de": "Mein Bruder fuhr einkaufen, währenddessen kochte ich.",
+      "text": "Zur gleichen Zeit (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-w-hrenddessen-3-task",
+      "de": "Der Lehrer erklärt die Regel, währenddessen machen die Schüler Notizen.",
+      "text": "Zur gleichen Zeit (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-w-hrenddessen-4-task",
+      "de": "Sie las den Text, währenddessen suchte ich die Wörter.",
+      "text": "Zur gleichen Zeit (danach das Verb)"
+     },
+     {
+      "id": "v3-b1-b2-52",
+      "de": "Papa parkt das Auto, währenddessen kaufe ich die Eintrittskarten.",
+      "text": "Zur gleichen Zeit (danach das Verb)"
+     }
+    ]
+   },
+   "allerdings": {
+    "connectorOptions": [
+     "obwohl",
+     "deshalb",
+     "dafür",
+     "ansonsten",
+     "also",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen"
+    ],
+    "extraWords": [
+     "obwohl",
+     "deshalb",
+     "dafür",
+     "ansonsten",
+     "also",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-allerdings-1-task",
+      "de": "Ich würde gern kommen, allerdings habe ich keine Zeit.",
+      "text": "Einschränkung (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-allerdings-2-task",
+      "de": "Das Hotel liegt direkt am Meer, allerdings ist es teuer.",
+      "text": "Einschränkung (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-allerdings-3-task",
+      "de": "Tanja hat gute Noten, allerdings nicht in Mathe.",
+      "text": "Einschränkung (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-allerdings-4-task",
+      "de": "Der Kurs ist nützlich, allerdings ist er teuer.",
+      "text": "Einschränkung (danach das Verb)"
+     },
+     {
+      "id": "training-connector-gap-b1-b2-05",
+      "de": "Der Film war interessant, allerdings war ich müde.",
+      "text": "Einschränkung (danach das Verb)"
+     },
+     {
+      "id": "v3-b1-b2-53",
+      "de": "Das Hotel liegt direkt am Strand, allerdings ist es im Sommer sehr laut.",
+      "text": "Einschränkung (danach das Verb)"
+     }
+    ]
+   },
+   "außerdem": {
+    "connectorOptions": [
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür"
+    ],
+    "extraWords": [
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-au-erdem-1-task",
+      "de": "Sie spricht gut Deutsch, außerdem lernt sie Englisch.",
+      "text": "Ein weiterer Punkt"
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-au-erdem-2-task",
+      "de": "Ich brauche Mehl, außerdem brauche ich zwei Eier.",
+      "text": "Ein weiterer Punkt"
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-au-erdem-3-task",
+      "de": "Das Fahrrad ist leicht, außerdem hat es gute Bremsen.",
+      "text": "Ein weiterer Punkt"
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-au-erdem-4-task",
+      "de": "Der Kurs ist nützlich, außerdem ist er kostenlos.",
+      "text": "Ein weiterer Punkt"
+     },
+     {
+      "id": "v3-b1-b2-54",
+      "de": "Die Tasche ist leicht, außerdem passt sie unter jeden Sitz.",
+      "text": "Ein weiterer Punkt"
+     }
+    ]
+   },
+   "bloß": {
+    "connectorOptions": [
+     "also",
+     "deshalb",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "indem"
+    ],
+    "extraWords": [
+     "also",
+     "deshalb",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "indem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-blo-1-task",
+      "de": "Die Jacke gefällt mir, bloß passt sie mir nicht.",
+      "text": "Kleine Einschränkung, umgangssprachlich"
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-blo-2-task",
+      "de": "Ich liebe Milchreis, bloß bekomme ich von Milch Bauchschmerzen.",
+      "text": "Kleine Einschränkung, umgangssprachlich"
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-blo-3-task",
+      "de": "Die Aufgabe ist klar, bloß ist sie sehr lang.",
+      "text": "Kleine Einschränkung, umgangssprachlich"
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-blo-4-task",
+      "de": "Ich helfe dir, bloß habe ich wenig Zeit.",
+      "text": "Kleine Einschränkung, umgangssprachlich"
+     },
+     {
+      "id": "v3-b1-b2-55",
+      "de": "Der Mantel gefällt mir, bloß ist er viel zu teuer.",
+      "text": "Kleine Einschränkung, umgangssprachlich"
+     }
+    ]
+   },
+   "dabei": {
+    "connectorOptions": [
+     "deshalb",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "also",
+     "wohingegen"
+    ],
+    "extraWords": [
+     "deshalb",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "also",
+     "bevor"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-dabei-1-task",
+      "de": "Der Drucker streikt schon wieder, dabei ist er ganz neu.",
+      "text": "Überraschender Gegensatz (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-dabei-2-task",
+      "de": "Lukas friert, dabei trägt er zwei Pullover.",
+      "text": "Überraschender Gegensatz (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-dabei-3-task",
+      "de": "Die Zeichnung ist zerrissen, dabei fand ich sie gelungen.",
+      "text": "Überraschender Gegensatz (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-dabei-4-task",
+      "de": "Sie kam zu spät, dabei war sie früh losgegangen.",
+      "text": "Überraschender Gegensatz (danach das Verb)"
+     },
+     {
+      "id": "v3-b1-b2-56",
+      "de": "Sie friert schon wieder, dabei trägt sie zwei Pullover.",
+      "text": "Überraschender Gegensatz (danach das Verb)"
+     }
+    ]
+   },
+   "dennoch": {
+    "connectorOptions": [
+     "obwohl",
+     "deshalb",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "also"
+    ],
+    "extraWords": [
+     "obwohl",
+     "deshalb",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "also"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-dennoch-1-task",
+      "de": "Der Weg war gefährlich, dennoch kehrte niemand um.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-dennoch-2-task",
+      "de": "Mia hat wenig Geld, dennoch reist sie viel.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-dennoch-3-task",
+      "de": "Das Team spielte schwach, dennoch gewann es knapp.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-dennoch-4-task",
+      "de": "Die Aufgabe ist schwer, dennoch versuche ich es noch einmal.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "training-connector-gap-b1-b2-02",
+      "de": "Ich bin müde, dennoch lerne ich weiter.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "v3-b1-b2-57",
+      "de": "Der Test war schwer, dennoch haben alle bestanden.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     }
+    ]
+   },
+   "jedoch": {
+    "connectorOptions": [
+     "obwohl",
+     "deshalb",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "also"
+    ],
+    "extraWords": [
+     "obwohl",
+     "deshalb",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "also"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-jedoch-1-task",
+      "de": "Der Laptop ist schnell, jedoch hält der Akku nicht lange.",
+      "text": "Gegensatz (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-jedoch-2-task",
+      "de": "Die Idee gefällt uns, jedoch fehlt das Geld dafür.",
+      "text": "Gegensatz (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-jedoch-3-task",
+      "de": "Im Regal stehen Tassen und Teller, jedoch keine Gläser.",
+      "text": "Gegensatz (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-jedoch-4-task",
+      "de": "Der Text ist kurz, jedoch ist er schwierig.",
+      "text": "Gegensatz (danach das Verb)"
+     },
+     {
+      "id": "training-connector-gap-b1-b2-06",
+      "de": "Das Zimmer ist klein, jedoch hat es einen Balkon.",
+      "text": "Gegensatz (danach das Verb)"
+     },
+     {
+      "id": "v3-b1-b2-58",
+      "de": "Die Ausstellung ist klein, jedoch lohnt sich der Besuch.",
+      "text": "Gegensatz (danach das Verb)"
+     }
+    ]
+   },
+   "trotzdem": {
+    "connectorOptions": [
+     "obwohl",
+     "deshalb",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "also",
+     "außerdem"
+    ],
+    "extraWords": [
+     "obwohl",
+     "deshalb",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "also",
+     "außerdem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-trotzdem-1-task",
+      "de": "Der Kaffee ist kalt, trotzdem trinke ich ihn.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-trotzdem-2-task",
+      "de": "Die Karten waren teuer, trotzdem kaufte Paul zwei.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-trotzdem-3-task",
+      "de": "Ich bin müde, trotzdem lerne ich weiter.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-trotzdem-4-task",
+      "de": "Die Aufgabe ist schwer, trotzdem löse ich sie.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "v3-b1-b2-59",
+      "de": "Er hat sich beeilt, trotzdem war der Zug schon weg.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     }
+    ]
+   },
+   "ansonsten": {
+    "connectorOptions": [
+     "wenn",
+     "deshalb",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "also",
+     "trotzdem",
+     "außerdem"
+    ],
+    "extraWords": [
+     "wenn",
+     "deshalb",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "also",
+     "trotzdem",
+     "außerdem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-sonstige-ansonsten-1-task",
+      "de": "Zieh dich warm an, ansonsten wirst du krank.",
+      "text": "Was passiert, wenn man es nicht tut"
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-ansonsten-2-task",
+      "de": "Speichere die Nummer, ansonsten vergisst du sie.",
+      "text": "Was passiert, wenn man es nicht tut"
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-ansonsten-3-task",
+      "de": "Sprich bitte leiser, ansonsten fange ich nicht an.",
+      "text": "Was passiert, wenn man es nicht tut"
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-ansonsten-4-task",
+      "de": "Nimm ein Taxi, ansonsten verpasst du den Flug.",
+      "text": "Was passiert, wenn man es nicht tut"
+     },
+     {
+      "id": "v3-b1-b2-60",
+      "de": "Gieß die Blumen heute noch, ansonsten vertrocknen sie.",
+      "text": "Was passiert, wenn man es nicht tut"
+     }
+    ]
+   },
+   "dafür": {
+    "connectorOptions": [
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach"
+    ],
+    "extraWords": [
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-sonstige-daf-r-1-task",
+      "de": "Wir wollen den Sonnenaufgang sehen, dafür stehen wir früh auf.",
+      "text": "Zweck: Was ist nötig?"
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-daf-r-2-task",
+      "de": "Nächste Woche streichen wir die Küche, dafür brauchen wir noch Farbe.",
+      "text": "Zweck: Was ist nötig?"
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-daf-r-3-task",
+      "de": "Die Wohnung ist klein, dafür ist sie sehr günstig.",
+      "text": "Ausgleich für einen Nachteil"
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-daf-r-4-task",
+      "de": "Ich habe wenig Zeit, dafür habe ich einen guten Plan.",
+      "text": "Ausgleich für einen Nachteil"
+     },
+     {
+      "id": "v3-b1-b2-61",
+      "de": "Das Zimmer hat keinen Balkon, dafür ist der Ausblick herrlich.",
+      "text": "Ausgleich für einen Nachteil"
+     }
+    ]
+   },
+   "ferner": {
+    "connectorOptions": [
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "sonst",
+     "danach",
+     "davor"
+    ],
+    "extraWords": [
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "sonst",
+     "danach",
+     "davor"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-sonstige-ferner-1-task",
+      "de": "Wir brauchen einen Hammer, ferner brauchen wir Nägel.",
+      "text": "Ein weiterer Punkt, formell"
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-ferner-2-task",
+      "de": "Der Vertrag regelt den Lohn, ferner nennt er die Arbeitszeiten.",
+      "text": "Ein weiterer Punkt, formell"
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-ferner-3-task",
+      "de": "Der Kurs ist nützlich, ferner ist er kostenlos.",
+      "text": "Ein weiterer Punkt, formell"
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-ferner-4-task",
+      "de": "Wir wiederholen Grammatik, ferner üben wir das Sprechen.",
+      "text": "Ein weiterer Punkt, formell"
+     },
+     {
+      "id": "v3-b1-b2-62",
+      "de": "Der Preis enthält das Frühstück, ferner sind alle Führungen inbegriffen.",
+      "text": "Ein weiterer Punkt, formell"
+     }
+    ]
+   },
+   "beziehungsweise": {
+    "connectorOptions": [
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "jedoch"
+    ],
+    "extraWords": [
+     "aber",
+     "sondern",
+     "denn",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "als",
+     "statt",
+     "weil",
+     "damit"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-sonstige-beziehungsweise-1-task",
+      "de": "Tanja wohnt in München beziehungsweise am Rand von München.",
+      "text": "Genauere Angabe"
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-beziehungsweise-2-task",
+      "de": "Lena und Max wohnen in Köln beziehungsweise Bonn.",
+      "text": "Zuordnung: das Erste zum Ersten, das Zweite zum Zweiten"
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-beziehungsweise-3-task",
+      "de": "Wir suchen eine Mitarbeiterin beziehungsweise einen Mitarbeiter.",
+      "text": "Alternative, formell"
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-beziehungsweise-4-task",
+      "de": "Das Treffen ist online beziehungsweise in einem Videoanruf.",
+      "text": "Genauere Angabe"
+     },
+     {
+      "id": "v3-b1-b2-63",
+      "de": "Die Kinder sind sechs beziehungsweise neun Jahre alt.",
+      "text": "Zuordnung: das Erste zum Ersten, das Zweite zum Zweiten"
+     }
+    ]
+   },
+   "respektive": {
+    "connectorOptions": [
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "dafür"
+    ],
+    "extraWords": [
+     "aber",
+     "sondern",
+     "denn",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "statt",
+     "weil",
+     "damit",
+     "obwohl"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-sonstige-respektive-1-task",
+      "de": "München erreichst du mit dem Flugzeug respektive mit der Bahn.",
+      "text": "Alternative, formell"
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-respektive-2-task",
+      "de": "Der Unterricht findet vor Ort respektive online statt.",
+      "text": "Alternative, formell"
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-respektive-3-task",
+      "de": "Wir suchen eine Kandidatin respektive einen Kandidaten.",
+      "text": "Alternative, formell"
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-respektive-4-task",
+      "de": "Er arbeitet im Büro respektive zu Hause.",
+      "text": "Alternative, formell"
+     },
+     {
+      "id": "v3-b1-b2-64",
+      "de": "Der Kurs dauert drei respektive fünf Tage.",
+      "text": "Zuordnung: das Erste zum Ersten, das Zweite zum Zweiten"
+     }
+    ]
+   },
+   "sonst": {
+    "connectorOptions": [
+     "wenn",
+     "deshalb",
+     "also",
+     "trotzdem",
+     "außerdem",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür"
+    ],
+    "extraWords": [
+     "wenn",
+     "deshalb",
+     "also",
+     "trotzdem",
+     "außerdem",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-sonstige-sonst-1-task",
+      "de": "Stell die Milch in den Kühlschrank, sonst wird sie sauer.",
+      "text": "Was passiert, wenn man es nicht tut"
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-sonst-2-task",
+      "de": "Du musst üben, sonst vergisst du die Regel.",
+      "text": "Was passiert, wenn man es nicht tut"
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-sonst-3-task",
+      "de": "Beeil dich, sonst fährt der Bus ab.",
+      "text": "Was passiert, wenn man es nicht tut"
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-sonst-4-task",
+      "de": "Schreib das Wort auf, sonst vergisst du es.",
+      "text": "Was passiert, wenn man es nicht tut"
+     },
+     {
+      "id": "v3-b1-b2-65",
+      "de": "Schreib es dir auf, sonst vergisst du es wieder.",
+      "text": "Was passiert, wenn man es nicht tut"
+     }
+    ]
+   }
+  },
+  "C1-C2": {
+   "allein": {
+    "connectorOptions": [
+     "außer",
+     "ausgenommen",
+     "beziehungsweise",
+     "statt",
+     "ansonsten",
+     "geschweige denn",
+     "respektive",
+     "indes",
+     "indessen",
+     "gleichwie"
+    ],
+    "extraWords": [
+     "oder",
+     "sondern",
+     "denn",
+     "und",
+     "außer",
+     "ausgenommen",
+     "beziehungsweise",
+     "weil",
+     "damit",
+     "obwohl"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-2-allein-1-task",
+      "de": "Der Wille war da, allein die Kraft reichte nicht.",
+      "text": "Gegensatz, gehoben (Wortstellung wie im Hauptsatz)"
+     },
+     {
+      "id": "konjunktionen-a-z-2-allein-2-task",
+      "de": "Der Plan ist richtig, allein die Umsetzung ist schwierig.",
+      "text": "Gegensatz, gehoben (Wortstellung wie im Hauptsatz)"
+     },
+     {
+      "id": "konjunktionen-a-z-2-allein-3-task",
+      "de": "Die Lösung ist möglich, allein sie kostet viel Zeit.",
+      "text": "Gegensatz, gehoben (Wortstellung wie im Hauptsatz)"
+     },
+     {
+      "id": "konjunktionen-a-z-2-allein-4-task",
+      "de": "Das Angebot klingt gut, allein mir fehlt das Geld.",
+      "text": "Gegensatz, gehoben (Wortstellung wie im Hauptsatz)"
+     },
+     {
+      "id": "v3-c1-c2-01",
+      "de": "Er wollte helfen, allein ihm fehlte die Zeit.",
+      "text": "Gegensatz, gehoben (Wortstellung wie im Hauptsatz)"
+     }
+    ]
+   },
+   "ausgenommen": {
+    "connectorOptions": [
+     "allein",
+     "beziehungsweise",
+     "statt",
+     "ansonsten",
+     "geschweige denn",
+     "respektive",
+     "indes",
+     "indessen",
+     "gleichwie",
+     "je ... desto"
+    ],
+    "extraWords": [
+     "oder",
+     "sondern",
+     "denn",
+     "und",
+     "allein",
+     "beziehungsweise",
+     "aber",
+     "damit",
+     "obwohl",
+     "wenn"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-2-ausgenommen-1-task",
+      "de": "Alle können teilnehmen, ausgenommen Kinder unter sechs Jahren.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "konjunktionen-a-z-2-ausgenommen-2-task",
+      "de": "Wir gehen spazieren, ausgenommen es regnet.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "konjunktionen-a-z-2-ausgenommen-3-task",
+      "de": "Petra stimmt allen zu, ausgenommen du bist dagegen.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "konjunktionen-a-z-2-ausgenommen-4-task",
+      "de": "Die Bibliothek ist täglich geöffnet, ausgenommen an Feiertagen.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "training-connector-gap-c1-c2-02",
+      "de": "Die Regel gilt für alle, ausgenommen den Vorsitzenden.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "v3-c1-c2-02",
+      "de": "Das Museum zeigt alle Werke, ausgenommen einige empfindliche Zeichnungen.",
+      "text": "Ausnahme"
+     }
+    ]
+   },
+   "außer": {
+    "connectorOptions": [
+     "allein",
+     "beziehungsweise",
+     "statt",
+     "ansonsten",
+     "geschweige denn",
+     "respektive",
+     "indes",
+     "indessen",
+     "gleichwie",
+     "je ... desto"
+    ],
+    "extraWords": [
+     "sondern",
+     "denn",
+     "und",
+     "allein",
+     "beziehungsweise",
+     "aber",
+     "oder",
+     "obwohl",
+     "wenn",
+     "während"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-2-au-er-1-task",
+      "de": "Wir fahren ans Meer, außer es stürmt.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "konjunktionen-a-z-2-au-er-2-task",
+      "de": "Ich nehme den Zug, außer du holst mich ab.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "konjunktionen-a-z-2-au-er-3-task",
+      "de": "Sie fährt mit dem Rad, außer wenn es schneit.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "konjunktionen-a-z-2-au-er-4-task",
+      "de": "Über den Unfall weiß man nichts, außer dass niemand verletzt wurde.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "training-connector-gap-c1-c2-03",
+      "de": "Der Vertrag verlängert sich, außer eine Partei kündigt rechtzeitig.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "v3-c1-c2-03",
+      "de": "Niemand kannte das Passwort, außer dem Administrator.",
+      "text": "Ausnahme"
+     }
+    ]
+   },
+   "geschweige denn": {
+    "connectorOptions": [
+     "außer",
+     "allein",
+     "ausgenommen",
+     "beziehungsweise",
+     "statt",
+     "ansonsten",
+     "respektive",
+     "indes",
+     "indessen",
+     "gleichwie"
+    ],
+    "extraWords": [
+     "und",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "beziehungsweise",
+     "aber",
+     "oder",
+     "sondern",
+     "wenn",
+     "während"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-2-geschweige-denn-1-task",
+      "de": "Ich habe keine Zeit, geschweige denn genug Energie.",
+      "text": "Verneinung mit Steigerung: das erst recht nicht"
+     },
+     {
+      "id": "konjunktionen-a-z-2-geschweige-denn-2-task",
+      "de": "Er kann kaum lesen, geschweige denn lange Texte schreiben.",
+      "text": "Verneinung mit Steigerung: das erst recht nicht"
+     },
+     {
+      "id": "konjunktionen-a-z-2-geschweige-denn-3-task",
+      "de": "Wir haben kein Auto, geschweige denn ein großes Haus.",
+      "text": "Verneinung mit Steigerung: das erst recht nicht"
+     },
+     {
+      "id": "konjunktionen-a-z-2-geschweige-denn-4-task",
+      "de": "Sie versteht A1 noch nicht, geschweige denn B2.",
+      "text": "Verneinung mit Steigerung: das erst recht nicht"
+     },
+     {
+      "id": "training-connector-gap-c1-c2-04",
+      "de": "Ich habe keine Zeit für eine Pause, geschweige denn für Urlaub.",
+      "text": "Verneinung mit Steigerung: das erst recht nicht"
+     },
+     {
+      "id": "007",
+      "de": "Er hatte kaum Zeit zum Frühstücken, geschweige denn zum Zeitunglesen.",
+      "text": "Verneinung mit Steigerung: das erst recht nicht"
+     },
+     {
+      "id": "v3-c1-c2-04",
+      "de": "Sie kann kaum stehen, geschweige denn tanzen.",
+      "text": "Verneinung mit Steigerung: das erst recht nicht"
+     }
+    ]
+   },
+   "beziehungsweise": {
+    "connectorOptions": [
+     "außer",
+     "allein",
+     "ausgenommen",
+     "statt",
+     "ansonsten",
+     "indes",
+     "indessen",
+     "gleichwie",
+     "geschweige denn",
+     "je ... desto"
+    ],
+    "extraWords": [
+     "außer",
+     "allein",
+     "ausgenommen",
+     "aber",
+     "sondern",
+     "denn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-2-beziehungsweise-1-task",
+      "de": "Ich wohne in Wien beziehungsweise im Randgebiet von Wien.",
+      "text": "Genauere Angabe"
+     },
+     {
+      "id": "konjunktionen-a-z-2-beziehungsweise-2-task",
+      "de": "Die Kurse finden Montag beziehungsweise Dienstag statt.",
+      "text": "Alternative, formell"
+     },
+     {
+      "id": "konjunktionen-a-z-2-beziehungsweise-3-task",
+      "de": "Wir suchen eine Lehrerin beziehungsweise einen Lehrer.",
+      "text": "Alternative, formell"
+     },
+     {
+      "id": "konjunktionen-a-z-2-beziehungsweise-4-task",
+      "de": "Er arbeitet online beziehungsweise im Homeoffice.",
+      "text": "Genauere Angabe"
+     },
+     {
+      "id": "v3-c1-c2-05",
+      "de": "Die Anträge werden am Montag beziehungsweise am Dienstag bearbeitet.",
+      "text": "Alternative, formell"
+     }
+    ]
+   },
+   "respektive": {
+    "connectorOptions": [
+     "außer",
+     "allein",
+     "ausgenommen",
+     "statt",
+     "ansonsten",
+     "indes",
+     "indessen",
+     "gleichwie",
+     "geschweige denn",
+     "je ... desto"
+    ],
+    "extraWords": [
+     "außer",
+     "allein",
+     "ausgenommen",
+     "aber",
+     "sondern",
+     "denn",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-2-respektive-1-task",
+      "de": "Ich wohne in Wien respektive im Randgebiet von Wien.",
+      "text": "Genauere Angabe"
+     },
+     {
+      "id": "konjunktionen-a-z-2-respektive-2-task",
+      "de": "Die Kurse finden Montag respektive Dienstag statt.",
+      "text": "Alternative, formell"
+     },
+     {
+      "id": "konjunktionen-a-z-2-respektive-3-task",
+      "de": "Wir suchen eine Lehrerin respektive einen Lehrer.",
+      "text": "Alternative, formell"
+     },
+     {
+      "id": "konjunktionen-a-z-2-respektive-4-task",
+      "de": "Er arbeitet online respektive im Homeoffice.",
+      "text": "Genauere Angabe"
+     },
+     {
+      "id": "v3-c1-c2-06",
+      "de": "Die beiden Besten erhalten Gold respektive Silber.",
+      "text": "Zuordnung: das Erste zum Ersten, das Zweite zum Zweiten"
+     }
+    ]
+   },
+   "indes": {
+    "connectorOptions": [
+     "statt",
+     "allein",
+     "ausgenommen",
+     "beziehungsweise",
+     "außer",
+     "ansonsten",
+     "gleichwie",
+     "geschweige denn",
+     "respektive",
+     "je ... desto"
+    ],
+    "extraWords": [
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "sobald",
+     "als",
+     "statt",
+     "weil"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-weitere-indes-1-task",
+      "de": "Indes ich arbeitete, las er ein Buch.",
+      "text": "Zwei Handlungen zur gleichen Zeit, gehoben"
+     },
+     {
+      "id": "subjunktionen-weitere-indes-2-task",
+      "de": "Indes sie kochte, räumte er die Küche auf.",
+      "text": "Zwei Handlungen zur gleichen Zeit, gehoben"
+     },
+     {
+      "id": "subjunktionen-weitere-indes-3-task",
+      "de": "Indes sie den Brief schrieb, wartete er draußen.",
+      "text": "Zwei Handlungen zur gleichen Zeit, gehoben"
+     },
+     {
+      "id": "subjunktionen-weitere-indes-4-task",
+      "de": "Indes der Zug stand, stiegen die Fahrgäste aus.",
+      "text": "Zwei Handlungen zur gleichen Zeit, gehoben"
+     },
+     {
+      "id": "008",
+      "de": "Die Nachfrage steigt, die Preise bleiben indes stabil.",
+      "text": "Gegensatz, gehoben (steht nach dem Verb)"
+     },
+     {
+      "id": "v3-c1-c2-07",
+      "de": "Der Vertrag war unterschrieben, die Zweifel blieben indes bestehen.",
+      "text": "Gegensatz, gehoben (steht nach dem Verb)"
+     }
+    ]
+   },
+   "indessen": {
+    "connectorOptions": [
+     "statt",
+     "ausgenommen",
+     "beziehungsweise",
+     "außer",
+     "allein",
+     "ansonsten",
+     "gleichwie",
+     "geschweige denn",
+     "respektive",
+     "je ... desto"
+    ],
+    "extraWords": [
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "sobald",
+     "als",
+     "statt",
+     "weil",
+     "damit"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-weitere-indessen-1-task",
+      "de": "Indessen ich lernte, trank Maria Kaffee.",
+      "text": "Zwei Handlungen zur gleichen Zeit, gehoben"
+     },
+     {
+      "id": "subjunktionen-weitere-indessen-2-task",
+      "de": "Indessen die Kinder spielten, kochten die Eltern.",
+      "text": "Zwei Handlungen zur gleichen Zeit, gehoben"
+     },
+     {
+      "id": "subjunktionen-weitere-indessen-3-task",
+      "de": "Indessen ich die Antwort prüfte, las sie die Regel.",
+      "text": "Zwei Handlungen zur gleichen Zeit, gehoben"
+     },
+     {
+      "id": "subjunktionen-weitere-indessen-4-task",
+      "de": "Indessen er sprach, machte ich Notizen.",
+      "text": "Zwei Handlungen zur gleichen Zeit, gehoben"
+     },
+     {
+      "id": "v3-c1-c2-08",
+      "de": "Alle lobten das Projekt, die Finanzierung blieb indessen offen.",
+      "text": "Gegensatz, gehoben (steht nach dem Verb)"
+     }
+    ]
+   },
+   "statt": {
+    "connectorOptions": [
+     "beziehungsweise",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "ansonsten",
+     "gleichwie",
+     "geschweige denn",
+     "respektive",
+     "indes",
+     "indessen"
+    ],
+    "extraWords": [
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als",
+     "weil",
+     "damit",
+     "obwohl"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-weitere-statt-1-task",
+      "de": "Statt dass sie wartete, ging sie nach Hause.",
+      "text": "Etwas passiert nicht, etwas anderes passiert"
+     },
+     {
+      "id": "subjunktionen-weitere-statt-2-task",
+      "de": "Statt zu schlafen, lernte er weiter.",
+      "text": "Etwas passiert nicht, etwas anderes passiert"
+     },
+     {
+      "id": "subjunktionen-weitere-statt-3-task",
+      "de": "Statt dass wir den Bus nahmen, gingen wir zu Fuß.",
+      "text": "Etwas passiert nicht, etwas anderes passiert"
+     },
+     {
+      "id": "subjunktionen-weitere-statt-4-task",
+      "de": "Statt Kaffee zu trinken, trinke ich Tee.",
+      "text": "Etwas passiert nicht, etwas anderes passiert"
+     },
+     {
+      "id": "v3-c1-c2-09",
+      "de": "Er schrieb einen langen Brief, statt kurz anzurufen.",
+      "text": "Etwas passiert nicht, etwas anderes passiert"
+     }
+    ]
+   },
+   "gleichwie": {
+    "connectorOptions": [
+     "statt",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "beziehungsweise",
+     "ansonsten",
+     "geschweige denn",
+     "respektive",
+     "indes",
+     "indessen"
+    ],
+    "extraWords": [
+     "da",
+     "ob",
+     "denn",
+     "weil",
+     "als",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "statt"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-weitere-gleichwie-1-task",
+      "de": "Gleichwie der Vater wurde auch der Sohn Arzt.",
+      "text": "Vergleich, gehoben"
+     },
+     {
+      "id": "subjunktionen-weitere-gleichwie-2-task",
+      "de": "Gleichwie ein Vogel wollte sie frei sein.",
+      "text": "Vergleich, gehoben"
+     },
+     {
+      "id": "subjunktionen-weitere-gleichwie-3-task",
+      "de": "Gleichwie im Märchen ging am Ende alles gut aus.",
+      "text": "Vergleich, gehoben"
+     },
+     {
+      "id": "subjunktionen-weitere-gleichwie-4-task",
+      "de": "Gleichwie ein Löwe kämpfte er um sein Recht.",
+      "text": "Vergleich, gehoben"
+     },
+     {
+      "id": "v3-c1-c2-10",
+      "de": "Sie schwieg, gleichwie ihr Bruder geschwiegen hatte.",
+      "text": "Vergleich, gehoben"
+     }
+    ]
+   },
+   "ansonsten": {
+    "connectorOptions": [
+     "statt",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "beziehungsweise",
+     "geschweige denn",
+     "respektive",
+     "indes",
+     "indessen",
+     "gleichwie"
+    ],
+    "extraWords": [
+     "wenn",
+     "deshalb",
+     "also",
+     "trotzdem",
+     "außerdem",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-c1-c2-01",
+      "de": "Speichern Sie die Datei, ansonsten gehen die Änderungen verloren.",
+      "text": "Was passiert, wenn man es nicht tut"
+     },
+     {
+      "id": "v3-c1-c2-11",
+      "de": "Reichen Sie die Unterlagen bis Freitag ein, ansonsten verfällt der Anspruch.",
+      "text": "Was passiert, wenn man es nicht tut"
+     }
+    ]
+   },
+   "je ... desto": {
+    "connectorOptions": [
+     "statt",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "beziehungsweise",
+     "ansonsten",
+     "geschweige denn",
+     "respektive",
+     "indes",
+     "indessen"
+    ],
+    "extraWords": [
+     "sowohl",
+     "als",
+     "auch",
+     "weder",
+     "noch",
+     "zwar",
+     "aber",
+     "einerseits",
+     "andererseits",
+     "entweder"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-c1-c2-05",
+      "de": "Je genauer man hinsieht, desto mehr Details erkennt man.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "v3-c1-c2-12",
+      "de": "Je komplexer ein Text ist, desto wichtiger werden klare Verknüpfungen.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     }
+    ]
+   }
+  }
+ }
+}

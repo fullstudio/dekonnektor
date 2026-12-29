@@ -1,0 +1,5295 @@
+{
+ "version": 4,
+ "date": "2026-12-29",
+ "language": "en",
+ "levels": {
+  "A1-A2": {
+   "außer": {
+    "connectorOptions": [
+     "aber",
+     "oder",
+     "sondern",
+     "denn",
+     "und",
+     "weil",
+     "damit",
+     "obwohl",
+     "sodass",
+     "bevor"
+    ],
+    "extraWords": [
+     "aber",
+     "oder",
+     "sondern",
+     "denn",
+     "und",
+     "allein",
+     "beziehungsweise",
+     "weil",
+     "damit",
+     "obwohl"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-grundwissen-ausser-1",
+      "de": "Wir gehen spazieren, außer es regnet.",
+      "text": "We're going for a walk unless it rains."
+     },
+     {
+      "id": "konjunktionen-grundwissen-ausser-2",
+      "de": "Alle kommen mit, außer Paul.",
+      "text": "Everyone is coming along except Paul."
+     },
+     {
+      "id": "konjunktionen-grundwissen-ausser-3",
+      "de": "Ich komme morgen, außer der Bus hat Verspätung.",
+      "text": "I'll come tomorrow unless the bus is late."
+     },
+     {
+      "id": "konjunktionen-grundwissen-ausser-4",
+      "de": "Du bist immer höflich, außer wenn du Hunger hast.",
+      "text": "You are always polite, except when you are hungry."
+     },
+     {
+      "id": "training-connector-gap-27",
+      "de": "Ich bringe Brot mit, außer du hast schon welches gekauft.",
+      "text": "I'll bring bread unless you have already bought some."
+     },
+     {
+      "id": "v3-a1-a2-01",
+      "de": "Alle Läden sind zu, außer der Bäckerei am Bahnhof.",
+      "text": "All the shops are closed except the bakery at the station."
+     }
+    ]
+   },
+   "aber": {
+    "connectorOptions": [
+     "sondern",
+     "oder",
+     "denn",
+     "und",
+     "außer",
+     "damit",
+     "obwohl",
+     "sodass",
+     "bevor",
+     "nachdem"
+    ],
+    "extraWords": [
+     "sondern",
+     "oder",
+     "denn",
+     "und",
+     "außer",
+     "ausgenommen",
+     "beziehungsweise",
+     "damit",
+     "obwohl",
+     "wenn"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-1-aber-1-task",
+      "de": "Ich habe wenig Zeit, aber ich helfe dir trotzdem.",
+      "text": "I have little time, but I'll help you anyway."
+     },
+     {
+      "id": "konjunktionen-a-z-1-aber-2-task",
+      "de": "Der Text ist schwer, aber ich verstehe die Idee.",
+      "text": "The text is difficult, but I understand the idea."
+     },
+     {
+      "id": "konjunktionen-a-z-1-aber-3-task",
+      "de": "Maria ist müde, aber sie lernt weiter.",
+      "text": "Maria is tired, but she keeps studying."
+     },
+     {
+      "id": "konjunktionen-a-z-1-aber-4-task",
+      "de": "Das Zimmer ist klein, aber es ist sehr gemütlich.",
+      "text": "The room is small, but it is very cosy."
+     },
+     {
+      "id": "training-connector-gap-18",
+      "de": "Das Zimmer ist klein, aber gemütlich.",
+      "text": "The room is small but cosy."
+     },
+     {
+      "id": "002",
+      "de": "Das Zimmer ist klein, aber es hat einen Balkon.",
+      "text": "The room is small, but it has a balcony."
+     },
+     {
+      "id": "v3-a1-a2-02",
+      "de": "Der Pullover ist schön, aber er ist mir zu groß.",
+      "text": "The jumper is nice, but it is too big for me."
+     }
+    ]
+   },
+   "oder": {
+    "connectorOptions": [
+     "sondern",
+     "denn",
+     "und",
+     "außer",
+     "aber",
+     "obwohl",
+     "sodass",
+     "bevor",
+     "nachdem",
+     "ob"
+    ],
+    "extraWords": [
+     "sondern",
+     "denn",
+     "und",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "aber",
+     "obwohl",
+     "wenn",
+     "während"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-1-oder-1-task",
+      "de": "Wir gehen ins Kino oder wir bleiben zu Hause.",
+      "text": "We'll go to the cinema or we'll stay at home."
+     },
+     {
+      "id": "konjunktionen-a-z-1-oder-2-task",
+      "de": "Möchtest du Tee oder Kaffee?",
+      "text": "Would you like tea or coffee?"
+     },
+     {
+      "id": "konjunktionen-a-z-1-oder-3-task",
+      "de": "Beeil dich, oder wir kommen zu spät.",
+      "text": "Hurry up, or we'll be late."
+     },
+     {
+      "id": "konjunktionen-a-z-1-oder-4-task",
+      "de": "Anna ruft mich an oder sie schreibt mir eine Nachricht.",
+      "text": "Anna will call me or she'll write me a message."
+     },
+     {
+      "id": "training-connector-gap-19",
+      "de": "Fährst du mit dem Bus oder mit dem Zug?",
+      "text": "Are you going by bus or by train?"
+     },
+     {
+      "id": "001",
+      "de": "Möchtest du am Fenster oder am Gang sitzen?",
+      "text": "Would you like to sit by the window or on the aisle?"
+     },
+     {
+      "id": "v3-a1-a2-03",
+      "de": "Kochen wir heute selbst oder bestellen wir eine Pizza?",
+      "text": "Shall we cook today or shall we order a pizza?"
+     }
+    ]
+   },
+   "sondern": {
+    "connectorOptions": [
+     "aber",
+     "oder",
+     "denn",
+     "und",
+     "außer",
+     "sodass",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass"
+    ],
+    "extraWords": [
+     "aber",
+     "oder",
+     "denn",
+     "und",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "beziehungsweise",
+     "wenn",
+     "während"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-1-sondern-1-task",
+      "de": "Ich fahre nicht nach Berlin, sondern nach Hamburg.",
+      "text": "I'm not going to Berlin but to Hamburg."
+     },
+     {
+      "id": "konjunktionen-a-z-1-sondern-2-task",
+      "de": "Sie trinkt keinen Kaffee, sondern Tee.",
+      "text": "She doesn't drink coffee but tea."
+     },
+     {
+      "id": "konjunktionen-a-z-1-sondern-3-task",
+      "de": "Wir lernen nicht heute, sondern morgen.",
+      "text": "We aren't studying today but tomorrow."
+     },
+     {
+      "id": "konjunktionen-a-z-1-sondern-4-task",
+      "de": "Er kauft kein Auto, sondern ein Fahrrad.",
+      "text": "He isn't buying a car but a bicycle."
+     },
+     {
+      "id": "training-connector-gap-17",
+      "de": "Ich trinke keinen Kaffee, sondern Tee.",
+      "text": "I don't drink coffee but tea."
+     },
+     {
+      "id": "v3-a1-a2-04",
+      "de": "Der Termin ist nicht am Montag, sondern am Mittwoch.",
+      "text": "The appointment is not on Monday but on Wednesday."
+     }
+    ]
+   },
+   "und": {
+    "connectorOptions": [
+     "außer",
+     "aber",
+     "oder",
+     "sondern",
+     "denn",
+     "sodass",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass"
+    ],
+    "extraWords": [
+     "außer",
+     "allein",
+     "ausgenommen",
+     "aber",
+     "oder",
+     "sondern",
+     "denn",
+     "während",
+     "sodass",
+     "indem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-1-und-1-task",
+      "de": "Ich lerne Deutsch und höre deutsche Podcasts.",
+      "text": "I'm learning German and listening to German podcasts."
+     },
+     {
+      "id": "konjunktionen-a-z-1-und-2-task",
+      "de": "Maria trinkt Tee und Peter trinkt Kaffee.",
+      "text": "Maria drinks tea and Peter drinks coffee."
+     },
+     {
+      "id": "konjunktionen-a-z-1-und-3-task",
+      "de": "Wir kaufen Brot und Milch.",
+      "text": "We're buying bread and milk."
+     },
+     {
+      "id": "konjunktionen-a-z-1-und-4-task",
+      "de": "Der Sturm wurde stärker und stärker.",
+      "text": "The storm grew stronger and stronger."
+     },
+     {
+      "id": "training-connector-gap-20",
+      "de": "Maria lernt Deutsch und hört Podcasts.",
+      "text": "Maria is learning German and listening to podcasts."
+     },
+     {
+      "id": "v3-a1-a2-05",
+      "de": "Meine Schwester studiert in Graz und arbeitet am Wochenende.",
+      "text": "My sister studies in Graz and works at the weekend."
+     }
+    ]
+   },
+   "denn": {
+    "connectorOptions": [
+     "weil",
+     "deshalb",
+     "außer",
+     "aber",
+     "oder",
+     "sondern",
+     "und",
+     "sodass",
+     "bevor",
+     "nachdem"
+    ],
+    "extraWords": [
+     "weil",
+     "deshalb",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "beziehungsweise",
+     "aber",
+     "oder",
+     "sondern",
+     "und"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-1-denn-1-task",
+      "de": "Ich bleibe zu Hause, denn ich bin krank.",
+      "text": "I'm staying at home, for I am ill."
+     },
+     {
+      "id": "konjunktionen-a-z-1-denn-2-task",
+      "de": "Wir kommen später, denn der Bus hat Verspätung.",
+      "text": "We'll arrive later, for the bus is delayed."
+     },
+     {
+      "id": "konjunktionen-a-z-1-denn-3-task",
+      "de": "Maria nimmt den Bus, denn es regnet stark.",
+      "text": "Maria is taking the bus, for it is raining heavily."
+     },
+     {
+      "id": "konjunktionen-a-z-1-denn-4-task",
+      "de": "Ich rufe dich an, denn ich habe eine Frage.",
+      "text": "I'm calling you, for I have a question."
+     },
+     {
+      "id": "training-connector-gap-02",
+      "de": "Wir öffnen das Fenster, denn es ist warm.",
+      "text": "We're opening the window, for it is warm."
+     },
+     {
+      "id": "v3-a1-a2-06",
+      "de": "Ich nehme den Regenschirm mit, denn am Abend soll es regnen.",
+      "text": "I'm taking the umbrella, for it is supposed to rain this evening."
+     }
+    ]
+   },
+   "doch": {
+    "connectorOptions": [
+     "oder",
+     "sondern",
+     "denn",
+     "und",
+     "außer",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis"
+    ],
+    "extraWords": [
+     "ausgenommen",
+     "beziehungsweise",
+     "oder",
+     "sondern",
+     "denn",
+     "und",
+     "außer",
+     "indem",
+     "bevor",
+     "nachdem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-1-doch-1-task",
+      "de": "Ich habe wenig Zeit, doch ich helfe dir trotzdem.",
+      "text": "I have little time, yet I'll help you anyway."
+     },
+     {
+      "id": "konjunktionen-a-z-1-doch-2-task",
+      "de": "Der Text ist schwer, doch ich verstehe die Idee.",
+      "text": "The text is difficult, yet I understand the idea."
+     },
+     {
+      "id": "konjunktionen-a-z-1-doch-3-task",
+      "de": "Maria ist müde, doch sie lernt weiter.",
+      "text": "Maria is tired, yet she keeps studying."
+     },
+     {
+      "id": "konjunktionen-a-z-1-doch-4-task",
+      "de": "Das Zimmer ist klein, doch es ist sehr gemütlich.",
+      "text": "The room is small, yet it is very cosy."
+     },
+     {
+      "id": "v3-a1-a2-07",
+      "de": "Er sucht seit Wochen eine Wohnung, doch er findet nichts.",
+      "text": "He has been looking for a flat for weeks, yet he can't find anything."
+     }
+    ]
+   },
+   "weil": {
+    "connectorOptions": [
+     "denn",
+     "deshalb",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "sobald",
+     "als",
+     "damit"
+    ],
+    "extraWords": [
+     "denn",
+     "deshalb",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-01",
+      "de": "Ich trage einen Mantel, weil es kalt ist.",
+      "text": "I'm wearing a coat because it is cold."
+     },
+     {
+      "id": "v3-a1-a2-08",
+      "de": "Das Baby weint, weil es Hunger hat.",
+      "text": "The baby is crying because it is hungry."
+     }
+    ]
+   },
+   "deshalb": {
+    "connectorOptions": [
+     "weil",
+     "trotzdem",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "sobald",
+     "als",
+     "damit",
+     "obwohl"
+    ],
+    "extraWords": [
+     "weil",
+     "trotzdem",
+     "dafür",
+     "ansonsten",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-03",
+      "de": "Der Bus hat Verspätung, deshalb warten wir.",
+      "text": "The bus is delayed, so we are waiting."
+     },
+     {
+      "id": "v3-a1-a2-09",
+      "de": "Der Akku ist leer, deshalb suche ich ein Ladegerät.",
+      "text": "The battery is empty, so I'm looking for a charger."
+     }
+    ]
+   },
+   "trotzdem": {
+    "connectorOptions": [
+     "obwohl",
+     "deshalb",
+     "ob",
+     "dass",
+     "bis",
+     "sobald",
+     "als",
+     "weil",
+     "damit",
+     "sodass"
+    ],
+    "extraWords": [
+     "obwohl",
+     "deshalb",
+     "ansonsten",
+     "also",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-04",
+      "de": "Es regnet, trotzdem gehen wir spazieren.",
+      "text": "It's raining; we're going for a walk anyway."
+     },
+     {
+      "id": "v3-a1-a2-10",
+      "de": "Die Suppe ist noch heiß, trotzdem isst er sie schon.",
+      "text": "The soup is still hot; he is eating it anyway."
+     }
+    ]
+   },
+   "damit": {
+    "connectorOptions": [
+     "weil",
+     "deshalb",
+     "dass",
+     "bis",
+     "sobald",
+     "als",
+     "obwohl",
+     "bevor",
+     "nachdem",
+     "ob"
+    ],
+    "extraWords": [
+     "weil",
+     "deshalb",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt",
+     "obwohl",
+     "wenn"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-06",
+      "de": "Ich lerne Deutsch, damit ich besser sprechen kann.",
+      "text": "I'm learning German so that I can speak better."
+     },
+     {
+      "id": "v3-a1-a2-11",
+      "de": "Ich stelle den Wecker, damit ich nicht verschlafe.",
+      "text": "I set the alarm so that I don't oversleep."
+     }
+    ]
+   },
+   "sodass": {
+    "connectorOptions": [
+     "deshalb",
+     "weil",
+     "bis",
+     "sobald",
+     "als",
+     "obwohl",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass"
+    ],
+    "extraWords": [
+     "deshalb",
+     "weil",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt",
+     "obwohl",
+     "wenn",
+     "während"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-07",
+      "de": "Ich spreche langsam, sodass mich alle verstehen.",
+      "text": "I speak slowly, with the result that everyone understands me."
+     },
+     {
+      "id": "v3-a1-a2-12",
+      "de": "Der Zug fiel aus, sodass wir ein Taxi nahmen.",
+      "text": "The train was cancelled, so that we ended up taking a taxi."
+     }
+    ]
+   },
+   "als": {
+    "connectorOptions": [
+     "weil",
+     "damit",
+     "obwohl",
+     "sodass",
+     "bevor",
+     "ob",
+     "dass",
+     "bis",
+     "denn",
+     "und"
+    ],
+    "extraWords": [
+     "wohingegen",
+     "statt",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-31",
+      "de": "Der Rhein ist länger als die Elbe.",
+      "text": "The Rhine is longer than the Elbe."
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-als-1-task",
+      "de": "Als ich ein Kind war, spielte ich hier oft.",
+      "text": "When I was a child, I often played here."
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-als-2-task",
+      "de": "Als der Unterricht endete, ging ich nach Hause.",
+      "text": "When the lesson ended, I went home."
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-als-3-task",
+      "de": "Als der Kurs begann, war ich nervös.",
+      "text": "When the course began, I was nervous."
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-als-4-task",
+      "de": "Als ich ankam, waren alle schon da.",
+      "text": "When I arrived, everyone was already there."
+     },
+     {
+      "id": "v3-a1-a2-13",
+      "de": "Als es klingelte, stand ich unter der Dusche.",
+      "text": "When the doorbell rang, I was in the shower."
+     }
+    ]
+   },
+   "ob": {
+    "connectorOptions": [
+     "dass",
+     "sobald",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "sodass",
+     "bevor",
+     "nachdem",
+     "bis"
+    ],
+    "extraWords": [
+     "dass",
+     "sobald",
+     "als",
+     "statt",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-32",
+      "de": "Ich weiß nicht, ob er kommt.",
+      "text": "I don't know whether he is coming."
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-ob-1-task",
+      "de": "Ich weiß nicht, ob er heute kommt.",
+      "text": "I don't know whether he is coming today."
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-ob-2-task",
+      "de": "Maria fragt, ob du Zeit hast.",
+      "text": "Maria is asking whether you have time."
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-ob-3-task",
+      "de": "Ich möchte wissen, ob die Aufgabe richtig ist.",
+      "text": "I'd like to know whether the exercise is correct."
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-ob-4-task",
+      "de": "Er prüft, ob der Bus schon da ist.",
+      "text": "He is checking whether the bus is already here."
+     },
+     {
+      "id": "v3-a1-a2-14",
+      "de": "Kannst du nachsehen, ob die Tür abgeschlossen ist?",
+      "text": "Can you check whether the door is locked?"
+     }
+    ]
+   },
+   "dass": {
+    "connectorOptions": [
+     "ob",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "sodass",
+     "bevor",
+     "nachdem",
+     "bis",
+     "sobald"
+    ],
+    "extraWords": [
+     "ob",
+     "als",
+     "statt",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-33",
+      "de": "Ich weiß, dass er kommt.",
+      "text": "I know that he is coming."
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-dass-1-task",
+      "de": "Ich weiß, dass du heute kommst.",
+      "text": "I know that you are coming today."
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-dass-2-task",
+      "de": "Es ist wichtig, dass man regelmäßig übt.",
+      "text": "It is important that one practises regularly."
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-dass-3-task",
+      "de": "Maria sagt, dass sie morgen Zeit hat.",
+      "text": "Maria says that she has time tomorrow."
+     },
+     {
+      "id": "subjunktionen-inhalt-frage-dass-4-task",
+      "de": "Ich glaube, dass diese Regel nützlich ist.",
+      "text": "I think that this rule is useful."
+     },
+     {
+      "id": "v3-a1-a2-15",
+      "de": "Ich hoffe, dass dir das Geschenk gefällt.",
+      "text": "I hope that you like the present."
+     }
+    ]
+   },
+   "da": {
+    "connectorOptions": [
+     "denn",
+     "deshalb",
+     "damit",
+     "obwohl",
+     "sodass",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis"
+    ],
+    "extraWords": [
+     "denn",
+     "deshalb",
+     "statt",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-35",
+      "de": "Ich rufe später an, da ich keine Zeit habe.",
+      "text": "I'll call later, as I have no time."
+     },
+     {
+      "id": "v3-a1-a2-16",
+      "de": "Da der Laden schon geschlossen war, gingen wir wieder nach Hause.",
+      "text": "As the shop was already closed, we went back home."
+     }
+    ]
+   },
+   "obwohl": {
+    "connectorOptions": [
+     "trotzdem",
+     "weil",
+     "damit",
+     "sodass",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "sobald"
+    ],
+    "extraWords": [
+     "trotzdem",
+     "weil",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-36",
+      "de": "Ich helfe dir, obwohl ich wenig Zeit habe.",
+      "text": "I'll help you although I have little time."
+     },
+     {
+      "id": "v3-a1-a2-17",
+      "de": "Obwohl das Wasser kalt ist, schwimmen die Kinder im See.",
+      "text": "Although the water is cold, the children are swimming in the lake."
+     }
+    ]
+   },
+   "bevor": {
+    "connectorOptions": [
+     "nachdem",
+     "damit",
+     "obwohl",
+     "sodass",
+     "ob",
+     "dass",
+     "sobald",
+     "als",
+     "weil",
+     "aber"
+    ],
+    "extraWords": [
+     "davor",
+     "nachdem",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "ob",
+     "dass"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-1-bevor-1-task",
+      "de": "Ich lese den Vertrag genau, bevor ich ihn unterschreibe.",
+      "text": "I read the contract carefully before I sign it."
+     },
+     {
+      "id": "subjunktionen-zeit-1-bevor-2-task",
+      "de": "Er räumt die Küche auf, bevor die Gäste kommen.",
+      "text": "He tidies up the kitchen before the guests come."
+     },
+     {
+      "id": "subjunktionen-zeit-1-bevor-3-task",
+      "de": "Ich lese die Regel, bevor ich die Aufgabe mache.",
+      "text": "I read the rule before I do the exercise."
+     },
+     {
+      "id": "subjunktionen-zeit-1-bevor-4-task",
+      "de": "Ruf mich an, bevor du gehst.",
+      "text": "Call me before you leave."
+     },
+     {
+      "id": "v3-a1-a2-18",
+      "de": "Bevor wir losfahren, prüfe ich die Reifen.",
+      "text": "Before we set off, I'll check the tyres."
+     }
+    ]
+   },
+   "ehe": {
+    "connectorOptions": [
+     "obwohl",
+     "sodass",
+     "nachdem",
+     "ob",
+     "dass",
+     "sobald",
+     "als",
+     "weil",
+     "damit",
+     "aber"
+    ],
+    "extraWords": [
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "nachdem",
+     "ob",
+     "dass",
+     "wohingegen",
+     "sobald"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-1-ehe-1-task",
+      "de": "Ich spüle das Geschirr, ehe die Gäste kommen.",
+      "text": "I'm washing the dishes before the guests arrive."
+     },
+     {
+      "id": "subjunktionen-zeit-1-ehe-2-task",
+      "de": "Er räumt die Küche auf, ehe die Gäste kommen.",
+      "text": "He tidies up the kitchen before the guests arrive."
+     },
+     {
+      "id": "subjunktionen-zeit-1-ehe-3-task",
+      "de": "Ehe du antwortest, denk ruhig nach.",
+      "text": "Before you answer, think calmly."
+     },
+     {
+      "id": "subjunktionen-zeit-1-ehe-4-task",
+      "de": "Ich prüfe die Antwort, ehe ich sie schicke.",
+      "text": "I check the answer before I send it."
+     },
+     {
+      "id": "v3-a1-a2-19",
+      "de": "Mach das Fenster zu, ehe es regnet.",
+      "text": "Close the window before it rains."
+     }
+    ]
+   },
+   "bis": {
+    "connectorOptions": [
+     "sodass",
+     "nachdem",
+     "ob",
+     "dass",
+     "sobald",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "oder"
+    ],
+    "extraWords": [
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "nachdem",
+     "ob",
+     "dass",
+     "wohingegen",
+     "sobald",
+     "als"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-1-bis-1-task",
+      "de": "Wir warten hier, bis der Bus kommt.",
+      "text": "We'll wait here until the bus comes."
+     },
+     {
+      "id": "subjunktionen-zeit-1-bis-2-task",
+      "de": "Ich bleibe zu Hause, bis ich gesund bin.",
+      "text": "I'm staying at home until I am well."
+     },
+     {
+      "id": "subjunktionen-zeit-1-bis-3-task",
+      "de": "Du lernst, bis die Aufgabe fertig ist.",
+      "text": "You study until the exercise is finished."
+     },
+     {
+      "id": "subjunktionen-zeit-1-bis-4-task",
+      "de": "Wir üben, bis wir sicher sprechen.",
+      "text": "We practise until we speak confidently."
+     },
+     {
+      "id": "v3-a1-a2-20",
+      "de": "Das Baby schläft, bis der Hund bellt.",
+      "text": "The baby sleeps until the dog barks."
+     }
+    ]
+   },
+   "nachdem": {
+    "connectorOptions": [
+     "bevor",
+     "sodass",
+     "ob",
+     "dass",
+     "bis",
+     "weil",
+     "damit",
+     "obwohl",
+     "sondern",
+     "denn"
+    ],
+    "extraWords": [
+     "danach",
+     "bevor",
+     "während",
+     "sodass",
+     "indem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "statt"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-1-nachdem-1-task",
+      "de": "Nachdem der Kurs beendet war, ging sie nach Hause.",
+      "text": "After the course had finished, she went home."
+     },
+     {
+      "id": "subjunktionen-zeit-1-nachdem-2-task",
+      "de": "Nachdem ich gegessen hatte, lernte ich weiter.",
+      "text": "After I had eaten, I carried on studying."
+     },
+     {
+      "id": "subjunktionen-zeit-1-nachdem-3-task",
+      "de": "Nachdem sie die Regel gelesen hatte, machte sie Übungen.",
+      "text": "After she had read the rule, she did exercises."
+     },
+     {
+      "id": "subjunktionen-zeit-1-nachdem-4-task",
+      "de": "Nachdem wir angekommen waren, rief ich dich an.",
+      "text": "After we had arrived, I called you."
+     },
+     {
+      "id": "v3-a1-a2-21",
+      "de": "Nachdem wir gefrühstückt hatten, machten wir einen Ausflug.",
+      "text": "After we had had breakfast, we went on a trip."
+     }
+    ]
+   },
+   "sobald": {
+    "connectorOptions": [
+     "sodass",
+     "bevor",
+     "ob",
+     "dass",
+     "bis",
+     "weil",
+     "damit",
+     "obwohl",
+     "denn",
+     "und"
+    ],
+    "extraWords": [
+     "sodass",
+     "indem",
+     "bevor",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "statt",
+     "weil",
+     "damit"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-1-sobald-1-task",
+      "de": "Ich rufe dich an, sobald ich fertig bin.",
+      "text": "I'll call you as soon as I'm ready."
+     },
+     {
+      "id": "subjunktionen-zeit-1-sobald-2-task",
+      "de": "Sobald der Bus kommt, steigen wir ein.",
+      "text": "As soon as the bus comes, we'll get on."
+     },
+     {
+      "id": "subjunktionen-zeit-1-sobald-3-task",
+      "de": "Ich helfe dir, sobald ich Zeit habe.",
+      "text": "I'll help you as soon as I have time."
+     },
+     {
+      "id": "subjunktionen-zeit-1-sobald-4-task",
+      "de": "Sobald sie uns sah, winkte sie.",
+      "text": "As soon as she saw us, she waved."
+     },
+     {
+      "id": "003",
+      "de": "Ich rufe dich an, sobald der Zug ankommt.",
+      "text": "I'll call you as soon as the train arrives."
+     },
+     {
+      "id": "v3-a1-a2-22",
+      "de": "Sobald das Paket da ist, gebe ich dir Bescheid.",
+      "text": "As soon as the parcel is here, I'll let you know."
+     }
+    ]
+   }
+  },
+  "B1-B2": {
+   "einerseits ... andererseits": {
+    "connectorOptions": [
+     "entweder ... oder",
+     "weder ... noch",
+     "je ... desto",
+     "je ... umso",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass"
+    ],
+    "extraWords": [
+     "entweder",
+     "oder",
+     "weder",
+     "noch",
+     "je",
+     "desto",
+     "umso",
+     "weil",
+     "damit",
+     "obwohl"
+    ],
+    "sentences": [
+     {
+      "id": "mehrteilige-konjunktionen-a-z-einerseits-andererseits-1-task",
+      "de": "Einerseits ist die Wohnung günstig, andererseits liegt sie weit vom Zentrum.",
+      "text": "On the one hand the flat is cheap, on the other hand it is far from the centre."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-einerseits-andererseits-2-task",
+      "de": "Einerseits möchte ich reisen, andererseits muss ich sparen.",
+      "text": "On the one hand I'd like to travel, on the other hand I have to save money."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-einerseits-andererseits-3-task",
+      "de": "Einerseits ist die Aufgabe lang, andererseits ist sie nützlich.",
+      "text": "On the one hand the exercise is long, on the other hand it is useful."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-einerseits-andererseits-4-task",
+      "de": "Einerseits bin ich müde, andererseits will ich weiterlernen.",
+      "text": "On the one hand I'm tired, on the other hand I want to keep studying."
+     },
+     {
+      "id": "v3-b1-b2-01",
+      "de": "Einerseits möchte sie umziehen, andererseits mag sie ihre Nachbarn.",
+      "text": "On the one hand she'd like to move, on the other hand she likes her neighbours."
+     }
+    ]
+   },
+   "entweder ... oder": {
+    "connectorOptions": [
+     "einerseits ... andererseits",
+     "nicht nur ... sondern auch",
+     "sowohl ... als auch",
+     "weder ... noch",
+     "zwar ... aber",
+     "je ... desto",
+     "je ... umso",
+     "damit",
+     "obwohl",
+     "wenn"
+    ],
+    "extraWords": [
+     "nicht",
+     "nur",
+     "sondern",
+     "auch",
+     "sowohl",
+     "als",
+     "weder",
+     "noch",
+     "zwar",
+     "aber"
+    ],
+    "sentences": [
+     {
+      "id": "mehrteilige-konjunktionen-a-z-entweder-oder-1-task",
+      "de": "Wir können entweder zu Hause kochen oder eine Pizza bestellen.",
+      "text": "We can either cook at home or order a pizza."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-entweder-oder-2-task",
+      "de": "Entweder fahren wir heute oder wir bleiben zu Hause.",
+      "text": "Either we go today or we stay at home."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-entweder-oder-3-task",
+      "de": "Ich trinke entweder Tee oder Wasser.",
+      "text": "I drink either tea or water."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-entweder-oder-4-task",
+      "de": "Sie lernt entweder am Morgen oder am Abend.",
+      "text": "She studies either in the morning or in the evening."
+     },
+     {
+      "id": "006",
+      "de": "Wir können entweder direkt fahren oder unterwegs eine Pause machen.",
+      "text": "We can either drive straight there or take a break on the way."
+     },
+     {
+      "id": "v3-b1-b2-02",
+      "de": "Entweder rufst du heute an oder du schreibst eine E-Mail.",
+      "text": "Either you call today or you write an email."
+     }
+    ]
+   },
+   "nicht nur ... sondern auch": {
+    "connectorOptions": [
+     "entweder ... oder",
+     "weder ... noch",
+     "zwar ... aber",
+     "je ... desto",
+     "je ... umso",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem"
+    ],
+    "extraWords": [
+     "weder",
+     "noch",
+     "zwar",
+     "aber",
+     "je",
+     "desto",
+     "umso",
+     "entweder",
+     "oder",
+     "obwohl"
+    ],
+    "sentences": [
+     {
+      "id": "mehrteilige-konjunktionen-a-z-nicht-nur-sondern-auch-1-task",
+      "de": "Sie ist nicht nur freundlich, sondern auch sehr hilfsbereit.",
+      "text": "She is not only friendly but also very helpful."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-nicht-nur-sondern-auch-2-task",
+      "de": "Deutsch ist nicht nur wichtig, sondern auch interessant.",
+      "text": "German is not only important but also interesting."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-nicht-nur-sondern-auch-3-task",
+      "de": "Er kann nicht nur lesen, sondern auch gut schreiben.",
+      "text": "He can not only read but also write well."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-nicht-nur-sondern-auch-4-task",
+      "de": "Wir üben nicht nur Grammatik, sondern auch Sprechen.",
+      "text": "We practise not only grammar but also speaking."
+     },
+     {
+      "id": "v3-b1-b2-03",
+      "de": "Das Café hat nicht nur guten Kuchen, sondern auch einen schönen Garten.",
+      "text": "The café has not only good cake but also a beautiful garden."
+     }
+    ]
+   },
+   "sowohl ... als auch": {
+    "connectorOptions": [
+     "entweder ... oder",
+     "weder ... noch",
+     "zwar ... aber",
+     "je ... desto",
+     "je ... umso",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen"
+    ],
+    "extraWords": [
+     "weder",
+     "noch",
+     "zwar",
+     "aber",
+     "je",
+     "desto",
+     "umso",
+     "entweder",
+     "oder",
+     "wenn"
+    ],
+    "sentences": [
+     {
+      "id": "mehrteilige-konjunktionen-a-z-sowohl-als-auch-1-task",
+      "de": "Ich lerne sowohl Deutsch als auch Englisch.",
+      "text": "I'm learning both German and English."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-sowohl-als-auch-2-task",
+      "de": "Sowohl Maria als auch Peter kommen heute.",
+      "text": "Both Maria and Peter are coming today."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-sowohl-als-auch-3-task",
+      "de": "Er ist sowohl freundlich als auch geduldig.",
+      "text": "He is both friendly and patient."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-sowohl-als-auch-4-task",
+      "de": "Wir brauchen sowohl Zeit als auch Übung.",
+      "text": "We need both time and practice."
+     },
+     {
+      "id": "v3-b1-b2-04",
+      "de": "Der Film gefällt sowohl den Kindern als auch den Großeltern.",
+      "text": "Both the children and the grandparents like the film."
+     }
+    ]
+   },
+   "weder ... noch": {
+    "connectorOptions": [
+     "einerseits ... andererseits",
+     "entweder ... oder",
+     "nicht nur ... sondern auch",
+     "sowohl ... als auch",
+     "zwar ... aber",
+     "je ... desto",
+     "je ... umso",
+     "während",
+     "sodass",
+     "indem"
+    ],
+    "extraWords": [
+     "zwar",
+     "aber",
+     "je",
+     "desto",
+     "umso",
+     "einerseits",
+     "andererseits",
+     "entweder",
+     "oder",
+     "nicht"
+    ],
+    "sentences": [
+     {
+      "id": "mehrteilige-konjunktionen-a-z-weder-noch-1-task",
+      "de": "Ich trinke weder Kaffee noch schwarzen Tee.",
+      "text": "I drink neither coffee nor black tea."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-weder-noch-2-task",
+      "de": "Er hat weder Zeit noch Lust.",
+      "text": "He has neither the time nor the inclination."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-weder-noch-3-task",
+      "de": "Wir fahren weder heute noch morgen.",
+      "text": "We're going neither today nor tomorrow."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-weder-noch-4-task",
+      "de": "Sie versteht weder die Frage noch die Antwort.",
+      "text": "She understands neither the question nor the answer."
+     },
+     {
+      "id": "v3-b1-b2-05",
+      "de": "Im Hotel gab es weder Internet noch warmes Wasser.",
+      "text": "The hotel had neither internet nor hot water."
+     }
+    ]
+   },
+   "zwar ... aber": {
+    "connectorOptions": [
+     "entweder ... oder",
+     "nicht nur ... sondern auch",
+     "sowohl ... als auch",
+     "weder ... noch",
+     "je ... desto",
+     "je ... umso",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als"
+    ],
+    "extraWords": [
+     "je",
+     "desto",
+     "umso",
+     "entweder",
+     "oder",
+     "nicht",
+     "nur",
+     "sondern",
+     "auch",
+     "sowohl"
+    ],
+    "sentences": [
+     {
+      "id": "mehrteilige-konjunktionen-a-z-zwar-aber-1-task",
+      "de": "Der Text ist zwar schwer, aber sehr nützlich.",
+      "text": "The text is admittedly difficult, but very useful."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-zwar-aber-2-task",
+      "de": "Ich bin zwar müde, aber ich lerne weiter.",
+      "text": "I am admittedly tired, but I'll keep studying."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-zwar-aber-3-task",
+      "de": "Das Zimmer ist zwar klein, aber gemütlich.",
+      "text": "The room is admittedly small, but cosy."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-a-z-zwar-aber-4-task",
+      "de": "Er spricht zwar langsam, aber sehr deutlich.",
+      "text": "He admittedly speaks slowly, but very clearly."
+     },
+     {
+      "id": "v3-b1-b2-06",
+      "de": "Die Wohnung ist zwar teuer, aber sie liegt sehr zentral.",
+      "text": "The flat is admittedly expensive, but it is very central."
+     }
+    ]
+   },
+   "je ... desto": {
+    "connectorOptions": [
+     "einerseits ... andererseits",
+     "entweder ... oder",
+     "nicht nur ... sondern auch",
+     "sowohl ... als auch",
+     "weder ... noch",
+     "zwar ... aber",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil"
+    ],
+    "extraWords": [
+     "einerseits",
+     "andererseits",
+     "entweder",
+     "oder",
+     "nicht",
+     "nur",
+     "sondern",
+     "auch",
+     "sowohl",
+     "als"
+    ],
+    "sentences": [
+     {
+      "id": "mehrteilige-konjunktionen-je-desto-1",
+      "de": "Je mehr du übst, desto sicherer sprichst du.",
+      "text": "The more you practise, the more confidently you speak."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-je-desto-2",
+      "de": "Je länger ich lerne, desto besser verstehe ich die Regel.",
+      "text": "The longer I study, the better I understand the rule."
+     },
+     {
+      "id": "vergleich-korrelation-je-desto-1-task",
+      "de": "Je höher wir steigen, desto kälter wird es.",
+      "text": "The higher we climb, the colder it gets."
+     },
+     {
+      "id": "vergleich-korrelation-je-desto-2-task",
+      "de": "Je länger die Reise dauert, desto müder werde ich.",
+      "text": "The longer the journey lasts, the more tired I become."
+     },
+     {
+      "id": "vergleich-korrelation-je-desto-3-task",
+      "de": "Je schneller er spricht, desto weniger verstehe ich.",
+      "text": "The faster he speaks, the less I understand."
+     },
+     {
+      "id": "vergleich-korrelation-je-desto-4-task",
+      "de": "Je mehr Beispiele ich sehe, desto leichter wird die Grammatik.",
+      "text": "The more examples I see, the easier the grammar becomes."
+     },
+     {
+      "id": "v3-b1-b2-07",
+      "de": "Je länger wir warteten, desto unruhiger wurden die Kinder.",
+      "text": "The longer we waited, the more restless the children became."
+     }
+    ]
+   },
+   "je ... umso": {
+    "connectorOptions": [
+     "einerseits ... andererseits",
+     "entweder ... oder",
+     "nicht nur ... sondern auch",
+     "sowohl ... als auch",
+     "weder ... noch",
+     "zwar ... aber",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit"
+    ],
+    "extraWords": [
+     "einerseits",
+     "andererseits",
+     "entweder",
+     "oder",
+     "nicht",
+     "nur",
+     "sondern",
+     "auch",
+     "sowohl",
+     "als"
+    ],
+    "sentences": [
+     {
+      "id": "mehrteilige-konjunktionen-je-umso-1",
+      "de": "Je öfter wir sprechen, umso natürlicher klingt es.",
+      "text": "The more often we speak, the more natural it sounds."
+     },
+     {
+      "id": "mehrteilige-konjunktionen-je-umso-2",
+      "de": "Je weniger er schläft, umso müder wird er.",
+      "text": "The less he sleeps, the more tired he becomes."
+     },
+     {
+      "id": "vergleich-korrelation-je-umso-1-task",
+      "de": "Je mehr du liest, umso größer wird dein Wortschatz.",
+      "text": "The more you read, the larger your vocabulary becomes."
+     },
+     {
+      "id": "vergleich-korrelation-je-umso-2-task",
+      "de": "Je früher wir buchen, umso günstiger sind die Tickets.",
+      "text": "The earlier we book, the cheaper the tickets are."
+     },
+     {
+      "id": "vergleich-korrelation-je-umso-3-task",
+      "de": "Je weniger Stress ich habe, umso besser lerne ich.",
+      "text": "The less stress I have, the better I learn."
+     },
+     {
+      "id": "vergleich-korrelation-je-umso-4-task",
+      "de": "Je klarer die Regel ist, umso schneller mache ich die Aufgabe.",
+      "text": "The clearer the rule is, the faster I do the exercise."
+     },
+     {
+      "id": "v3-b1-b2-08",
+      "de": "Je früher du buchst, umso günstiger ist das Ticket.",
+      "text": "The earlier you book, the cheaper the ticket is."
+     }
+    ]
+   },
+   "als": {
+    "connectorOptions": [
+     "wie",
+     "da",
+     "weil",
+     "wohingegen",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem"
+    ],
+    "extraWords": [
+     "wie",
+     "da",
+     "ob",
+     "denn",
+     "weil",
+     "dass",
+     "bis",
+     "wohingegen",
+     "statt",
+     "damit"
+    ],
+    "sentences": [
+     {
+      "id": "vergleich-korrelation-als-1-task",
+      "de": "Als ich in Wien war, besuchte ich ein Museum.",
+      "text": "When I was in Vienna, I visited a museum."
+     },
+     {
+      "id": "vergleich-korrelation-als-2-task",
+      "de": "Dieser Koffer ist schwerer als meiner.",
+      "text": "This suitcase is heavier than mine."
+     },
+     {
+      "id": "vergleich-korrelation-als-3-task",
+      "de": "Als ich das Ergebnis sah, freute ich mich.",
+      "text": "When I saw the result, I was pleased."
+     },
+     {
+      "id": "vergleich-korrelation-als-4-task",
+      "de": "Diese Aufgabe ist leichter als die letzte.",
+      "text": "This exercise is easier than the last one."
+     },
+     {
+      "id": "v3-b1-b2-09",
+      "de": "Zu Fuß bist du schneller dort als mit dem Auto.",
+      "text": "You'll get there faster on foot than by car."
+     }
+    ]
+   },
+   "wie": {
+    "connectorOptions": [
+     "da",
+     "weil",
+     "als",
+     "wohingegen",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem"
+    ],
+    "extraWords": [
+     "da",
+     "ob",
+     "denn",
+     "weil",
+     "als",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "statt"
+    ],
+    "sentences": [
+     {
+      "id": "vergleich-korrelation-wie-1-task",
+      "de": "Sie spricht genauso ruhig wie ihre Lehrerin.",
+      "text": "She speaks just as calmly as her teacher."
+     },
+     {
+      "id": "vergleich-korrelation-wie-2-task",
+      "de": "Ich mache es so, wie du es erklärt hast.",
+      "text": "I do it the way you explained it."
+     },
+     {
+      "id": "vergleich-korrelation-wie-3-task",
+      "de": "Er läuft so schnell wie ein Profi.",
+      "text": "He runs as fast as a professional."
+     },
+     {
+      "id": "vergleich-korrelation-wie-4-task",
+      "de": "Die Übung ist nicht so schwer, wie ich dachte.",
+      "text": "The exercise is not as difficult as I thought."
+     },
+     {
+      "id": "v3-b1-b2-10",
+      "de": "Der neue Drucker ist so leise wie ein Kühlschrank.",
+      "text": "The new printer is as quiet as a fridge."
+     }
+    ]
+   },
+   "gleichwie": {
+    "connectorOptions": [
+     "da",
+     "weil",
+     "als",
+     "wohingegen",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem"
+    ],
+    "extraWords": [
+     "da",
+     "ob",
+     "denn",
+     "weil",
+     "als",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "statt"
+    ],
+    "sentences": [
+     {
+      "id": "vergleich-korrelation-gleichwie-1-task",
+      "de": "Gleichwie sein Bruder interessiert er sich für Musik.",
+      "text": "Just like his brother, he is interested in music."
+     },
+     {
+      "id": "vergleich-korrelation-gleichwie-2-task",
+      "de": "Gleichwie ein Vater sorgte der Lehrer für die Kinder.",
+      "text": "Just like a father, the teacher looked after the children."
+     },
+     {
+      "id": "vergleich-korrelation-gleichwie-3-task",
+      "de": "Gleichwie ein Fels stand er in der Menge.",
+      "text": "Just like a rock, he stood in the crowd."
+     },
+     {
+      "id": "vergleich-korrelation-gleichwie-4-task",
+      "de": "Gleichwie die Eltern liebten die Kinder das Meer.",
+      "text": "Just like their parents, the children loved the sea."
+     },
+     {
+      "id": "v3-b1-b2-11",
+      "de": "Das Kind lachte gleichwie sein Vater.",
+      "text": "The child laughed just like its father."
+     }
+    ]
+   },
+   "weil": {
+    "connectorOptions": [
+     "deshalb",
+     "wohingegen",
+     "als",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "denn",
+     "deshalb",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt",
+     "damit",
+     "obwohl",
+     "wenn"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-ursache-ziel-folge-weil-1-task",
+      "de": "Ich bleibe zu Hause, weil ich krank bin.",
+      "text": "I'm staying at home because I'm ill."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-weil-2-task",
+      "de": "Wir kommen später, weil der Bus Verspätung hat.",
+      "text": "We'll arrive later because the bus is delayed."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-weil-3-task",
+      "de": "Maria nimmt den Bus, weil es stark regnet.",
+      "text": "Maria is taking the bus because it's raining heavily."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-weil-4-task",
+      "de": "Ich rufe dich an, weil ich eine Frage habe.",
+      "text": "I'm calling you because I have a question."
+     },
+     {
+      "id": "004",
+      "de": "Wir verschieben das Treffen, weil der Raum schon belegt ist.",
+      "text": "We're postponing the meeting because the room is already taken."
+     },
+     {
+      "id": "v3-b1-b2-12",
+      "de": "Das Konzert wurde verlegt, weil die Halle zu klein war.",
+      "text": "The concert was moved because the hall was too small."
+     }
+    ]
+   },
+   "da": {
+    "connectorOptions": [
+     "deshalb",
+     "wohingegen",
+     "als",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "denn",
+     "deshalb",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-ursache-ziel-folge-da-1-task",
+      "de": "Da ich morgen früh arbeite, gehe ich heute früher schlafen.",
+      "text": "As I'm working early tomorrow, I'm going to bed earlier today."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-da-2-task",
+      "de": "Da der Bus Verspätung hat, kommen wir später.",
+      "text": "As the bus is delayed, we'll arrive later."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-da-3-task",
+      "de": "Maria nimmt den Bus, da es stark regnet.",
+      "text": "Maria is taking the bus, as it's raining heavily."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-da-4-task",
+      "de": "Ich rufe dich an, da ich eine Frage habe.",
+      "text": "I'm calling you, as I have a question."
+     },
+     {
+      "id": "v3-b1-b2-13",
+      "de": "Da die Heizung ausgefallen ist, tragen alle im Büro eine Jacke.",
+      "text": "As the heating has broken down, everyone in the office is wearing a jacket."
+     }
+    ]
+   },
+   "zumal": {
+    "connectorOptions": [
+     "als",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "beziehungsweise",
+     "außerdem"
+    ],
+    "extraWords": [
+     "sobald",
+     "als",
+     "statt",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-ursache-ziel-folge-zumal-1-task",
+      "de": "Wir wiederholen die Regel, zumal sie oft in Prüfungen vorkommt.",
+      "text": "We're revising the rule, especially as it often comes up in exams."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-zumal-2-task",
+      "de": "Wir gehen zu Fuß, zumal der Bus heute nicht fährt.",
+      "text": "We're walking, especially as the bus isn't running today."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-zumal-3-task",
+      "de": "Maria nimmt den Bus, zumal es stark regnet.",
+      "text": "Maria is taking the bus, especially as it's raining heavily."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-zumal-4-task",
+      "de": "Ruf ihn lieber an, zumal die Sache dringend ist.",
+      "text": "You'd better call him, especially as the matter is urgent."
+     },
+     {
+      "id": "v3-b1-b2-14",
+      "de": "Nimm lieber den Zug, zumal die Autobahn gesperrt ist.",
+      "text": "You'd better take the train, especially as the motorway is closed."
+     }
+    ]
+   },
+   "damit": {
+    "connectorOptions": [
+     "weil",
+     "deshalb",
+     "als",
+     "obwohl",
+     "wenn",
+     "während",
+     "indem",
+     "wohingegen",
+     "beziehungsweise",
+     "sonst"
+    ],
+    "extraWords": [
+     "weil",
+     "deshalb",
+     "als",
+     "statt",
+     "obwohl",
+     "wenn",
+     "während",
+     "indem",
+     "bevor",
+     "nachdem"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-ursache-ziel-folge-damit-1-task",
+      "de": "Ich lerne Deutsch, damit ich in Österreich arbeiten kann.",
+      "text": "I'm learning German so that I can work in Austria."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-damit-2-task",
+      "de": "Sie spricht langsam, damit alle sie verstehen.",
+      "text": "She speaks slowly so that everyone understands her."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-damit-3-task",
+      "de": "Wir üben jeden Tag, damit wir sicherer sprechen.",
+      "text": "We practise every day so that we speak more confidently."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-damit-4-task",
+      "de": "Ich schreibe es auf, damit ich es nicht vergesse.",
+      "text": "I'm writing it down so that I don't forget it."
+     },
+     {
+      "id": "v3-b1-b2-15",
+      "de": "Sie spricht leise, damit das Baby nicht aufwacht.",
+      "text": "She is speaking quietly so that the baby doesn't wake up."
+     }
+    ]
+   },
+   "sodass": {
+    "connectorOptions": [
+     "deshalb",
+     "weil",
+     "obwohl",
+     "wenn",
+     "während",
+     "indem",
+     "wohingegen",
+     "als",
+     "beziehungsweise",
+     "danach"
+    ],
+    "extraWords": [
+     "deshalb",
+     "weil",
+     "statt",
+     "obwohl",
+     "wenn",
+     "während",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-ursache-ziel-folge-sodass-1-task",
+      "de": "Es regnete stark, sodass wir zu Hause blieben.",
+      "text": "It rained heavily, with the result that we stayed at home."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-sodass-2-task",
+      "de": "Der Text war klar, sodass ich alles verstand.",
+      "text": "The text was clear, with the result that I understood everything."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-sodass-3-task",
+      "de": "Ich übte jeden Tag, sodass ich sicherer sprach.",
+      "text": "I practised every day, with the result that I spoke more confidently."
+     },
+     {
+      "id": "subjunktionen-ursache-ziel-folge-sodass-4-task",
+      "de": "Sie sprach langsam, sodass alle sie verstanden.",
+      "text": "She spoke slowly, with the result that everyone understood her."
+     },
+     {
+      "id": "training-connector-gap-b1-b2-01",
+      "de": "Der Weg war gesperrt, sodass wir umkehren mussten.",
+      "text": "The road was blocked, with the result that we had to turn back."
+     },
+     {
+      "id": "v3-b1-b2-16",
+      "de": "Der Nebel war dicht, sodass die Fähre nicht fahren konnte.",
+      "text": "The fog was thick, with the result that the ferry couldn't sail."
+     }
+    ]
+   },
+   "wenn": {
+    "connectorOptions": [
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "beziehungsweise",
+     "davor"
+    ],
+    "extraWords": [
+     "als",
+     "ob",
+     "weil",
+     "damit",
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-bedingung-wenn-1-task",
+      "de": "Wenn der Regen aufhört, gehen wir in den Park.",
+      "text": "When the rain stops, we'll go to the park."
+     },
+     {
+      "id": "subjunktionen-bedingung-wenn-2-task",
+      "de": "Wir gehen spazieren, wenn es nicht regnet.",
+      "text": "We'll go for a walk if it doesn't rain."
+     },
+     {
+      "id": "subjunktionen-bedingung-wenn-3-task",
+      "de": "Du bekommst Hilfe, wenn du fragst.",
+      "text": "You'll get help if you ask."
+     },
+     {
+      "id": "subjunktionen-bedingung-wenn-4-task",
+      "de": "Ich komme früher, wenn ich es schaffe.",
+      "text": "I'll come earlier if I can manage it."
+     },
+     {
+      "id": "v3-b1-b2-17",
+      "de": "Wenn du Fragen hast, kannst du mir jederzeit schreiben.",
+      "text": "If you have questions, you can write to me any time."
+     }
+    ]
+   },
+   "falls": {
+    "connectorOptions": [
+     "damit",
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "beziehungsweise",
+     "währenddessen"
+    ],
+    "extraWords": [
+     "ob",
+     "damit",
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "dass",
+     "bis"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-bedingung-falls-1-task",
+      "de": "Falls der Aufzug nicht funktioniert, nehmen wir die Treppe.",
+      "text": "In case the lift doesn't work, we'll take the stairs."
+     },
+     {
+      "id": "subjunktionen-bedingung-falls-2-task",
+      "de": "Wir gehen spazieren, falls es nicht regnet.",
+      "text": "We'll go for a walk in case it doesn't rain."
+     },
+     {
+      "id": "subjunktionen-bedingung-falls-3-task",
+      "de": "Du bekommst Hilfe, falls du fragst.",
+      "text": "You'll get help should you ask."
+     },
+     {
+      "id": "subjunktionen-bedingung-falls-4-task",
+      "de": "Ich komme früher, falls ich es schaffe.",
+      "text": "I'll come earlier should I manage it."
+     },
+     {
+      "id": "v3-b1-b2-18",
+      "de": "Falls der Schlüssel fehlt, klingle bitte bei den Nachbarn.",
+      "text": "If the key happens to be missing, please ring the neighbours' bell."
+     }
+    ]
+   },
+   "sofern": {
+    "connectorOptions": [
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "beziehungsweise",
+     "jedoch"
+    ],
+    "extraWords": [
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-bedingung-sofern-1-task",
+      "de": "Sofern alle zustimmen, beginnt das Projekt im Mai.",
+      "text": "Provided everyone agrees, the project will start in May."
+     },
+     {
+      "id": "subjunktionen-bedingung-sofern-2-task",
+      "de": "Wir gehen spazieren, sofern es nicht regnet.",
+      "text": "We'll go for a walk provided it doesn't rain."
+     },
+     {
+      "id": "subjunktionen-bedingung-sofern-3-task",
+      "de": "Du bekommst Hilfe, sofern du fragst.",
+      "text": "You'll get help provided you ask."
+     },
+     {
+      "id": "subjunktionen-bedingung-sofern-4-task",
+      "de": "Ich komme früher, sofern ich es schaffe.",
+      "text": "I'll come earlier provided I can manage it."
+     },
+     {
+      "id": "v3-b1-b2-19",
+      "de": "Sofern das Wetter mitspielt, grillen wir am Samstag.",
+      "text": "Provided the weather plays along, we'll have a barbecue on Saturday."
+     }
+    ]
+   },
+   "insofern": {
+    "connectorOptions": [
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "beziehungsweise",
+     "dafür"
+    ],
+    "extraWords": [
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "als"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-bedingung-insofern-1-task",
+      "de": "Ich helfe dir, insofern ich Zeit habe.",
+      "text": "I'll help you provided I have time."
+     },
+     {
+      "id": "subjunktionen-bedingung-insofern-2-task",
+      "de": "Der Satz ist richtig, insofern die Wortstellung so bleibt.",
+      "text": "The sentence is correct insofar as the word order stays like this."
+     },
+     {
+      "id": "subjunktionen-bedingung-insofern-3-task",
+      "de": "Der Ausflug findet statt, insofern sich genug Leute anmelden.",
+      "text": "The trip will take place provided enough people sign up."
+     },
+     {
+      "id": "subjunktionen-bedingung-insofern-4-task",
+      "de": "Wir nehmen den früheren Zug, insofern es noch Plätze gibt.",
+      "text": "We'll take the earlier train provided there are still seats."
+     },
+     {
+      "id": "v3-b1-b2-20",
+      "de": "Der Vorschlag ist gut, insofern als er allen Zeit spart.",
+      "text": "The proposal is good insofar as it saves everyone time."
+     }
+    ]
+   },
+   "insoweit": {
+    "connectorOptions": [
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "beziehungsweise",
+     "ansonsten"
+    ],
+    "extraWords": [
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "als"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-bedingung-insoweit-1-task",
+      "de": "Die Aussage stimmt, insoweit wir die Fakten kennen.",
+      "text": "The statement is true to the extent that we know the facts."
+     },
+     {
+      "id": "subjunktionen-bedingung-insoweit-2-task",
+      "de": "Ich stimme zu, insoweit es den Schülern hilft.",
+      "text": "I agree to the extent that it helps the pupils."
+     },
+     {
+      "id": "subjunktionen-bedingung-insoweit-3-task",
+      "de": "Die Kritik ist berechtigt, insoweit sie den Preis betrifft.",
+      "text": "The criticism is justified to the extent that it concerns the price."
+     },
+     {
+      "id": "subjunktionen-bedingung-insoweit-4-task",
+      "de": "Der Arzt darf Auskunft geben, insoweit der Patient zustimmt.",
+      "text": "The doctor may give information to the extent that the patient agrees."
+     },
+     {
+      "id": "v3-b1-b2-21",
+      "de": "Wir übernehmen die Kosten, insoweit sie vereinbart waren.",
+      "text": "We'll cover the costs to the extent that they were agreed."
+     }
+    ]
+   },
+   "so": {
+    "connectorOptions": [
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "während",
+     "beziehungsweise",
+     "also"
+    ],
+    "extraWords": [
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "als",
+     "statt"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-bedingung-so-1-task",
+      "de": "So du Zeit hast, komm vorbei.",
+      "text": "If you have time, drop by."
+     },
+     {
+      "id": "subjunktionen-bedingung-so-2-task",
+      "de": "So das Wetter gut bleibt, gehen wir spazieren.",
+      "text": "If the weather stays fine, we'll go for a walk."
+     },
+     {
+      "id": "subjunktionen-bedingung-so-3-task",
+      "de": "Du bekommst Hilfe, so du fragst.",
+      "text": "You'll get help if you should ask."
+     },
+     {
+      "id": "subjunktionen-bedingung-so-4-task",
+      "de": "Ich komme früher, so ich es schaffe.",
+      "text": "I'll come earlier if I should manage it."
+     },
+     {
+      "id": "v3-b1-b2-22",
+      "de": "So es die Zeit erlaubt, besuchen wir noch das Schloss.",
+      "text": "If time permits, we'll visit the castle as well."
+     }
+    ]
+   },
+   "seit": {
+    "connectorOptions": [
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "nachdem",
+     "indem",
+     "bevor",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-2-seit-1-task",
+      "de": "Ich lerne Deutsch, seit ich in Österreich wohne.",
+      "text": "I've been learning German since I've lived in Austria."
+     },
+     {
+      "id": "subjunktionen-zeit-2-seit-2-task",
+      "de": "Ich spreche sicherer, seit ich täglich übe.",
+      "text": "I've been speaking more confidently since I've practised daily."
+     },
+     {
+      "id": "subjunktionen-zeit-2-seit-3-task",
+      "de": "Maria ist ruhiger, seit sie Yoga macht.",
+      "text": "Maria has been calmer since she's been doing yoga."
+     },
+     {
+      "id": "subjunktionen-zeit-2-seit-4-task",
+      "de": "Maria lernt Deutsch, seit sie in Wien lebt.",
+      "text": "Maria has been learning German since she's lived in Vienna."
+     },
+     {
+      "id": "v3-b1-b2-23",
+      "de": "Seit wir einen Hund haben, gehen wir mehr spazieren.",
+      "text": "Since we've had a dog, we've been going for more walks."
+     }
+    ]
+   },
+   "seitdem": {
+    "connectorOptions": [
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "nachdem",
+     "bevor",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt",
+     "weil"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-2-seitdem-1-task",
+      "de": "Seitdem ich in Österreich wohne, lerne ich Deutsch.",
+      "text": "Since I've lived in Austria, I've been learning German."
+     },
+     {
+      "id": "subjunktionen-zeit-2-seitdem-2-task",
+      "de": "Seitdem ich täglich übe, spreche ich sicherer.",
+      "text": "Since I've practised daily, I've been speaking more confidently."
+     },
+     {
+      "id": "subjunktionen-zeit-2-seitdem-3-task",
+      "de": "Seitdem Maria Yoga macht, ist sie ruhiger.",
+      "text": "Since Maria has been doing yoga, she's been calmer."
+     },
+     {
+      "id": "subjunktionen-zeit-2-seitdem-4-task",
+      "de": "Seitdem der Kurs begonnen hat, lerne ich mehr.",
+      "text": "Since the course started, I've been studying more."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-seitdem-1-task",
+      "de": "Im November kam ich nach Wien, seitdem lerne ich Deutsch.",
+      "text": "I came to Vienna in November; since then I've been learning German."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-seitdem-2-task",
+      "de": "Ich begann täglich zu üben, seitdem spreche ich sicherer.",
+      "text": "I started practising daily; since then I've been speaking more confidently."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-seitdem-3-task",
+      "de": "Maria hat einen neuen Job gefunden, seitdem hat sie mehr Zeit.",
+      "text": "Maria has found a new job; since then she's had more time."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-seitdem-4-task",
+      "de": "Der Kurs hat begonnen, seitdem lerne ich mehr.",
+      "text": "The course has started; since then I've been studying more."
+     },
+     {
+      "id": "v3-b1-b2-24",
+      "de": "Seitdem die Straße gesperrt ist, hört man die Vögel.",
+      "text": "Since the street has been closed, you can hear the birds."
+     }
+    ]
+   },
+   "solange": {
+    "connectorOptions": [
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "sodass",
+     "indem",
+     "beziehungsweise",
+     "außerdem",
+     "sonst",
+     "danach"
+    ],
+    "extraWords": [
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "als",
+     "statt",
+     "weil",
+     "damit",
+     "obwohl",
+     "sodass"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-2-solange-1-task",
+      "de": "Solange die Ampel rot ist, müssen wir warten.",
+      "text": "As long as the light is red, we have to wait."
+     },
+     {
+      "id": "subjunktionen-zeit-2-solange-2-task",
+      "de": "Ich warte, solange du Hilfe brauchst.",
+      "text": "I'll wait as long as you need help."
+     },
+     {
+      "id": "subjunktionen-zeit-2-solange-3-task",
+      "de": "Solange es regnet, bleiben wir zu Hause.",
+      "text": "As long as it's raining, we're staying at home."
+     },
+     {
+      "id": "subjunktionen-zeit-2-solange-4-task",
+      "de": "Du kannst üben, solange du Zeit hast.",
+      "text": "You can practise as long as you have time."
+     },
+     {
+      "id": "v3-b1-b2-25",
+      "de": "Solange der Kuchen warm ist, schmeckt er am besten.",
+      "text": "As long as the cake is warm, it tastes best."
+     }
+    ]
+   },
+   "sooft": {
+    "connectorOptions": [
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "beziehungsweise",
+     "sonst"
+    ],
+    "extraWords": [
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "als",
+     "statt",
+     "weil",
+     "damit",
+     "obwohl",
+     "während"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-2-sooft-1-task",
+      "de": "Sooft ich Zeit habe, lese ich deutsche Texte.",
+      "text": "Whenever I have time, I read German texts."
+     },
+     {
+      "id": "subjunktionen-zeit-2-sooft-2-task",
+      "de": "Sooft er kann, besucht er seine Eltern.",
+      "text": "Whenever he can, he visits his parents."
+     },
+     {
+      "id": "subjunktionen-zeit-2-sooft-3-task",
+      "de": "Sooft Maria übt, wird sie sicherer.",
+      "text": "Whenever Maria practises, she becomes more confident."
+     },
+     {
+      "id": "subjunktionen-zeit-2-sooft-4-task",
+      "de": "Sooft wir sprechen, lerne ich neue Wörter.",
+      "text": "Whenever we talk, I learn new words."
+     },
+     {
+      "id": "v3-b1-b2-26",
+      "de": "Sooft das Telefon klingelt, bellt der Hund.",
+      "text": "Whenever the phone rings, the dog barks."
+     }
+    ]
+   },
+   "während": {
+    "connectorOptions": [
+     "währenddessen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "sodass",
+     "indem",
+     "beziehungsweise",
+     "danach"
+    ],
+    "extraWords": [
+     "währenddessen",
+     "nachdem",
+     "dass",
+     "bis",
+     "sobald",
+     "als",
+     "statt",
+     "weil",
+     "damit",
+     "obwohl"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-2-w-hrend-1-task",
+      "de": "Ich höre Musik, während ich koche.",
+      "text": "I listen to music while I'm cooking."
+     },
+     {
+      "id": "subjunktionen-zeit-2-w-hrend-2-task",
+      "de": "Während ich lerne, trinkt Maria Kaffee.",
+      "text": "While I'm studying, Maria is drinking coffee."
+     },
+     {
+      "id": "subjunktionen-zeit-2-w-hrend-3-task",
+      "de": "Während ich arbeite, liest er ein Buch.",
+      "text": "While I'm working, he is reading a book."
+     },
+     {
+      "id": "subjunktionen-zeit-2-w-hrend-4-task",
+      "de": "Sie kocht, während er die Küche aufräumt.",
+      "text": "She is cooking while he is tidying up the kitchen."
+     },
+     {
+      "id": "v3-b1-b2-27",
+      "de": "Während das Wasser kocht, schneide ich das Gemüse.",
+      "text": "While the water is boiling, I'm chopping the vegetables."
+     }
+    ]
+   },
+   "sowie": {
+    "connectorOptions": [
+     "wohingegen",
+     "weil",
+     "damit",
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "beziehungsweise",
+     "davor",
+     "währenddessen"
+    ],
+    "extraWords": [
+     "bis",
+     "wohingegen",
+     "statt",
+     "weil",
+     "damit",
+     "obwohl",
+     "während",
+     "sodass",
+     "indem",
+     "bevor"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-zeit-2-sowie-1-task",
+      "de": "Sowie ich fertig bin, rufe ich dich an.",
+      "text": "The moment I'm ready, I'll call you."
+     },
+     {
+      "id": "subjunktionen-zeit-2-sowie-2-task",
+      "de": "Sowie der Bus kommt, steigen wir ein.",
+      "text": "The moment the bus comes, we'll get on."
+     },
+     {
+      "id": "subjunktionen-zeit-2-sowie-3-task",
+      "de": "Ich helfe dir, sowie ich Zeit habe.",
+      "text": "I'll help you the moment I have time."
+     },
+     {
+      "id": "subjunktionen-zeit-2-sowie-4-task",
+      "de": "Sowie sie uns sah, winkte sie.",
+      "text": "The moment she saw us, she waved."
+     },
+     {
+      "id": "v3-b1-b2-28",
+      "de": "Sowie die Tickets verfügbar sind, bekommst du eine Nachricht.",
+      "text": "The moment the tickets are available, you'll get a message."
+     }
+    ]
+   },
+   "obwohl": {
+    "connectorOptions": [
+     "trotzdem",
+     "weil",
+     "wohingegen",
+     "als",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "trotzdem",
+     "weil",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt",
+     "damit",
+     "wenn",
+     "während",
+     "sodass"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-konzessiv-obwohl-1-task",
+      "de": "Obwohl ich wenig Zeit habe, helfe ich dir.",
+      "text": "Although I have little time, I'll help you."
+     },
+     {
+      "id": "subjunktionen-konzessiv-obwohl-2-task",
+      "de": "Obwohl der Text schwer ist, verstehe ich die Idee.",
+      "text": "Although the text is difficult, I understand the idea."
+     },
+     {
+      "id": "subjunktionen-konzessiv-obwohl-3-task",
+      "de": "Obwohl Maria müde ist, lernt sie weiter.",
+      "text": "Although Maria is tired, she keeps studying."
+     },
+     {
+      "id": "subjunktionen-konzessiv-obwohl-4-task",
+      "de": "Obwohl das Zimmer klein ist, ist es sehr gemütlich.",
+      "text": "Although the room is small, it is very cosy."
+     },
+     {
+      "id": "v3-b1-b2-29",
+      "de": "Obwohl er den Weg kannte, kam er zu spät.",
+      "text": "Although he knew the way, he was late."
+     }
+    ]
+   },
+   "obgleich": {
+    "connectorOptions": [
+     "trotzdem",
+     "weil",
+     "als",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "trotzdem",
+     "weil",
+     "sobald",
+     "als",
+     "statt",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-konzessiv-obgleich-1-task",
+      "de": "Obgleich die Zeit drängt, bleiben wir ruhig.",
+      "text": "Although time is pressing, we are staying calm."
+     },
+     {
+      "id": "subjunktionen-konzessiv-obgleich-2-task",
+      "de": "Obgleich die Lösung gut ist, habe ich noch Vorschläge.",
+      "text": "Although the solution is good, I still have suggestions."
+     },
+     {
+      "id": "subjunktionen-konzessiv-obgleich-3-task",
+      "de": "Obgleich er müde ist, arbeitet er weiter.",
+      "text": "Although he is tired, he keeps working."
+     },
+     {
+      "id": "subjunktionen-konzessiv-obgleich-4-task",
+      "de": "Obgleich die Aufgabe schwierig ist, ist sie nützlich.",
+      "text": "Although the exercise is difficult, it is useful."
+     },
+     {
+      "id": "v3-b1-b2-30",
+      "de": "Obgleich die Kritik hart war, blieb er freundlich.",
+      "text": "Although the criticism was harsh, he remained friendly."
+     }
+    ]
+   },
+   "obschon": {
+    "connectorOptions": [
+     "als",
+     "weil",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "beziehungsweise",
+     "dafür"
+    ],
+    "extraWords": [
+     "als",
+     "statt",
+     "weil",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-konzessiv-obschon-1-task",
+      "de": "Obschon er krank war, kam er zur Schule.",
+      "text": "Although he was ill, he came to school."
+     },
+     {
+      "id": "subjunktionen-konzessiv-obschon-2-task",
+      "de": "Obschon es heiß war, kamen viele Leute.",
+      "text": "Although it was hot, many people came."
+     },
+     {
+      "id": "subjunktionen-konzessiv-obschon-3-task",
+      "de": "Obschon der Weg steil war, erreichten sie den Gipfel vor Mittag.",
+      "text": "Although the path was steep, they reached the summit before noon."
+     },
+     {
+      "id": "subjunktionen-konzessiv-obschon-4-task",
+      "de": "Obschon die Form selten ist, verstehe ich sie.",
+      "text": "Although the form is rare, I understand it."
+     },
+     {
+      "id": "v3-b1-b2-31",
+      "de": "Obschon das Haus alt ist, wirkt es sehr gepflegt.",
+      "text": "Although the house is old, it looks very well kept."
+     }
+    ]
+   },
+   "wenngleich": {
+    "connectorOptions": [
+     "weil",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "beziehungsweise",
+     "ansonsten"
+    ],
+    "extraWords": [
+     "statt",
+     "weil",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-konzessiv-wenngleich-1-task",
+      "de": "Wenngleich die Regel schwer ist, kann man sie üben.",
+      "text": "Although the rule is difficult, you can practise it."
+     },
+     {
+      "id": "subjunktionen-konzessiv-wenngleich-2-task",
+      "de": "Wenngleich ihm die Arbeit wenig Freude macht, gibt er sich Mühe.",
+      "text": "Although he doesn't enjoy the work much, he makes an effort."
+     },
+     {
+      "id": "subjunktionen-konzessiv-wenngleich-3-task",
+      "de": "Wenngleich sie sich nicht mögen, arbeiten sie zusammen.",
+      "text": "Although they don't like each other, they work together."
+     },
+     {
+      "id": "subjunktionen-konzessiv-wenngleich-4-task",
+      "de": "Wenngleich es gehoben klingt, kommt es in Texten vor.",
+      "text": "Although it sounds formal, it does occur in texts."
+     },
+     {
+      "id": "v3-b1-b2-32",
+      "de": "Wenngleich der Anfang schwer war, gab niemand auf.",
+      "text": "Although the beginning was hard, nobody gave up."
+     }
+    ]
+   },
+   "wennschon": {
+    "connectorOptions": [
+     "weil",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "beziehungsweise",
+     "also"
+    ],
+    "extraWords": [
+     "weil",
+     "damit",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-konzessiv-wennschon-1-task",
+      "de": "Wennschon die Form selten ist, solltest du sie erkennen.",
+      "text": "Although the form is rare, you should recognise it."
+     },
+     {
+      "id": "subjunktionen-konzessiv-wennschon-2-task",
+      "de": "Wennschon wir wenig Zeit haben, üben wir jeden Tag.",
+      "text": "Although we have little time, we practise every day."
+     },
+     {
+      "id": "subjunktionen-konzessiv-wennschon-3-task",
+      "de": "Wennschon er wenig spricht, hört er genau zu.",
+      "text": "Although he says little, he listens carefully."
+     },
+     {
+      "id": "subjunktionen-konzessiv-wennschon-4-task",
+      "de": "Wennschon das Wort alt klingt, steht es in vielen Büchern.",
+      "text": "Although the word sounds old, it appears in many books."
+     },
+     {
+      "id": "v3-b1-b2-33",
+      "de": "Wennschon das Essen kalt war, schmeckte es allen.",
+      "text": "Although the food was cold, everyone enjoyed it."
+     }
+    ]
+   },
+   "wohingegen": {
+    "connectorOptions": [
+     "damit",
+     "obwohl",
+     "wenn",
+     "sodass",
+     "indem",
+     "als",
+     "weil",
+     "beziehungsweise",
+     "deshalb",
+     "trotzdem"
+    ],
+    "extraWords": [
+     "damit",
+     "obwohl",
+     "wenn",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-konzessiv-wohingegen-1-task",
+      "de": "Mein Bruder hat schwarzes Haar, wohingegen meine Schwester blonde Haare hat.",
+      "text": "My brother has black hair, whereas my sister has blonde hair."
+     },
+     {
+      "id": "subjunktionen-konzessiv-wohingegen-2-task",
+      "de": "Ich lerne morgens, wohingegen Maria abends lernt.",
+      "text": "I study in the morning, whereas Maria studies in the evening."
+     },
+     {
+      "id": "subjunktionen-konzessiv-wohingegen-3-task",
+      "de": "Der erste Text ist leicht, wohingegen der zweite schwer ist.",
+      "text": "The first text is easy, whereas the second one is difficult."
+     },
+     {
+      "id": "subjunktionen-konzessiv-wohingegen-4-task",
+      "de": "Peter spricht langsam, wohingegen Anna sehr schnell spricht.",
+      "text": "Peter speaks slowly, whereas Anna speaks very fast."
+     },
+     {
+      "id": "v3-b1-b2-34",
+      "de": "Im Süden scheint die Sonne, wohingegen es im Norden schneit.",
+      "text": "The sun is shining in the south, whereas it is snowing in the north."
+     }
+    ]
+   },
+   "indem": {
+    "connectorOptions": [
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "beziehungsweise",
+     "trotzdem"
+    ],
+    "extraWords": [
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-art-einschraenkung-indem-1-task",
+      "de": "Wir schützen die Umwelt, indem wir weniger Auto fahren.",
+      "text": "We protect the environment by driving less."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-indem-2-task",
+      "de": "Du lernst Wörter, indem du sie oft wiederholst.",
+      "text": "You learn words by repeating them often."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-indem-3-task",
+      "de": "Ich verbessere mein Deutsch, indem ich jeden Tag spreche.",
+      "text": "I improve my German by speaking every day."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-indem-4-task",
+      "de": "Sie spart Geld, indem sie zu Hause kocht.",
+      "text": "She saves money by cooking at home."
+     },
+     {
+      "id": "v3-b1-b2-35",
+      "de": "Du öffnest die Dose, indem du am Ring ziehst.",
+      "text": "You open the can by pulling the ring."
+     }
+    ]
+   },
+   "soweit": {
+    "connectorOptions": [
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-art-einschraenkung-soweit-1-task",
+      "de": "Soweit ich weiß, ist das Kino heute geschlossen.",
+      "text": "As far as I know, the cinema is closed today."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-soweit-2-task",
+      "de": "Soweit wir informiert sind, findet das Konzert statt.",
+      "text": "As far as we've been informed, the concert is taking place."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-soweit-3-task",
+      "de": "Soweit mir bekannt ist, ist Herr Weber verreist.",
+      "text": "As far as I'm aware, Mr Weber is away."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-soweit-4-task",
+      "de": "Soweit ich es beurteilen kann, ist die Antwort richtig.",
+      "text": "As far as I can judge, the answer is correct."
+     },
+     {
+      "id": "v3-b1-b2-36",
+      "de": "Soweit ich sehe, sind alle Plätze besetzt.",
+      "text": "As far as I can see, all the seats are taken."
+     }
+    ]
+   },
+   "soviel": {
+    "connectorOptions": [
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "während",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-art-einschraenkung-soviel-1-task",
+      "de": "Soviel ich weiß, kommt Tom morgen vorbei.",
+      "text": "From what I know, Tom is dropping by tomorrow."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-soviel-2-task",
+      "de": "Soviel mir bekannt ist, hat das Museum montags geschlossen.",
+      "text": "From what I'm aware of, the museum is closed on Mondays."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-soviel-3-task",
+      "de": "Soviel ich mich erinnere, wohnt er in Graz.",
+      "text": "From what I remember, he lives in Graz."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-soviel-4-task",
+      "de": "Soviel ich mich auch bemühe, ich schaffe es nicht.",
+      "text": "However hard I try, I can't do it."
+     },
+     {
+      "id": "v3-b1-b2-37",
+      "de": "Soviel man hört, zieht die Firma nach Linz um.",
+      "text": "From what one hears, the company is moving to Linz."
+     }
+    ]
+   },
+   "sowenig": {
+    "connectorOptions": [
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-art-einschraenkung-sowenig-1-task",
+      "de": "Sowenig er auch weiß, er redet immer viel.",
+      "text": "However little he knows, he always talks a lot."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-sowenig-2-task",
+      "de": "Sowenig er auch schläft, er ist nie müde.",
+      "text": "However little he sleeps, he is never tired."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-sowenig-3-task",
+      "de": "Sowenig sie auch versteht, sie gibt nicht auf.",
+      "text": "However little she understands, she doesn't give up."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-sowenig-4-task",
+      "de": "Sowenig sie auch verdient, sie spart jeden Monat.",
+      "text": "However little she earns, she saves every month."
+     },
+     {
+      "id": "v3-b1-b2-38",
+      "de": "Sowenig mir der Plan auch gefällt, ich mache mit.",
+      "text": "However little I like the plan, I'll take part."
+     }
+    ]
+   },
+   "wieweit": {
+    "connectorOptions": [
+     "indem",
+     "wohingegen",
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "beziehungsweise"
+    ],
+    "extraWords": [
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-art-einschraenkung-wieweit-1-task",
+      "de": "Der Arzt prüft, wieweit sich das Knie beugen lässt.",
+      "text": "The doctor is checking how far the knee can be bent."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-wieweit-2-task",
+      "de": "Noch ist unklar, wieweit der Umbau die Nachbarn stört.",
+      "text": "It's still unclear to what extent the renovation disturbs the neighbours."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-wieweit-3-task",
+      "de": "Man kann nicht feststellen, wieweit der Fehler das Ergebnis beeinflusst hat.",
+      "text": "It's impossible to tell to what extent the mistake influenced the result."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-wieweit-4-task",
+      "de": "Ich frage mich, wieweit diese Formulierung verständlich ist.",
+      "text": "I wonder to what extent this wording is understandable."
+     },
+     {
+      "id": "v3-b1-b2-39",
+      "de": "Es ist unklar, wieweit der Sturm die Ernte beschädigt hat.",
+      "text": "It's unclear to what extent the storm damaged the harvest."
+     }
+    ]
+   },
+   "wo": {
+    "connectorOptions": [
+     "wohingegen",
+     "als",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "beziehungsweise",
+     "währenddessen"
+    ],
+    "extraWords": [
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als",
+     "statt",
+     "damit"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-art-einschraenkung-wo-1-task",
+      "de": "Ich will dir helfen, wo du mir doch oft geholfen hast.",
+      "text": "I want to help you, seeing that you've often helped me."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-wo-2-task",
+      "de": "Nimm eine Jacke mit, wo es abends doch so kalt wird.",
+      "text": "Take a jacket with you, seeing that it gets so cold in the evening."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-wo-3-task",
+      "de": "Bleib noch ein bisschen, wo du doch schon da bist.",
+      "text": "Stay a little longer, seeing that you're already here."
+     },
+     {
+      "id": "subjunktionen-art-einschraenkung-wo-4-task",
+      "de": "Warum fragst du mich, wo du es doch selbst weißt?",
+      "text": "Why are you asking me when you know it yourself?"
+     },
+     {
+      "id": "v3-b1-b2-40",
+      "de": "Warum nimmst du das Auto, wo du doch gleich um die Ecke wohnst?",
+      "text": "Why are you taking the car when you live just round the corner?"
+     }
+    ]
+   },
+   "also": {
+    "connectorOptions": [
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "wohingegen"
+    ],
+    "extraWords": [
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "nachdem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-folge-also-1-task",
+      "de": "Der Laden hat schon zu, also kaufen wir morgen ein.",
+      "text": "The shop is already closed, so we'll go shopping tomorrow."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-also-2-task",
+      "de": "Der Bus ist weg, also gehen wir zu Fuß.",
+      "text": "The bus has gone, so we're walking."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-also-3-task",
+      "de": "Es ist spät, also müssen wir uns beeilen.",
+      "text": "It's late, so we have to hurry."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-also-4-task",
+      "de": "Im Zimmer brennt Licht, also ist jemand zu Hause.",
+      "text": "There's a light on in the room, so someone is at home."
+     },
+     {
+      "id": "v3-b1-b2-41",
+      "de": "Das Licht brennt noch, also ist jemand zu Hause.",
+      "text": "The light is still on, so someone is at home."
+     }
+    ]
+   },
+   "dadurch": {
+    "connectorOptions": [
+     "dafür",
+     "ansonsten",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "wohingegen"
+    ],
+    "extraWords": [
+     "dafür",
+     "ansonsten",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "ob"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-folge-dadurch-1-task",
+      "de": "Hanna übt jeden Tag, dadurch wird sie sicherer.",
+      "text": "Hanna practises every day; that way she's becoming more confident."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-dadurch-2-task",
+      "de": "Er liest viele deutsche Texte, dadurch wächst sein Wortschatz.",
+      "text": "He reads a lot of German texts; that way his vocabulary is growing."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-dadurch-3-task",
+      "de": "Wir wiederholen die Regel, dadurch machen wir weniger Fehler.",
+      "text": "We revise the rule; that way we make fewer mistakes."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-dadurch-4-task",
+      "de": "Er trainiert jeden Tag, dadurch wird er immer schneller.",
+      "text": "He trains every day; that way he's getting faster and faster."
+     },
+     {
+      "id": "v3-b1-b2-42",
+      "de": "Die Straße wurde verbreitert, dadurch gibt es weniger Staus.",
+      "text": "The road was widened; as a result of this there are fewer traffic jams."
+     }
+    ]
+   },
+   "darum": {
+    "connectorOptions": [
+     "weil",
+     "trotzdem",
+     "ansonsten",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür"
+    ],
+    "extraWords": [
+     "weil",
+     "trotzdem",
+     "ansonsten",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-folge-darum-1-task",
+      "de": "Mein Handy war leer, darum konnte ich nicht anrufen.",
+      "text": "My phone was dead; that's why I couldn't call."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-darum-2-task",
+      "de": "Ich habe den Schlüssel vergessen, darum warte ich vor der Tür.",
+      "text": "I've forgotten the key; that's why I'm waiting outside the door."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-darum-3-task",
+      "de": "Der Kuchen ist noch heiß, darum schneiden wir ihn später an.",
+      "text": "The cake is still hot; that's why we'll cut it later."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-darum-4-task",
+      "de": "Die Straße ist glatt, darum fährt er langsam.",
+      "text": "The road is slippery; that's why he's driving slowly."
+     },
+     {
+      "id": "training-connector-gap-b1-b2-03",
+      "de": "Die Aufgabe ist schwer, darum frage ich.",
+      "text": "The exercise is difficult; that's why I'm asking."
+     },
+     {
+      "id": "v3-b1-b2-43",
+      "de": "Die Praxis hat heute zu, darum gehe ich morgen zum Arzt.",
+      "text": "The surgery is closed today; that's why I'm going to the doctor tomorrow."
+     }
+    ]
+   },
+   "deshalb": {
+    "connectorOptions": [
+     "weil",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten"
+    ],
+    "extraWords": [
+     "weil",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-folge-deshalb-1-task",
+      "de": "Das Baby schläft, deshalb sprechen wir leise.",
+      "text": "The baby is asleep, therefore we're speaking quietly."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-deshalb-2-task",
+      "de": "Mein Zug fährt um sechs, deshalb stehe ich früh auf.",
+      "text": "My train leaves at six, therefore I'm getting up early."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-deshalb-3-task",
+      "de": "Es ist spät, deshalb müssen wir uns beeilen.",
+      "text": "It's late, therefore we have to hurry."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-deshalb-4-task",
+      "de": "Die Heizung ist ausgefallen, deshalb tragen alle dicke Pullover.",
+      "text": "The heating has broken down, therefore everyone is wearing thick jumpers."
+     },
+     {
+      "id": "005",
+      "de": "Der Aufzug ist kaputt, deshalb nehmen wir die Treppe.",
+      "text": "The lift is broken, therefore we're taking the stairs."
+     },
+     {
+      "id": "v3-b1-b2-44",
+      "de": "Morgen ist Feiertag, deshalb kaufen wir heute ein.",
+      "text": "Tomorrow is a public holiday, therefore we're shopping today."
+     }
+    ]
+   },
+   "deswegen": {
+    "connectorOptions": [
+     "weil",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten"
+    ],
+    "extraWords": [
+     "weil",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-folge-deswegen-1-task",
+      "de": "Nina hat morgen Geburtstag, deswegen backe ich einen Kuchen.",
+      "text": "It's Nina's birthday tomorrow; that's why I'm baking a cake."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-deswegen-2-task",
+      "de": "Der Hund hat Angst vor Gewitter, deswegen bleibt er heute im Haus.",
+      "text": "The dog is afraid of thunderstorms; for that reason it's staying indoors today."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-deswegen-3-task",
+      "de": "Ich habe meine Brille verloren, deswegen sehe ich schlecht.",
+      "text": "I've lost my glasses; for that reason I can't see well."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-deswegen-4-task",
+      "de": "Die Suppe war zu salzig, deswegen hat sie niemand gegessen.",
+      "text": "The soup was too salty; for that reason nobody ate it."
+     },
+     {
+      "id": "training-connector-gap-b1-b2-04",
+      "de": "Ich lerne jeden Tag, deswegen spreche ich sicherer.",
+      "text": "I study every day; for that reason I speak more confidently."
+     },
+     {
+      "id": "v3-b1-b2-45",
+      "de": "Mein Fahrrad hat einen Platten, deswegen komme ich zu Fuß.",
+      "text": "My bike has a flat tyre; for that reason I'm coming on foot."
+     }
+    ]
+   },
+   "folglich": {
+    "connectorOptions": [
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "als"
+    ],
+    "extraWords": [
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "sobald"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-folge-folglich-1-task",
+      "de": "Das Lager ist leer, folglich müssen wir neue Ware bestellen.",
+      "text": "The warehouse is empty; consequently, we have to order new stock."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-folglich-2-task",
+      "de": "Die Brücke ist gesperrt, folglich fahren wir einen Umweg.",
+      "text": "The bridge is closed; consequently, we're taking a detour."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-folglich-3-task",
+      "de": "Der Mietvertrag endet im Juni, folglich suchen wir eine neue Wohnung.",
+      "text": "The lease ends in June; consequently, we're looking for a new flat."
+     },
+     {
+      "id": "konjunktionaladverbien-folge-folglich-4-task",
+      "de": "Die Zahlen stimmen nicht, folglich muss der Bericht korrigiert werden.",
+      "text": "The figures don't add up; consequently, the report has to be corrected."
+     },
+     {
+      "id": "v3-b1-b2-46",
+      "de": "Niemand hat sich angemeldet, folglich fällt der Ausflug aus.",
+      "text": "Nobody has signed up; consequently, the trip is cancelled."
+     }
+    ]
+   },
+   "anschließend": {
+    "connectorOptions": [
+     "außerdem",
+     "sonst",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem"
+    ],
+    "extraWords": [
+     "außerdem",
+     "sonst",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zeit-anschlie-end-1-task",
+      "de": "Zuerst lerne ich Grammatik, anschließend übe ich das Sprechen.",
+      "text": "First I study grammar, afterwards I practise speaking."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-anschlie-end-2-task",
+      "de": "Am Morgen trinke ich Kaffee, anschließend fahre ich zur Arbeit.",
+      "text": "In the morning I drink coffee, afterwards I go to work."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-anschlie-end-3-task",
+      "de": "Vor dem Kurs wiederhole ich Wörter, anschließend mache ich Übungen.",
+      "text": "Before the course I revise vocabulary, afterwards I do exercises."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-anschlie-end-4-task",
+      "de": "Im November zog ich nach Wien, anschließend suchte ich eine Arbeit.",
+      "text": "I moved to Vienna in November, afterwards I looked for a job."
+     },
+     {
+      "id": "v3-b1-b2-47",
+      "de": "Wir besichtigen die Altstadt, anschließend essen wir am Hafen.",
+      "text": "We visit the old town, afterwards we eat at the harbour."
+     }
+    ]
+   },
+   "danach": {
+    "connectorOptions": [
+     "davor",
+     "sonst",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem"
+    ],
+    "extraWords": [
+     "nachdem",
+     "davor",
+     "sonst",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zeit-danach-1-task",
+      "de": "Zuerst lerne ich Grammatik, danach übe ich das Sprechen.",
+      "text": "First I study grammar, after that I practise speaking."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-danach-2-task",
+      "de": "Am Morgen trinke ich Kaffee, danach fahre ich zur Arbeit.",
+      "text": "In the morning I drink coffee, after that I go to work."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-danach-3-task",
+      "de": "Vor dem Kurs wiederhole ich Wörter, danach mache ich Übungen.",
+      "text": "Before the course I revise vocabulary, after that I do exercises."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-danach-4-task",
+      "de": "Im November kam ich nach Wien, danach lernte ich jeden Tag Deutsch.",
+      "text": "I came to Vienna in November, after that I studied German every day."
+     },
+     {
+      "id": "v3-b1-b2-48",
+      "de": "Zuerst streichen wir die Wand, danach hängen wir die Bilder auf.",
+      "text": "First we paint the wall, after that we hang up the pictures."
+     }
+    ]
+   },
+   "dann": {
+    "connectorOptions": [
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst"
+    ],
+    "extraWords": [
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zeit-dann-1-task",
+      "de": "Zuerst lerne ich Grammatik, dann übe ich das Sprechen.",
+      "text": "First I study grammar, then I practise speaking."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-dann-2-task",
+      "de": "Am Morgen trinke ich Kaffee, dann fahre ich zur Arbeit.",
+      "text": "In the morning I drink coffee, then I go to work."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-dann-3-task",
+      "de": "Vor dem Kurs wiederhole ich Wörter, dann mache ich Übungen.",
+      "text": "Before the course I revise vocabulary, then I do exercises."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-dann-4-task",
+      "de": "Im November kam ich nach Wien, dann lernte ich jeden Tag Deutsch.",
+      "text": "I came to Vienna in November, then I studied German every day."
+     },
+     {
+      "id": "v3-b1-b2-49",
+      "de": "Erst putzt er die Schuhe, dann geht er los.",
+      "text": "First he polishes his shoes, then he sets off."
+     }
+    ]
+   },
+   "darauf": {
+    "connectorOptions": [
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst"
+    ],
+    "extraWords": [
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zeit-darauf-1-task",
+      "de": "Er klingelte, darauf öffnete sie die Tür.",
+      "text": "He rang the bell, whereupon she opened the door."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-darauf-2-task",
+      "de": "Der Lehrer stellte eine Frage, darauf wurde es still.",
+      "text": "The teacher asked a question, whereupon it went quiet."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-darauf-3-task",
+      "de": "Das Licht ging aus, darauf suchten wir eine Kerze.",
+      "text": "The light went out, whereupon we looked for a candle."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-darauf-4-task",
+      "de": "Im November kam ich nach Wien, darauf lernte ich jeden Tag Deutsch.",
+      "text": "I came to Vienna in November, whereupon I studied German every day."
+     },
+     {
+      "id": "v3-b1-b2-50",
+      "de": "Der Dirigent hob den Stab, darauf begann das Orchester zu spielen.",
+      "text": "The conductor raised his baton, whereupon the orchestra began to play."
+     }
+    ]
+   },
+   "davor": {
+    "connectorOptions": [
+     "danach",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst"
+    ],
+    "extraWords": [
+     "bevor",
+     "danach",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zeit-davor-1-task",
+      "de": "Um 18 Uhr gehe ich zum Kurs, davor mache ich Hausaufgaben.",
+      "text": "I go to my course at 6 p.m.; before that I do my homework."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-davor-2-task",
+      "de": "Um zehn beginnt die Besprechung, davor trinke ich einen Tee.",
+      "text": "The meeting starts at ten; before that I'll have a tea."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-davor-3-task",
+      "de": "Heute arbeitet sie im Büro, davor war sie Lehrerin.",
+      "text": "Today she works in an office; before that she was a teacher."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-davor-4-task",
+      "de": "Vor der Prüfung wiederhole ich Wörter, davor lese ich die Regel.",
+      "text": "Before the exam I revise vocabulary; before that I read the rule."
+     },
+     {
+      "id": "v3-b1-b2-51",
+      "de": "Um neun beginnt die Sitzung, davor trinke ich einen Tee.",
+      "text": "The session starts at nine; before that I'll have a tea."
+     }
+    ]
+   },
+   "währenddessen": {
+    "connectorOptions": [
+     "während",
+     "danach",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst"
+    ],
+    "extraWords": [
+     "während",
+     "danach",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zeit-w-hrenddessen-1-task",
+      "de": "Ich räume auf, währenddessen kannst du die Übung machen.",
+      "text": "I'm tidying up; meanwhile you can do the exercise."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-w-hrenddessen-2-task",
+      "de": "Mein Bruder fuhr einkaufen, währenddessen kochte ich.",
+      "text": "My brother went shopping; meanwhile I was cooking."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-w-hrenddessen-3-task",
+      "de": "Der Lehrer erklärt die Regel, währenddessen machen die Schüler Notizen.",
+      "text": "The teacher explains the rule; meanwhile the pupils take notes."
+     },
+     {
+      "id": "konjunktionaladverbien-zeit-w-hrenddessen-4-task",
+      "de": "Sie las den Text, währenddessen suchte ich die Wörter.",
+      "text": "She was reading the text; meanwhile I was looking up the words."
+     },
+     {
+      "id": "v3-b1-b2-52",
+      "de": "Papa parkt das Auto, währenddessen kaufe ich die Eintrittskarten.",
+      "text": "Dad is parking the car; meanwhile I'm buying the tickets."
+     }
+    ]
+   },
+   "allerdings": {
+    "connectorOptions": [
+     "obwohl",
+     "deshalb",
+     "dafür",
+     "ansonsten",
+     "also",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen"
+    ],
+    "extraWords": [
+     "obwohl",
+     "deshalb",
+     "dafür",
+     "ansonsten",
+     "also",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-allerdings-1-task",
+      "de": "Ich würde gern kommen, allerdings habe ich keine Zeit.",
+      "text": "I'd love to come; however, I have no time."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-allerdings-2-task",
+      "de": "Das Hotel liegt direkt am Meer, allerdings ist es teuer.",
+      "text": "The hotel is right by the sea; however, it is expensive."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-allerdings-3-task",
+      "de": "Tanja hat gute Noten, allerdings nicht in Mathe.",
+      "text": "Tanja has good marks, though not in maths."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-allerdings-4-task",
+      "de": "Der Kurs ist nützlich, allerdings ist er teuer.",
+      "text": "The course is useful; however, it is expensive."
+     },
+     {
+      "id": "training-connector-gap-b1-b2-05",
+      "de": "Der Film war interessant, allerdings war ich müde.",
+      "text": "The film was interesting; however, I was tired."
+     },
+     {
+      "id": "v3-b1-b2-53",
+      "de": "Das Hotel liegt direkt am Strand, allerdings ist es im Sommer sehr laut.",
+      "text": "The hotel is right on the beach; however, it is very noisy in summer."
+     }
+    ]
+   },
+   "außerdem": {
+    "connectorOptions": [
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür"
+    ],
+    "extraWords": [
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-au-erdem-1-task",
+      "de": "Sie spricht gut Deutsch, außerdem lernt sie Englisch.",
+      "text": "She speaks German well; besides, she is learning English."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-au-erdem-2-task",
+      "de": "Ich brauche Mehl, außerdem brauche ich zwei Eier.",
+      "text": "I need flour; besides, I need two eggs."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-au-erdem-3-task",
+      "de": "Das Fahrrad ist leicht, außerdem hat es gute Bremsen.",
+      "text": "The bike is light; besides, it has good brakes."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-au-erdem-4-task",
+      "de": "Der Kurs ist nützlich, außerdem ist er kostenlos.",
+      "text": "The course is useful; besides, it is free."
+     },
+     {
+      "id": "v3-b1-b2-54",
+      "de": "Die Tasche ist leicht, außerdem passt sie unter jeden Sitz.",
+      "text": "The bag is light; besides, it fits under every seat."
+     }
+    ]
+   },
+   "bloß": {
+    "connectorOptions": [
+     "also",
+     "deshalb",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "indem"
+    ],
+    "extraWords": [
+     "also",
+     "deshalb",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "indem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-blo-1-task",
+      "de": "Die Jacke gefällt mir, bloß passt sie mir nicht.",
+      "text": "I like the jacket, only it doesn't fit me."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-blo-2-task",
+      "de": "Ich liebe Milchreis, bloß bekomme ich von Milch Bauchschmerzen.",
+      "text": "I love rice pudding, only milk gives me stomach ache."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-blo-3-task",
+      "de": "Die Aufgabe ist klar, bloß ist sie sehr lang.",
+      "text": "The exercise is clear, only it is very long."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-blo-4-task",
+      "de": "Ich helfe dir, bloß habe ich wenig Zeit.",
+      "text": "I'll help you, only I have little time."
+     },
+     {
+      "id": "v3-b1-b2-55",
+      "de": "Der Mantel gefällt mir, bloß ist er viel zu teuer.",
+      "text": "I like the coat, only it is far too expensive."
+     }
+    ]
+   },
+   "dabei": {
+    "connectorOptions": [
+     "deshalb",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "also",
+     "wohingegen"
+    ],
+    "extraWords": [
+     "deshalb",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "also",
+     "bevor"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-dabei-1-task",
+      "de": "Der Drucker streikt schon wieder, dabei ist er ganz neu.",
+      "text": "The printer is on strike again, and yet it's brand new."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-dabei-2-task",
+      "de": "Lukas friert, dabei trägt er zwei Pullover.",
+      "text": "Lukas is cold, and yet he's wearing two jumpers."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-dabei-3-task",
+      "de": "Die Zeichnung ist zerrissen, dabei fand ich sie gelungen.",
+      "text": "The drawing is torn, and yet I thought it was a good one."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-dabei-4-task",
+      "de": "Sie kam zu spät, dabei war sie früh losgegangen.",
+      "text": "She was late, and yet she had left early."
+     },
+     {
+      "id": "v3-b1-b2-56",
+      "de": "Sie friert schon wieder, dabei trägt sie zwei Pullover.",
+      "text": "She's cold again, and yet she's wearing two jumpers."
+     }
+    ]
+   },
+   "dennoch": {
+    "connectorOptions": [
+     "obwohl",
+     "deshalb",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "also"
+    ],
+    "extraWords": [
+     "obwohl",
+     "deshalb",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "also"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-dennoch-1-task",
+      "de": "Der Weg war gefährlich, dennoch kehrte niemand um.",
+      "text": "The path was dangerous; nevertheless, nobody turned back."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-dennoch-2-task",
+      "de": "Mia hat wenig Geld, dennoch reist sie viel.",
+      "text": "Mia has little money; nevertheless, she travels a lot."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-dennoch-3-task",
+      "de": "Das Team spielte schwach, dennoch gewann es knapp.",
+      "text": "The team played badly; nevertheless, it won narrowly."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-dennoch-4-task",
+      "de": "Die Aufgabe ist schwer, dennoch versuche ich es noch einmal.",
+      "text": "The exercise is difficult; nevertheless, I'll try once more."
+     },
+     {
+      "id": "training-connector-gap-b1-b2-02",
+      "de": "Ich bin müde, dennoch lerne ich weiter.",
+      "text": "I'm tired; nevertheless, I'll keep studying."
+     },
+     {
+      "id": "v3-b1-b2-57",
+      "de": "Der Test war schwer, dennoch haben alle bestanden.",
+      "text": "The test was difficult; nevertheless, everyone passed."
+     }
+    ]
+   },
+   "jedoch": {
+    "connectorOptions": [
+     "obwohl",
+     "deshalb",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "also"
+    ],
+    "extraWords": [
+     "obwohl",
+     "deshalb",
+     "außerdem",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "also"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-jedoch-1-task",
+      "de": "Der Laptop ist schnell, jedoch hält der Akku nicht lange.",
+      "text": "The laptop is fast; however, the battery doesn't last long."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-jedoch-2-task",
+      "de": "Die Idee gefällt uns, jedoch fehlt das Geld dafür.",
+      "text": "We like the idea; however, there's no money for it."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-jedoch-3-task",
+      "de": "Im Regal stehen Tassen und Teller, jedoch keine Gläser.",
+      "text": "There are cups and plates on the shelf, but no glasses."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-jedoch-4-task",
+      "de": "Der Text ist kurz, jedoch ist er schwierig.",
+      "text": "The text is short; however, it is difficult."
+     },
+     {
+      "id": "training-connector-gap-b1-b2-06",
+      "de": "Das Zimmer ist klein, jedoch hat es einen Balkon.",
+      "text": "The room is small; however, it has a balcony."
+     },
+     {
+      "id": "v3-b1-b2-58",
+      "de": "Die Ausstellung ist klein, jedoch lohnt sich der Besuch.",
+      "text": "The exhibition is small; however, it's worth a visit."
+     }
+    ]
+   },
+   "trotzdem": {
+    "connectorOptions": [
+     "obwohl",
+     "deshalb",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "also",
+     "außerdem"
+    ],
+    "extraWords": [
+     "obwohl",
+     "deshalb",
+     "sonst",
+     "danach",
+     "davor",
+     "währenddessen",
+     "dafür",
+     "ansonsten",
+     "also",
+     "außerdem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-trotzdem-1-task",
+      "de": "Der Kaffee ist kalt, trotzdem trinke ich ihn.",
+      "text": "The coffee is cold; I'm drinking it anyway."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-trotzdem-2-task",
+      "de": "Die Karten waren teuer, trotzdem kaufte Paul zwei.",
+      "text": "The tickets were expensive; Paul bought two anyway."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-trotzdem-3-task",
+      "de": "Ich bin müde, trotzdem lerne ich weiter.",
+      "text": "I'm tired; I'm studying on anyway."
+     },
+     {
+      "id": "konjunktionaladverbien-zusatz-kontrast-trotzdem-4-task",
+      "de": "Die Aufgabe ist schwer, trotzdem löse ich sie.",
+      "text": "The exercise is difficult; I'm solving it anyway."
+     },
+     {
+      "id": "v3-b1-b2-59",
+      "de": "Er hat sich beeilt, trotzdem war der Zug schon weg.",
+      "text": "He hurried; the train had already gone all the same."
+     }
+    ]
+   },
+   "ansonsten": {
+    "connectorOptions": [
+     "wenn",
+     "deshalb",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "also",
+     "trotzdem",
+     "außerdem"
+    ],
+    "extraWords": [
+     "wenn",
+     "deshalb",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "also",
+     "trotzdem",
+     "außerdem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-sonstige-ansonsten-1-task",
+      "de": "Zieh dich warm an, ansonsten wirst du krank.",
+      "text": "Dress warmly, otherwise you'll get ill."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-ansonsten-2-task",
+      "de": "Speichere die Nummer, ansonsten vergisst du sie.",
+      "text": "Save the number, otherwise you'll forget it."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-ansonsten-3-task",
+      "de": "Sprich bitte leiser, ansonsten fange ich nicht an.",
+      "text": "Please speak more quietly, otherwise I won't start."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-ansonsten-4-task",
+      "de": "Nimm ein Taxi, ansonsten verpasst du den Flug.",
+      "text": "Take a taxi, otherwise you'll miss the flight."
+     },
+     {
+      "id": "v3-b1-b2-60",
+      "de": "Gieß die Blumen heute noch, ansonsten vertrocknen sie.",
+      "text": "Water the flowers today, otherwise they'll wither."
+     }
+    ]
+   },
+   "dafür": {
+    "connectorOptions": [
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach"
+    ],
+    "extraWords": [
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "außerdem",
+     "sonst",
+     "danach"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-sonstige-daf-r-1-task",
+      "de": "Wir wollen den Sonnenaufgang sehen, dafür stehen wir früh auf.",
+      "text": "We want to see the sunrise; for that we're getting up early."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-daf-r-2-task",
+      "de": "Nächste Woche streichen wir die Küche, dafür brauchen wir noch Farbe.",
+      "text": "We're painting the kitchen next week; for that we still need paint."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-daf-r-3-task",
+      "de": "Die Wohnung ist klein, dafür ist sie sehr günstig.",
+      "text": "The flat is small, but in return it is very cheap."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-daf-r-4-task",
+      "de": "Ich habe wenig Zeit, dafür habe ich einen guten Plan.",
+      "text": "I have little time, but in return I have a good plan."
+     },
+     {
+      "id": "v3-b1-b2-61",
+      "de": "Das Zimmer hat keinen Balkon, dafür ist der Ausblick herrlich.",
+      "text": "The room has no balcony, but in return the view is wonderful."
+     }
+    ]
+   },
+   "ferner": {
+    "connectorOptions": [
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "sonst",
+     "danach",
+     "davor"
+    ],
+    "extraWords": [
+     "währenddessen",
+     "jedoch",
+     "dafür",
+     "ansonsten",
+     "also",
+     "deshalb",
+     "trotzdem",
+     "sonst",
+     "danach",
+     "davor"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-sonstige-ferner-1-task",
+      "de": "Wir brauchen einen Hammer, ferner brauchen wir Nägel.",
+      "text": "We need a hammer; furthermore, we need nails."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-ferner-2-task",
+      "de": "Der Vertrag regelt den Lohn, ferner nennt er die Arbeitszeiten.",
+      "text": "The contract sets the pay; furthermore, it states the working hours."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-ferner-3-task",
+      "de": "Der Kurs ist nützlich, ferner ist er kostenlos.",
+      "text": "The course is useful; furthermore, it is free."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-ferner-4-task",
+      "de": "Wir wiederholen Grammatik, ferner üben wir das Sprechen.",
+      "text": "We revise grammar; furthermore, we practise speaking."
+     },
+     {
+      "id": "v3-b1-b2-62",
+      "de": "Der Preis enthält das Frühstück, ferner sind alle Führungen inbegriffen.",
+      "text": "The price includes breakfast; furthermore, all guided tours are included."
+     }
+    ]
+   },
+   "beziehungsweise": {
+    "connectorOptions": [
+     "als",
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "jedoch"
+    ],
+    "extraWords": [
+     "aber",
+     "sondern",
+     "denn",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "als",
+     "statt",
+     "weil",
+     "damit"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-sonstige-beziehungsweise-1-task",
+      "de": "Tanja wohnt in München beziehungsweise am Rand von München.",
+      "text": "Tanja lives in Munich, or rather on the edge of Munich."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-beziehungsweise-2-task",
+      "de": "Lena und Max wohnen in Köln beziehungsweise Bonn.",
+      "text": "Lena and Max live in Cologne and Bonn respectively."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-beziehungsweise-3-task",
+      "de": "Wir suchen eine Mitarbeiterin beziehungsweise einen Mitarbeiter.",
+      "text": "We're looking for a female or a male employee."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-beziehungsweise-4-task",
+      "de": "Das Treffen ist online beziehungsweise in einem Videoanruf.",
+      "text": "The meeting is online, or rather in a video call."
+     },
+     {
+      "id": "v3-b1-b2-63",
+      "de": "Die Kinder sind sechs beziehungsweise neun Jahre alt.",
+      "text": "The children are six and nine years old respectively."
+     }
+    ]
+   },
+   "respektive": {
+    "connectorOptions": [
+     "weil",
+     "damit",
+     "obwohl",
+     "wenn",
+     "während",
+     "sodass",
+     "indem",
+     "wohingegen",
+     "als",
+     "dafür"
+    ],
+    "extraWords": [
+     "aber",
+     "sondern",
+     "denn",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "statt",
+     "weil",
+     "damit",
+     "obwohl"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-sonstige-respektive-1-task",
+      "de": "München erreichst du mit dem Flugzeug respektive mit der Bahn.",
+      "text": "You can get to Munich by plane or by rail."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-respektive-2-task",
+      "de": "Der Unterricht findet vor Ort respektive online statt.",
+      "text": "The class takes place on site or online."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-respektive-3-task",
+      "de": "Wir suchen eine Kandidatin respektive einen Kandidaten.",
+      "text": "We're looking for a female or a male candidate."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-respektive-4-task",
+      "de": "Er arbeitet im Büro respektive zu Hause.",
+      "text": "He works at the office or at home."
+     },
+     {
+      "id": "v3-b1-b2-64",
+      "de": "Der Kurs dauert drei respektive fünf Tage.",
+      "text": "The course lasts three or five days respectively."
+     }
+    ]
+   },
+   "sonst": {
+    "connectorOptions": [
+     "wenn",
+     "deshalb",
+     "also",
+     "trotzdem",
+     "außerdem",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür"
+    ],
+    "extraWords": [
+     "wenn",
+     "deshalb",
+     "also",
+     "trotzdem",
+     "außerdem",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionaladverbien-sonstige-sonst-1-task",
+      "de": "Stell die Milch in den Kühlschrank, sonst wird sie sauer.",
+      "text": "Put the milk in the fridge, or else it'll go off."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-sonst-2-task",
+      "de": "Du musst üben, sonst vergisst du die Regel.",
+      "text": "You have to practise, or else you'll forget the rule."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-sonst-3-task",
+      "de": "Beeil dich, sonst fährt der Bus ab.",
+      "text": "Hurry up, or else the bus will leave."
+     },
+     {
+      "id": "konjunktionaladverbien-sonstige-sonst-4-task",
+      "de": "Schreib das Wort auf, sonst vergisst du es.",
+      "text": "Write the word down, or else you'll forget it."
+     },
+     {
+      "id": "v3-b1-b2-65",
+      "de": "Schreib es dir auf, sonst vergisst du es wieder.",
+      "text": "Write it down, or else you'll forget it again."
+     }
+    ]
+   }
+  },
+  "C1-C2": {
+   "allein": {
+    "connectorOptions": [
+     "außer",
+     "ausgenommen",
+     "beziehungsweise",
+     "statt",
+     "ansonsten",
+     "geschweige denn",
+     "respektive",
+     "indes",
+     "indessen",
+     "gleichwie"
+    ],
+    "extraWords": [
+     "oder",
+     "sondern",
+     "denn",
+     "und",
+     "außer",
+     "ausgenommen",
+     "beziehungsweise",
+     "weil",
+     "damit",
+     "obwohl"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-2-allein-1-task",
+      "de": "Der Wille war da, allein die Kraft reichte nicht.",
+      "text": "The will was there, only the strength was not sufficient."
+     },
+     {
+      "id": "konjunktionen-a-z-2-allein-2-task",
+      "de": "Der Plan ist richtig, allein die Umsetzung ist schwierig.",
+      "text": "The plan is right, only putting it into practice is difficult."
+     },
+     {
+      "id": "konjunktionen-a-z-2-allein-3-task",
+      "de": "Die Lösung ist möglich, allein sie kostet viel Zeit.",
+      "text": "The solution is possible, only it takes a lot of time."
+     },
+     {
+      "id": "konjunktionen-a-z-2-allein-4-task",
+      "de": "Das Angebot klingt gut, allein mir fehlt das Geld.",
+      "text": "The offer sounds good, only I lack the money."
+     },
+     {
+      "id": "v3-c1-c2-01",
+      "de": "Er wollte helfen, allein ihm fehlte die Zeit.",
+      "text": "He wanted to help, only he lacked the time."
+     }
+    ]
+   },
+   "ausgenommen": {
+    "connectorOptions": [
+     "allein",
+     "beziehungsweise",
+     "statt",
+     "ansonsten",
+     "geschweige denn",
+     "respektive",
+     "indes",
+     "indessen",
+     "gleichwie",
+     "je ... desto"
+    ],
+    "extraWords": [
+     "oder",
+     "sondern",
+     "denn",
+     "und",
+     "allein",
+     "beziehungsweise",
+     "aber",
+     "damit",
+     "obwohl",
+     "wenn"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-2-ausgenommen-1-task",
+      "de": "Alle können teilnehmen, ausgenommen Kinder unter sechs Jahren.",
+      "text": "Everyone can take part, with the exception of children under six."
+     },
+     {
+      "id": "konjunktionen-a-z-2-ausgenommen-2-task",
+      "de": "Wir gehen spazieren, ausgenommen es regnet.",
+      "text": "We'll go for a walk, except if it rains."
+     },
+     {
+      "id": "konjunktionen-a-z-2-ausgenommen-3-task",
+      "de": "Petra stimmt allen zu, ausgenommen du bist dagegen.",
+      "text": "Petra agrees with everyone, except if you are against it."
+     },
+     {
+      "id": "konjunktionen-a-z-2-ausgenommen-4-task",
+      "de": "Die Bibliothek ist täglich geöffnet, ausgenommen an Feiertagen.",
+      "text": "The library is open daily, with the exception of public holidays."
+     },
+     {
+      "id": "training-connector-gap-c1-c2-02",
+      "de": "Die Regel gilt für alle, ausgenommen den Vorsitzenden.",
+      "text": "The rule applies to everyone, with the exception of the chairman."
+     },
+     {
+      "id": "v3-c1-c2-02",
+      "de": "Das Museum zeigt alle Werke, ausgenommen einige empfindliche Zeichnungen.",
+      "text": "The museum is showing all the works, with the exception of a few delicate drawings."
+     }
+    ]
+   },
+   "außer": {
+    "connectorOptions": [
+     "allein",
+     "beziehungsweise",
+     "statt",
+     "ansonsten",
+     "geschweige denn",
+     "respektive",
+     "indes",
+     "indessen",
+     "gleichwie",
+     "je ... desto"
+    ],
+    "extraWords": [
+     "sondern",
+     "denn",
+     "und",
+     "allein",
+     "beziehungsweise",
+     "aber",
+     "oder",
+     "obwohl",
+     "wenn",
+     "während"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-2-au-er-1-task",
+      "de": "Wir fahren ans Meer, außer es stürmt.",
+      "text": "We're going to the seaside unless there's a storm."
+     },
+     {
+      "id": "konjunktionen-a-z-2-au-er-2-task",
+      "de": "Ich nehme den Zug, außer du holst mich ab.",
+      "text": "I'll take the train unless you pick me up."
+     },
+     {
+      "id": "konjunktionen-a-z-2-au-er-3-task",
+      "de": "Sie fährt mit dem Rad, außer wenn es schneit.",
+      "text": "She goes by bike, except when it's snowing."
+     },
+     {
+      "id": "konjunktionen-a-z-2-au-er-4-task",
+      "de": "Über den Unfall weiß man nichts, außer dass niemand verletzt wurde.",
+      "text": "Nothing is known about the accident, except that nobody was hurt."
+     },
+     {
+      "id": "training-connector-gap-c1-c2-03",
+      "de": "Der Vertrag verlängert sich, außer eine Partei kündigt rechtzeitig.",
+      "text": "The contract is extended unless one party gives notice in time."
+     },
+     {
+      "id": "v3-c1-c2-03",
+      "de": "Niemand kannte das Passwort, außer dem Administrator.",
+      "text": "Nobody knew the password except the administrator."
+     }
+    ]
+   },
+   "geschweige denn": {
+    "connectorOptions": [
+     "außer",
+     "allein",
+     "ausgenommen",
+     "beziehungsweise",
+     "statt",
+     "ansonsten",
+     "respektive",
+     "indes",
+     "indessen",
+     "gleichwie"
+    ],
+    "extraWords": [
+     "und",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "beziehungsweise",
+     "aber",
+     "oder",
+     "sondern",
+     "wenn",
+     "während"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-2-geschweige-denn-1-task",
+      "de": "Ich habe keine Zeit, geschweige denn genug Energie.",
+      "text": "I have no time, let alone enough energy."
+     },
+     {
+      "id": "konjunktionen-a-z-2-geschweige-denn-2-task",
+      "de": "Er kann kaum lesen, geschweige denn lange Texte schreiben.",
+      "text": "He can hardly read, let alone write long texts."
+     },
+     {
+      "id": "konjunktionen-a-z-2-geschweige-denn-3-task",
+      "de": "Wir haben kein Auto, geschweige denn ein großes Haus.",
+      "text": "We don't have a car, let alone a big house."
+     },
+     {
+      "id": "konjunktionen-a-z-2-geschweige-denn-4-task",
+      "de": "Sie versteht A1 noch nicht, geschweige denn B2.",
+      "text": "She doesn't understand A1 yet, let alone B2."
+     },
+     {
+      "id": "training-connector-gap-c1-c2-04",
+      "de": "Ich habe keine Zeit für eine Pause, geschweige denn für Urlaub.",
+      "text": "I have no time for a break, let alone for a holiday."
+     },
+     {
+      "id": "007",
+      "de": "Er hatte kaum Zeit zum Frühstücken, geschweige denn zum Zeitunglesen.",
+      "text": "He hardly had time for breakfast, let alone for reading the paper."
+     },
+     {
+      "id": "v3-c1-c2-04",
+      "de": "Sie kann kaum stehen, geschweige denn tanzen.",
+      "text": "She can hardly stand, let alone dance."
+     }
+    ]
+   },
+   "beziehungsweise": {
+    "connectorOptions": [
+     "außer",
+     "allein",
+     "ausgenommen",
+     "statt",
+     "ansonsten",
+     "indes",
+     "indessen",
+     "gleichwie",
+     "geschweige denn",
+     "je ... desto"
+    ],
+    "extraWords": [
+     "außer",
+     "allein",
+     "ausgenommen",
+     "aber",
+     "sondern",
+     "denn",
+     "während",
+     "sodass",
+     "indem",
+     "bevor"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-2-beziehungsweise-1-task",
+      "de": "Ich wohne in Wien beziehungsweise im Randgebiet von Wien.",
+      "text": "I live in Vienna, or rather on the outskirts of Vienna."
+     },
+     {
+      "id": "konjunktionen-a-z-2-beziehungsweise-2-task",
+      "de": "Die Kurse finden Montag beziehungsweise Dienstag statt.",
+      "text": "The courses take place on Monday or Tuesday."
+     },
+     {
+      "id": "konjunktionen-a-z-2-beziehungsweise-3-task",
+      "de": "Wir suchen eine Lehrerin beziehungsweise einen Lehrer.",
+      "text": "We're looking for a female or a male teacher."
+     },
+     {
+      "id": "konjunktionen-a-z-2-beziehungsweise-4-task",
+      "de": "Er arbeitet online beziehungsweise im Homeoffice.",
+      "text": "He works online, or rather from home."
+     },
+     {
+      "id": "v3-c1-c2-05",
+      "de": "Die Anträge werden am Montag beziehungsweise am Dienstag bearbeitet.",
+      "text": "The applications are processed on Monday or on Tuesday."
+     }
+    ]
+   },
+   "respektive": {
+    "connectorOptions": [
+     "außer",
+     "allein",
+     "ausgenommen",
+     "statt",
+     "ansonsten",
+     "indes",
+     "indessen",
+     "gleichwie",
+     "geschweige denn",
+     "je ... desto"
+    ],
+    "extraWords": [
+     "außer",
+     "allein",
+     "ausgenommen",
+     "aber",
+     "sondern",
+     "denn",
+     "sodass",
+     "indem",
+     "bevor",
+     "nachdem"
+    ],
+    "sentences": [
+     {
+      "id": "konjunktionen-a-z-2-respektive-1-task",
+      "de": "Ich wohne in Wien respektive im Randgebiet von Wien.",
+      "text": "I live in Vienna, or more precisely on the outskirts of Vienna."
+     },
+     {
+      "id": "konjunktionen-a-z-2-respektive-2-task",
+      "de": "Die Kurse finden Montag respektive Dienstag statt.",
+      "text": "The courses take place on Monday or on Tuesday."
+     },
+     {
+      "id": "konjunktionen-a-z-2-respektive-3-task",
+      "de": "Wir suchen eine Lehrerin respektive einen Lehrer.",
+      "text": "We're looking for a woman teacher or a man."
+     },
+     {
+      "id": "konjunktionen-a-z-2-respektive-4-task",
+      "de": "Er arbeitet online respektive im Homeoffice.",
+      "text": "He works online, or more precisely from home."
+     },
+     {
+      "id": "v3-c1-c2-06",
+      "de": "Die beiden Besten erhalten Gold respektive Silber.",
+      "text": "The best two receive gold and silver respectively."
+     }
+    ]
+   },
+   "indes": {
+    "connectorOptions": [
+     "statt",
+     "allein",
+     "ausgenommen",
+     "beziehungsweise",
+     "außer",
+     "ansonsten",
+     "gleichwie",
+     "geschweige denn",
+     "respektive",
+     "je ... desto"
+    ],
+    "extraWords": [
+     "indem",
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "sobald",
+     "als",
+     "statt",
+     "weil"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-weitere-indes-1-task",
+      "de": "Indes ich arbeitete, las er ein Buch.",
+      "text": "While I was working, he was reading a book."
+     },
+     {
+      "id": "subjunktionen-weitere-indes-2-task",
+      "de": "Indes sie kochte, räumte er die Küche auf.",
+      "text": "While she was cooking, he tidied up the kitchen."
+     },
+     {
+      "id": "subjunktionen-weitere-indes-3-task",
+      "de": "Indes sie den Brief schrieb, wartete er draußen.",
+      "text": "While she was writing the letter, he waited outside."
+     },
+     {
+      "id": "subjunktionen-weitere-indes-4-task",
+      "de": "Indes der Zug stand, stiegen die Fahrgäste aus.",
+      "text": "While the train was standing, the passengers got off."
+     },
+     {
+      "id": "008",
+      "de": "Die Nachfrage steigt, die Preise bleiben indes stabil.",
+      "text": "Demand is rising; prices, however, remain stable."
+     },
+     {
+      "id": "v3-c1-c2-07",
+      "de": "Der Vertrag war unterschrieben, die Zweifel blieben indes bestehen.",
+      "text": "The contract had been signed; the doubts, however, remained."
+     }
+    ]
+   },
+   "indessen": {
+    "connectorOptions": [
+     "statt",
+     "ausgenommen",
+     "beziehungsweise",
+     "außer",
+     "allein",
+     "ansonsten",
+     "gleichwie",
+     "geschweige denn",
+     "respektive",
+     "je ... desto"
+    ],
+    "extraWords": [
+     "bevor",
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "sobald",
+     "als",
+     "statt",
+     "weil",
+     "damit"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-weitere-indessen-1-task",
+      "de": "Indessen ich lernte, trank Maria Kaffee.",
+      "text": "While I was studying, Maria was drinking coffee."
+     },
+     {
+      "id": "subjunktionen-weitere-indessen-2-task",
+      "de": "Indessen die Kinder spielten, kochten die Eltern.",
+      "text": "While the children were playing, the parents were cooking."
+     },
+     {
+      "id": "subjunktionen-weitere-indessen-3-task",
+      "de": "Indessen ich die Antwort prüfte, las sie die Regel.",
+      "text": "While I was checking the answer, she was reading the rule."
+     },
+     {
+      "id": "subjunktionen-weitere-indessen-4-task",
+      "de": "Indessen er sprach, machte ich Notizen.",
+      "text": "While he was speaking, I took notes."
+     },
+     {
+      "id": "v3-c1-c2-08",
+      "de": "Alle lobten das Projekt, die Finanzierung blieb indessen offen.",
+      "text": "Everyone praised the project; the funding, however, remained open."
+     }
+    ]
+   },
+   "statt": {
+    "connectorOptions": [
+     "beziehungsweise",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "ansonsten",
+     "gleichwie",
+     "geschweige denn",
+     "respektive",
+     "indes",
+     "indessen"
+    ],
+    "extraWords": [
+     "nachdem",
+     "ob",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "als",
+     "weil",
+     "damit",
+     "obwohl"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-weitere-statt-1-task",
+      "de": "Statt dass sie wartete, ging sie nach Hause.",
+      "text": "Instead of waiting, she went home."
+     },
+     {
+      "id": "subjunktionen-weitere-statt-2-task",
+      "de": "Statt zu schlafen, lernte er weiter.",
+      "text": "Instead of sleeping, he kept studying."
+     },
+     {
+      "id": "subjunktionen-weitere-statt-3-task",
+      "de": "Statt dass wir den Bus nahmen, gingen wir zu Fuß.",
+      "text": "Instead of taking the bus, we walked."
+     },
+     {
+      "id": "subjunktionen-weitere-statt-4-task",
+      "de": "Statt Kaffee zu trinken, trinke ich Tee.",
+      "text": "Instead of drinking coffee, I drink tea."
+     },
+     {
+      "id": "v3-c1-c2-09",
+      "de": "Er schrieb einen langen Brief, statt kurz anzurufen.",
+      "text": "He wrote a long letter instead of making a quick call."
+     }
+    ]
+   },
+   "gleichwie": {
+    "connectorOptions": [
+     "statt",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "beziehungsweise",
+     "ansonsten",
+     "geschweige denn",
+     "respektive",
+     "indes",
+     "indessen"
+    ],
+    "extraWords": [
+     "da",
+     "ob",
+     "denn",
+     "weil",
+     "als",
+     "dass",
+     "bis",
+     "wohingegen",
+     "sobald",
+     "statt"
+    ],
+    "sentences": [
+     {
+      "id": "subjunktionen-weitere-gleichwie-1-task",
+      "de": "Gleichwie der Vater wurde auch der Sohn Arzt.",
+      "text": "Just like his father, the son also became a doctor."
+     },
+     {
+      "id": "subjunktionen-weitere-gleichwie-2-task",
+      "de": "Gleichwie ein Vogel wollte sie frei sein.",
+      "text": "Just like a bird, she wanted to be free."
+     },
+     {
+      "id": "subjunktionen-weitere-gleichwie-3-task",
+      "de": "Gleichwie im Märchen ging am Ende alles gut aus.",
+      "text": "Just as in a fairy tale, everything turned out well in the end."
+     },
+     {
+      "id": "subjunktionen-weitere-gleichwie-4-task",
+      "de": "Gleichwie ein Löwe kämpfte er um sein Recht.",
+      "text": "Just like a lion, he fought for his rights."
+     },
+     {
+      "id": "v3-c1-c2-10",
+      "de": "Sie schwieg, gleichwie ihr Bruder geschwiegen hatte.",
+      "text": "She stayed silent, just as her brother had stayed silent."
+     }
+    ]
+   },
+   "ansonsten": {
+    "connectorOptions": [
+     "statt",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "beziehungsweise",
+     "geschweige denn",
+     "respektive",
+     "indes",
+     "indessen",
+     "gleichwie"
+    ],
+    "extraWords": [
+     "wenn",
+     "deshalb",
+     "also",
+     "trotzdem",
+     "außerdem",
+     "danach",
+     "davor",
+     "währenddessen",
+     "jedoch",
+     "dafür"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-c1-c2-01",
+      "de": "Speichern Sie die Datei, ansonsten gehen die Änderungen verloren.",
+      "text": "Save the file, otherwise the changes will be lost."
+     },
+     {
+      "id": "v3-c1-c2-11",
+      "de": "Reichen Sie die Unterlagen bis Freitag ein, ansonsten verfällt der Anspruch.",
+      "text": "Submit the documents by Friday, otherwise the claim will lapse."
+     }
+    ]
+   },
+   "je ... desto": {
+    "connectorOptions": [
+     "statt",
+     "außer",
+     "allein",
+     "ausgenommen",
+     "beziehungsweise",
+     "ansonsten",
+     "geschweige denn",
+     "respektive",
+     "indes",
+     "indessen"
+    ],
+    "extraWords": [
+     "sowohl",
+     "als",
+     "auch",
+     "weder",
+     "noch",
+     "zwar",
+     "aber",
+     "einerseits",
+     "andererseits",
+     "entweder"
+    ],
+    "sentences": [
+     {
+      "id": "training-connector-gap-c1-c2-05",
+      "de": "Je genauer man hinsieht, desto mehr Details erkennt man.",
+      "text": "The more closely you look, the more details you notice."
+     },
+     {
+      "id": "v3-c1-c2-12",
+      "de": "Je komplexer ein Text ist, desto wichtiger werden klare Verknüpfungen.",
+      "text": "The more complex a text is, the more important clear links become."
+     }
+    ]
+   }
+  }
+ }
+}
