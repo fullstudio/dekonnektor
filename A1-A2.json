@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "level": "A1-A2",
   "connectors": {
     "außer": {
@@ -28,23 +28,36 @@
           "id": "training-connector-gap-27",
           "de": "Ich bringe Brot mit, außer du hast schon welches gekauft.",
           "ru": "Я принесу хлеб, если только ты уже не купил."
+        },
+        {
+          "id": "v3-a1-a2-01",
+          "de": "Alle Läden sind zu, außer der Bäckerei am Bahnhof.",
+          "ru": "Все магазины закрыты, кроме пекарни у вокзала."
         }
       ],
       "connectorOptions": [
-        "weil",
-        "obwohl",
+        "aber",
+        "oder",
+        "sondern",
         "denn",
         "und",
-        "oder",
-        "aber"
+        "weil",
+        "damit",
+        "obwohl",
+        "sodass",
+        "bevor"
       ],
       "extraWords": [
-        "weil",
         "aber",
-        "denn",
-        "sondern",
         "oder",
-        "deshalb"
+        "sondern",
+        "denn",
+        "und",
+        "allein",
+        "beziehungsweise",
+        "weil",
+        "damit",
+        "obwohl"
       ]
     },
     "aber": {
@@ -78,23 +91,36 @@
           "id": "002",
           "de": "Das Zimmer ist klein, aber es hat einen Balkon.",
           "ru": "Комната маленькая, но в ней есть балкон."
+        },
+        {
+          "id": "v3-a1-a2-02",
+          "de": "Der Pullover ist schön, aber er ist mir zu groß.",
+          "ru": "Свитер красивый, но он мне велик."
         }
       ],
       "connectorOptions": [
         "sondern",
+        "oder",
         "denn",
-        "deshalb",
-        "außer",
         "und",
-        "oder"
+        "außer",
+        "damit",
+        "obwohl",
+        "sodass",
+        "bevor",
+        "nachdem"
       ],
       "extraWords": [
-        "oder",
         "sondern",
-        "und",
+        "oder",
         "denn",
-        "deshalb",
-        "außer"
+        "und",
+        "außer",
+        "ausgenommen",
+        "beziehungsweise",
+        "damit",
+        "obwohl",
+        "wenn"
       ]
     },
     "oder": {
@@ -128,23 +154,36 @@
           "id": "001",
           "de": "Möchtest du am Fenster oder am Gang sitzen?",
           "ru": "Ты хочешь сидеть у окна или у прохода?"
+        },
+        {
+          "id": "v3-a1-a2-03",
+          "de": "Kochen wir heute selbst oder bestellen wir eine Pizza?",
+          "ru": "Мы сегодня готовим сами или закажем пиццу?"
         }
       ],
       "connectorOptions": [
-        "und",
-        "aber",
         "sondern",
-        "außer",
         "denn",
-        "doch"
+        "und",
+        "außer",
+        "aber",
+        "obwohl",
+        "sodass",
+        "bevor",
+        "nachdem",
+        "ob"
       ],
       "extraWords": [
-        "weil",
-        "deshalb",
-        "trotzdem",
+        "sondern",
+        "denn",
         "und",
+        "außer",
+        "allein",
+        "ausgenommen",
         "aber",
-        "sondern"
+        "obwohl",
+        "wenn",
+        "während"
       ]
     },
     "sondern": {
@@ -173,23 +212,36 @@
           "id": "training-connector-gap-17",
           "de": "Ich trinke keinen Kaffee, sondern Tee.",
           "ru": "Я не пью кофе, а чай."
+        },
+        {
+          "id": "v3-a1-a2-04",
+          "de": "Der Termin ist nicht am Montag, sondern am Mittwoch.",
+          "ru": "Встреча не в понедельник, а в среду."
         }
       ],
       "connectorOptions": [
         "aber",
         "oder",
+        "denn",
         "und",
         "außer",
-        "denn",
-        "doch"
+        "sodass",
+        "bevor",
+        "nachdem",
+        "ob",
+        "dass"
       ],
       "extraWords": [
-        "weil",
-        "deshalb",
-        "trotzdem",
         "aber",
         "oder",
-        "und"
+        "denn",
+        "und",
+        "außer",
+        "allein",
+        "ausgenommen",
+        "beziehungsweise",
+        "wenn",
+        "während"
       ]
     },
     "und": {
@@ -211,30 +263,43 @@
         },
         {
           "id": "konjunktionen-a-z-1-und-4-task",
-          "de": "Die Musik wurde lauter und lauter.",
-          "ru": "Музыка становилась все громче и громче."
+          "de": "Der Sturm wurde stärker und stärker.",
+          "ru": "Буря становилась всё сильнее и сильнее."
         },
         {
           "id": "training-connector-gap-20",
           "de": "Maria lernt Deutsch und hört Podcasts.",
           "ru": "Мария учит немецкий и слушает подкасты."
+        },
+        {
+          "id": "v3-a1-a2-05",
+          "de": "Meine Schwester studiert in Graz und arbeitet am Wochenende.",
+          "ru": "Моя сестра учится в Граце и работает по выходным."
         }
       ],
       "connectorOptions": [
-        "oder",
-        "aber",
-        "denn",
         "außer",
-        "doch",
-        "sondern"
+        "aber",
+        "oder",
+        "sondern",
+        "denn",
+        "sodass",
+        "bevor",
+        "nachdem",
+        "ob",
+        "dass"
       ],
       "extraWords": [
-        "weil",
-        "deshalb",
-        "trotzdem",
-        "oder",
+        "außer",
+        "allein",
+        "ausgenommen",
         "aber",
-        "denn"
+        "oder",
+        "sondern",
+        "denn",
+        "während",
+        "sodass",
+        "indem"
       ]
     },
     "denn": {
@@ -263,23 +328,36 @@
           "id": "training-connector-gap-02",
           "de": "Wir öffnen das Fenster, denn es ist warm.",
           "ru": "Мы открываем окно, ведь тепло."
+        },
+        {
+          "id": "v3-a1-a2-06",
+          "de": "Ich nehme den Regenschirm mit, denn am Abend soll es regnen.",
+          "ru": "Я беру с собой зонт, потому что вечером обещают дождь."
         }
       ],
       "connectorOptions": [
         "weil",
         "deshalb",
-        "obwohl",
         "außer",
-        "und",
-        "oder"
-      ],
-      "extraWords": [
         "aber",
         "oder",
         "sondern",
+        "und",
+        "sodass",
+        "bevor",
+        "nachdem"
+      ],
+      "extraWords": [
         "weil",
         "deshalb",
-        "obwohl"
+        "außer",
+        "allein",
+        "ausgenommen",
+        "beziehungsweise",
+        "aber",
+        "oder",
+        "sondern",
+        "und"
       ]
     },
     "doch": {
@@ -303,23 +381,36 @@
           "id": "konjunktionen-a-z-1-doch-4-task",
           "de": "Das Zimmer ist klein, doch es ist sehr gemütlich.",
           "ru": "Комната маленькая, но она очень уютная."
+        },
+        {
+          "id": "v3-a1-a2-07",
+          "de": "Er sucht seit Wochen eine Wohnung, doch er findet nichts.",
+          "ru": "Он уже несколько недель ищет квартиру, но ничего не находит."
         }
       ],
       "connectorOptions": [
-        "außer",
-        "denn",
-        "und",
-        "oder",
-        "aber",
-        "sondern"
-      ],
-      "extraWords": [
-        "aber",
         "oder",
         "sondern",
-        "außer",
         "denn",
-        "und"
+        "und",
+        "außer",
+        "bevor",
+        "nachdem",
+        "ob",
+        "dass",
+        "bis"
+      ],
+      "extraWords": [
+        "ausgenommen",
+        "beziehungsweise",
+        "oder",
+        "sondern",
+        "denn",
+        "und",
+        "außer",
+        "indem",
+        "bevor",
+        "nachdem"
       ]
     },
     "weil": {
@@ -328,23 +419,36 @@
           "id": "training-connector-gap-01",
           "de": "Ich trage einen Mantel, weil es kalt ist.",
           "ru": "Я ношу пальто, потому что холодно."
+        },
+        {
+          "id": "v3-a1-a2-08",
+          "de": "Das Baby weint, weil es Hunger hat.",
+          "ru": "Малыш плачет, потому что он голоден."
         }
       ],
       "connectorOptions": [
         "denn",
         "deshalb",
-        "trotzdem",
-        "obwohl",
-        "damit",
-        "sodass"
+        "bevor",
+        "nachdem",
+        "ob",
+        "dass",
+        "bis",
+        "sobald",
+        "als",
+        "damit"
       ],
       "extraWords": [
         "denn",
         "deshalb",
-        "trotzdem",
-        "obwohl",
-        "damit",
-        "sodass"
+        "bevor",
+        "nachdem",
+        "ob",
+        "dass",
+        "bis",
+        "wohingegen",
+        "sobald",
+        "als"
       ]
     },
     "deshalb": {
@@ -353,23 +457,36 @@
           "id": "training-connector-gap-03",
           "de": "Der Bus hat Verspätung, deshalb warten wir.",
           "ru": "Автобус опаздывает, поэтому мы ждем."
+        },
+        {
+          "id": "v3-a1-a2-09",
+          "de": "Der Akku ist leer, deshalb suche ich ein Ladegerät.",
+          "ru": "Аккумулятор сел, поэтому я ищу зарядку."
         }
       ],
       "connectorOptions": [
         "weil",
-        "denn",
-        "obwohl",
         "trotzdem",
+        "nachdem",
+        "ob",
+        "dass",
+        "bis",
+        "sobald",
+        "als",
         "damit",
-        "sodass"
+        "obwohl"
       ],
       "extraWords": [
         "weil",
-        "denn",
-        "obwohl",
         "trotzdem",
-        "damit",
-        "sodass"
+        "dafür",
+        "ansonsten",
+        "außerdem",
+        "sonst",
+        "danach",
+        "davor",
+        "währenddessen",
+        "jedoch"
       ]
     },
     "trotzdem": {
@@ -378,23 +495,36 @@
           "id": "training-connector-gap-04",
           "de": "Es regnet, trotzdem gehen wir spazieren.",
           "ru": "Идет дождь, несмотря на это мы гуляем."
+        },
+        {
+          "id": "v3-a1-a2-10",
+          "de": "Die Suppe ist noch heiß, trotzdem isst er sie schon.",
+          "ru": "Суп ещё горячий, и всё-таки он его уже ест."
         }
       ],
       "connectorOptions": [
         "obwohl",
+        "deshalb",
+        "ob",
+        "dass",
+        "bis",
+        "sobald",
+        "als",
         "weil",
         "damit",
-        "denn",
-        "deshalb",
         "sodass"
       ],
       "extraWords": [
         "obwohl",
-        "weil",
-        "damit",
-        "denn",
         "deshalb",
-        "sodass"
+        "ansonsten",
+        "also",
+        "außerdem",
+        "sonst",
+        "danach",
+        "davor",
+        "währenddessen",
+        "dafür"
       ]
     },
     "damit": {
@@ -403,23 +533,36 @@
           "id": "training-connector-gap-06",
           "de": "Ich lerne Deutsch, damit ich besser sprechen kann.",
           "ru": "Я учу немецкий, чтобы лучше говорить."
+        },
+        {
+          "id": "v3-a1-a2-11",
+          "de": "Ich stelle den Wecker, damit ich nicht verschlafe.",
+          "ru": "Я ставлю будильник, чтобы не проспать."
         }
       ],
       "connectorOptions": [
         "weil",
-        "sodass",
-        "denn",
         "deshalb",
-        "trotzdem",
-        "obwohl"
+        "dass",
+        "bis",
+        "sobald",
+        "als",
+        "obwohl",
+        "bevor",
+        "nachdem",
+        "ob"
       ],
       "extraWords": [
         "weil",
-        "sodass",
-        "denn",
         "deshalb",
-        "trotzdem",
-        "obwohl"
+        "dass",
+        "bis",
+        "wohingegen",
+        "sobald",
+        "als",
+        "statt",
+        "obwohl",
+        "wenn"
       ]
     },
     "sodass": {
@@ -428,23 +571,36 @@
           "id": "training-connector-gap-07",
           "de": "Ich spreche langsam, sodass mich alle verstehen.",
           "ru": "Я говорю медленно, так что все меня понимают."
+        },
+        {
+          "id": "v3-a1-a2-12",
+          "de": "Der Zug fiel aus, sodass wir ein Taxi nahmen.",
+          "ru": "Поезд отменили, так что мы взяли такси."
         }
       ],
       "connectorOptions": [
-        "damit",
-        "weil",
-        "obwohl",
-        "denn",
         "deshalb",
-        "trotzdem"
+        "weil",
+        "bis",
+        "sobald",
+        "als",
+        "obwohl",
+        "bevor",
+        "nachdem",
+        "ob",
+        "dass"
       ],
       "extraWords": [
-        "damit",
-        "weil",
-        "obwohl",
-        "denn",
         "deshalb",
-        "trotzdem"
+        "weil",
+        "bis",
+        "wohingegen",
+        "sobald",
+        "als",
+        "statt",
+        "obwohl",
+        "wenn",
+        "während"
       ]
     },
     "als": {
@@ -473,23 +629,36 @@
           "id": "subjunktionen-inhalt-frage-als-4-task",
           "de": "Als ich ankam, waren alle schon da.",
           "ru": "Когда я приехал, все уже были там."
+        },
+        {
+          "id": "v3-a1-a2-13",
+          "de": "Als es klingelte, stand ich unter der Dusche.",
+          "ru": "Когда позвонили в дверь, я стоял под душем."
         }
       ],
       "connectorOptions": [
-        "ob",
         "weil",
-        "denn",
-        "deshalb",
-        "trotzdem",
-        "obwohl"
-      ],
-      "extraWords": [
-        "wenn",
+        "damit",
+        "obwohl",
+        "sodass",
+        "bevor",
         "ob",
         "dass",
-        "weil",
+        "bis",
         "denn",
-        "deshalb"
+        "und"
+      ],
+      "extraWords": [
+        "wohingegen",
+        "statt",
+        "weil",
+        "damit",
+        "obwohl",
+        "wenn",
+        "während",
+        "sodass",
+        "indem",
+        "bevor"
       ]
     },
     "ob": {
@@ -518,23 +687,36 @@
           "id": "subjunktionen-inhalt-frage-ob-4-task",
           "de": "Er prüft, ob der Bus schon da ist.",
           "ru": "Он проверяет, приехал ли уже автобус."
+        },
+        {
+          "id": "v3-a1-a2-14",
+          "de": "Kannst du nachsehen, ob die Tür abgeschlossen ist?",
+          "ru": "Можешь посмотреть, заперта ли дверь?"
         }
       ],
       "connectorOptions": [
-        "weil",
         "dass",
-        "denn",
-        "deshalb",
-        "trotzdem",
-        "obwohl"
+        "sobald",
+        "als",
+        "weil",
+        "damit",
+        "obwohl",
+        "sodass",
+        "bevor",
+        "nachdem",
+        "bis"
       ],
       "extraWords": [
         "dass",
-        "wenn",
-        "denn",
+        "sobald",
         "als",
+        "statt",
         "weil",
-        "deshalb"
+        "damit",
+        "obwohl",
+        "wenn",
+        "während",
+        "sodass"
       ]
     },
     "dass": {
@@ -563,23 +745,36 @@
           "id": "subjunktionen-inhalt-frage-dass-4-task",
           "de": "Ich glaube, dass diese Regel nützlich ist.",
           "ru": "Я думаю, что это правило полезное."
+        },
+        {
+          "id": "v3-a1-a2-15",
+          "de": "Ich hoffe, dass dir das Geschenk gefällt.",
+          "ru": "Я надеюсь, что подарок тебе понравится."
         }
       ],
       "connectorOptions": [
         "ob",
+        "als",
         "weil",
-        "denn",
-        "deshalb",
-        "trotzdem",
-        "obwohl"
+        "damit",
+        "obwohl",
+        "sodass",
+        "bevor",
+        "nachdem",
+        "bis",
+        "sobald"
       ],
       "extraWords": [
         "ob",
         "als",
+        "statt",
         "weil",
-        "denn",
-        "deshalb",
-        "trotzdem"
+        "damit",
+        "obwohl",
+        "wenn",
+        "während",
+        "sodass",
+        "indem"
       ]
     },
     "da": {
@@ -588,23 +783,36 @@
           "id": "training-connector-gap-35",
           "de": "Ich rufe später an, da ich keine Zeit habe.",
           "ru": "Поскольку у меня нет времени, я звоню позже."
+        },
+        {
+          "id": "v3-a1-a2-16",
+          "de": "Da der Laden schon geschlossen war, gingen wir wieder nach Hause.",
+          "ru": "Так как магазин был уже закрыт, мы пошли обратно домой."
         }
       ],
       "connectorOptions": [
         "denn",
         "deshalb",
-        "trotzdem",
-        "weil",
+        "damit",
         "obwohl",
-        "damit"
+        "sodass",
+        "bevor",
+        "nachdem",
+        "ob",
+        "dass",
+        "bis"
       ],
       "extraWords": [
         "denn",
         "deshalb",
-        "trotzdem",
-        "weil",
+        "statt",
+        "damit",
         "obwohl",
-        "damit"
+        "wenn",
+        "während",
+        "sodass",
+        "indem",
+        "bevor"
       ]
     },
     "obwohl": {
@@ -613,31 +821,44 @@
           "id": "training-connector-gap-36",
           "de": "Ich helfe dir, obwohl ich wenig Zeit habe.",
           "ru": "Я помогу тебе, хотя у меня мало времени."
+        },
+        {
+          "id": "v3-a1-a2-17",
+          "de": "Obwohl das Wasser kalt ist, schwimmen die Kinder im See.",
+          "ru": "Хотя вода холодная, дети плавают в озере."
         }
       ],
       "connectorOptions": [
+        "trotzdem",
         "weil",
         "damit",
-        "denn",
-        "deshalb",
-        "trotzdem",
-        "sodass"
+        "sodass",
+        "bevor",
+        "nachdem",
+        "ob",
+        "dass",
+        "bis",
+        "sobald"
       ],
       "extraWords": [
+        "trotzdem",
         "weil",
         "damit",
-        "denn",
-        "deshalb",
-        "trotzdem",
-        "sodass"
+        "wenn",
+        "während",
+        "sodass",
+        "indem",
+        "bevor",
+        "nachdem",
+        "ob"
       ]
     },
     "bevor": {
       "sentences": [
         {
           "id": "subjunktionen-zeit-1-bevor-1-task",
-          "de": "Ich packe die Koffer, bevor ich in den Urlaub fahre.",
-          "ru": "Я собираю чемоданы, прежде чем я еду в отпуск."
+          "de": "Ich lese den Vertrag genau, bevor ich ihn unterschreibe.",
+          "ru": "Я внимательно читаю договор, прежде чем его подписать."
         },
         {
           "id": "subjunktionen-zeit-1-bevor-2-task",
@@ -653,31 +874,44 @@
           "id": "subjunktionen-zeit-1-bevor-4-task",
           "de": "Ruf mich an, bevor du gehst.",
           "ru": "Позвони мне, прежде чем ты уйдешь."
+        },
+        {
+          "id": "v3-a1-a2-18",
+          "de": "Bevor wir losfahren, prüfe ich die Reifen.",
+          "ru": "Перед тем как мы поедем, я проверю шины."
         }
       ],
       "connectorOptions": [
-        "ehe",
-        "bis",
         "nachdem",
+        "damit",
+        "obwohl",
+        "sodass",
+        "ob",
+        "dass",
         "sobald",
-        "außer",
+        "als",
+        "weil",
         "aber"
       ],
       "extraWords": [
-        "ehe",
-        "bis",
+        "davor",
         "nachdem",
+        "damit",
+        "obwohl",
         "wenn",
-        "danach",
-        "weil"
+        "während",
+        "sodass",
+        "indem",
+        "ob",
+        "dass"
       ]
     },
     "ehe": {
       "sentences": [
         {
           "id": "subjunktionen-zeit-1-ehe-1-task",
-          "de": "Ich packe die Koffer, ehe ich in den Urlaub fahre.",
-          "ru": "Я собираю чемоданы, прежде чем я еду в отпуск."
+          "de": "Ich spüle das Geschirr, ehe die Gäste kommen.",
+          "ru": "Я мою посуду, прежде чем придут гости."
         },
         {
           "id": "subjunktionen-zeit-1-ehe-2-task",
@@ -693,23 +927,36 @@
           "id": "subjunktionen-zeit-1-ehe-4-task",
           "de": "Ich prüfe die Antwort, ehe ich sie schicke.",
           "ru": "Я проверяю ответ, прежде чем отправлю его."
+        },
+        {
+          "id": "v3-a1-a2-19",
+          "de": "Mach das Fenster zu, ehe es regnet.",
+          "ru": "Закрой окно, прежде чем пойдёт дождь."
         }
       ],
       "connectorOptions": [
-        "bevor",
-        "bis",
+        "obwohl",
+        "sodass",
         "nachdem",
+        "ob",
+        "dass",
         "sobald",
-        "außer",
+        "als",
+        "weil",
+        "damit",
         "aber"
       ],
       "extraWords": [
-        "bevor",
-        "bis",
-        "nachdem",
+        "obwohl",
         "wenn",
-        "danach",
-        "weil"
+        "während",
+        "sodass",
+        "indem",
+        "nachdem",
+        "ob",
+        "dass",
+        "wohingegen",
+        "sobald"
       ]
     },
     "bis": {
@@ -733,23 +980,36 @@
           "id": "subjunktionen-zeit-1-bis-4-task",
           "de": "Wir üben, bis wir sicher sprechen.",
           "ru": "Мы тренируемся, пока не будем говорить уверенно."
+        },
+        {
+          "id": "v3-a1-a2-20",
+          "de": "Das Baby schläft, bis der Hund bellt.",
+          "ru": "Малыш спит, пока не залает собака."
         }
       ],
       "connectorOptions": [
-        "bevor",
-        "ehe",
+        "sodass",
         "nachdem",
+        "ob",
+        "dass",
         "sobald",
-        "außer",
-        "aber"
+        "als",
+        "weil",
+        "damit",
+        "obwohl",
+        "oder"
       ],
       "extraWords": [
-        "bevor",
-        "ehe",
+        "wenn",
+        "während",
+        "sodass",
+        "indem",
         "nachdem",
+        "ob",
+        "dass",
+        "wohingegen",
         "sobald",
-        "außer",
-        "aber"
+        "als"
       ]
     },
     "nachdem": {
@@ -773,23 +1033,36 @@
           "id": "subjunktionen-zeit-1-nachdem-4-task",
           "de": "Nachdem wir angekommen waren, rief ich dich an.",
           "ru": "После того как мы приехали, я позвонил тебе."
+        },
+        {
+          "id": "v3-a1-a2-21",
+          "de": "Nachdem wir gefrühstückt hatten, machten wir einen Ausflug.",
+          "ru": "После того как мы позавтракали, мы поехали на прогулку."
         }
       ],
       "connectorOptions": [
         "bevor",
-        "ehe",
+        "sodass",
+        "ob",
+        "dass",
         "bis",
-        "sobald",
-        "außer",
-        "aber"
+        "weil",
+        "damit",
+        "obwohl",
+        "sondern",
+        "denn"
       ],
       "extraWords": [
+        "danach",
         "bevor",
-        "ehe",
+        "während",
+        "sodass",
+        "indem",
+        "ob",
+        "dass",
         "bis",
-        "sobald",
-        "außer",
-        "aber"
+        "wohingegen",
+        "statt"
       ]
     },
     "sobald": {
@@ -818,23 +1091,36 @@
           "id": "003",
           "de": "Ich rufe dich an, sobald der Zug ankommt.",
           "ru": "Я позвоню тебе, как только прибудет поезд."
+        },
+        {
+          "id": "v3-a1-a2-22",
+          "de": "Sobald das Paket da ist, gebe ich dir Bescheid.",
+          "ru": "Как только посылка придёт, я дам тебе знать."
         }
       ],
       "connectorOptions": [
+        "sodass",
         "bevor",
-        "ehe",
+        "ob",
+        "dass",
         "bis",
-        "nachdem",
-        "außer",
-        "aber"
+        "weil",
+        "damit",
+        "obwohl",
+        "denn",
+        "und"
       ],
       "extraWords": [
+        "sodass",
+        "indem",
         "bevor",
-        "ehe",
+        "ob",
+        "dass",
         "bis",
-        "wenn",
-        "danach",
-        "weil"
+        "wohingegen",
+        "statt",
+        "weil",
+        "damit"
       ]
     }
   }
