@@ -80,11 +80,12 @@ aside h2{font-size:1.35rem;text-align:left;margin:.5rem 0 1rem}
 @media(max-width:850px){.hero{grid-template-columns:1fr}.hero::before{width:7rem;height:7rem;right:-4rem;top:-4rem}.facts,.list{grid-template-columns:1fr}}
 @media(max-width:520px){nav{justify-content:flex-start;column-gap:1.25rem;row-gap:.7rem}nav>span{display:contents}nav strong{margin-right:auto;font-size:.95rem}.lang{order:1;margin:0;gap:.15rem}.lang a{padding:.1rem .45rem;margin:0}nav::after{content:"";order:2;flex-basis:100%}nav>span>a{order:3}.actions,.intro>div{width:100%}.actions .btn,.cta .btn,.hero div>.btn{display:block;width:100%;margin:0 0 .7rem;text-align:center}.actions{gap:0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+nav>span>a[aria-current]{color:var(--blue)}
 </style>
 </head>
 <body>
 <div class="wrap">
-<nav><strong><a href="./" style="color:inherit">Deutsch Konnektoren</a></strong><span><a href="support.html">Support</a><a href="privacy.html">Privacy</a><span class="lang"><a href="../support.html">RU</a><a href="../de/support.html">DE</a><a href="../en/support.html" aria-current="page">EN</a></span></span></nav>
+<nav><strong><a href="./" style="color:inherit">Deutsch Konnektoren</a></strong><span><a href="course.html">Course</a><a href="about.html">About</a><a href="support.html" aria-current="page">Support</a><span class="lang"><a href="../support.html">RU</a><a href="../de/support.html">DE</a><a href="../en/support.html" aria-current="page">EN</a></span></span></nav>
 <main>
 <header class="shead"><h1>Support</h1><p>Found a mistake, have an idea or a question? Write to the developer.</p></header>
 <div class="support">
@@ -97,10 +98,10 @@ aside h2{font-size:1.35rem;text-align:left;margin:.5rem 0 1rem}
 <div class="buttons"><button class="btn main" value="tg">Telegram</button><button class="btn main" value="wa">WhatsApp</button><button class="btn alt" value="mail">Email</button></div>
 <p class="hint">The app you choose opens with your text filled in. Check it and press send.</p>
 </form>
-<aside><h2>Common questions</h2><details><summary>Where is my progress stored?</summary><p>On your device. No sign-in is needed. Reinstalling or clearing data may delete results and your changes.</p></details><details><summary>How do I delete my data?</summary><p>In your profile, open the privacy section, choose to delete app data and confirm.</p></details>
+<aside><h2>Common questions</h2><details id="install"><summary>How do I install the APK?</summary><p>Download the file to your phone and open it. Android may ask you to allow installation from this source.</p></details><details><summary>How do I verify the file?</summary><p>Compare the SHA-256 checksum of your download:<br><code>832a255fac35f62fbef33ba18957db4d44b9a298fb71130a593b1112665819af</code></p></details><details><summary>What level of German do I need?</summary><p>You can start at A1. The first lesson explains the simplest conjunctions, and the topics get harder from there, up to C1.</p></details><details><summary>What language are the explanations in?</summary><p>In this version the rules, hints and sentence translations are in Russian.</p></details><details><summary>Is there an iPhone version?</summary><p>For now the app is available only for Android.</p></details><details><summary>Where is my progress stored?</summary><p>On your device. No sign-in is needed. Reinstalling or clearing data may delete results and your changes.</p></details><details><summary>How do I delete my data?</summary><p>In your profile, open the privacy section, choose to delete app data and confirm.</p></details>
 <div class="own"><b>Need an app of your own?</b><a href="https://fullstudio.github.io/en/">Full Studio services →</a></div></aside>
 </div></main>
-<footer><a href="https://fullstudio.github.io/en/">Built by Full Studio</a><span>© 2026</span></footer>
+<footer><a href="https://fullstudio.github.io/en/">Built by Full Studio</a><span><a href="privacy.html">Privacy</a>© 2026</span></footer>
 </div>
 <script>
 const f = document.getElementById('support');

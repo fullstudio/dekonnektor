@@ -80,11 +80,12 @@ aside h2{font-size:1.35rem;text-align:left;margin:.5rem 0 1rem}
 @media(max-width:850px){.hero{grid-template-columns:1fr}.hero::before{width:7rem;height:7rem;right:-4rem;top:-4rem}.facts,.list{grid-template-columns:1fr}}
 @media(max-width:520px){nav{justify-content:flex-start;column-gap:1.25rem;row-gap:.7rem}nav>span{display:contents}nav strong{margin-right:auto;font-size:.95rem}.lang{order:1;margin:0;gap:.15rem}.lang a{padding:.1rem .45rem;margin:0}nav::after{content:"";order:2;flex-basis:100%}nav>span>a{order:3}.actions,.intro>div{width:100%}.actions .btn,.cta .btn,.hero div>.btn{display:block;width:100%;margin:0 0 .7rem;text-align:center}.actions{gap:0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+nav>span>a[aria-current]{color:var(--blue)}
 </style>
 </head>
 <body>
 <div class="wrap">
-<nav><strong><a href="./" style="color:inherit">Deutsch Konnektoren</a></strong><span><a href="support.html">Поддержка</a><a href="privacy.html">Конфиденциальность</a><span class="lang"><a href="support.html" aria-current="page">RU</a><a href="de/support.html">DE</a><a href="en/support.html">EN</a></span></span></nav>
+<nav><strong><a href="./" style="color:inherit">Deutsch Konnektoren</a></strong><span><a href="course.html">Курс</a><a href="about.html">О проекте</a><a href="support.html" aria-current="page">Поддержка</a><span class="lang"><a href="support.html" aria-current="page">RU</a><a href="de/support.html">DE</a><a href="en/support.html">EN</a></span></span></nav>
 <main>
 <header class="shead"><h1>Поддержка</h1><p>Нашли ошибку, есть идея или вопрос? Напишите разработчику.</p></header>
 <div class="support">
@@ -97,10 +98,10 @@ aside h2{font-size:1.35rem;text-align:left;margin:.5rem 0 1rem}
 <div class="buttons"><button class="btn main" value="tg">Telegram</button><button class="btn main" value="wa">WhatsApp</button><button class="btn alt" value="mail">Почту</button></div>
 <p class="hint">Откроется выбранное приложение с готовым текстом. Проверьте его и нажмите «Отправить».</p>
 </form>
-<aside><h2>Частые вопросы</h2><details><summary>Где хранится прогресс?</summary><p>На вашем устройстве. Вход не требуется. Переустановка или очистка данных может удалить результаты и ваши изменения.</p></details><details><summary>Как удалить данные?</summary><p>В профиле откройте раздел конфиденциальности, выберите «Удалить данные приложения» и подтвердите действие.</p></details>
+<aside><h2>Частые вопросы</h2><details id="install"><summary>Как установить APK?</summary><p>Скачайте файл на телефон и откройте его. Android может попросить разрешить установку из этого источника.</p></details><details><summary>Как проверить файл?</summary><p>Сравните контрольную сумму SHA-256 скачанного файла:<br><code>832a255fac35f62fbef33ba18957db4d44b9a298fb71130a593b1112665819af</code></p></details><details><summary>Какой уровень немецкого нужен?</summary><p>Начать можно с A1. Первый урок объясняет самые простые союзы, дальше темы становятся сложнее, до C1.</p></details><details><summary>На каком языке объяснения?</summary><p>Правила, подсказки и переводы предложений в этой версии на русском языке.</p></details><details><summary>Есть ли версия для iPhone?</summary><p>Пока приложение можно скачать только для Android.</p></details><details><summary>Где хранится прогресс?</summary><p>На вашем устройстве. Вход не требуется. Переустановка или очистка данных может удалить результаты и ваши изменения.</p></details><details><summary>Как удалить данные?</summary><p>В профиле откройте раздел конфиденциальности, выберите «Удалить данные приложения» и подтвердите действие.</p></details>
 <div class="own"><b>Нужно своё приложение?</b><a href="https://fullstudio.github.io/">Услуги Full Studio →</a></div></aside>
 </div></main>
-<footer><a href="https://fullstudio.github.io/">Разработано Full Studio</a><span>© 2026</span></footer>
+<footer><a href="https://fullstudio.github.io/">Разработано Full Studio</a><span><a href="privacy.html">Конфиденциальность</a>© 2026</span></footer>
 </div>
 <script>
 const f = document.getElementById('support');

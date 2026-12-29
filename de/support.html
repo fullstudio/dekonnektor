@@ -80,11 +80,12 @@ aside h2{font-size:1.35rem;text-align:left;margin:.5rem 0 1rem}
 @media(max-width:850px){.hero{grid-template-columns:1fr}.hero::before{width:7rem;height:7rem;right:-4rem;top:-4rem}.facts,.list{grid-template-columns:1fr}}
 @media(max-width:520px){nav{justify-content:flex-start;column-gap:1.25rem;row-gap:.7rem}nav>span{display:contents}nav strong{margin-right:auto;font-size:.95rem}.lang{order:1;margin:0;gap:.15rem}.lang a{padding:.1rem .45rem;margin:0}nav::after{content:"";order:2;flex-basis:100%}nav>span>a{order:3}.actions,.intro>div{width:100%}.actions .btn,.cta .btn,.hero div>.btn{display:block;width:100%;margin:0 0 .7rem;text-align:center}.actions{gap:0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+nav>span>a[aria-current]{color:var(--blue)}
 </style>
 </head>
 <body>
 <div class="wrap">
-<nav><strong><a href="./" style="color:inherit">Deutsch Konnektoren</a></strong><span><a href="support.html">Hilfe</a><a href="privacy.html">Datenschutz</a><span class="lang"><a href="../support.html">RU</a><a href="../de/support.html" aria-current="page">DE</a><a href="../en/support.html">EN</a></span></span></nav>
+<nav><strong><a href="./" style="color:inherit">Deutsch Konnektoren</a></strong><span><a href="course.html">Kurs</a><a href="about.html">Über das Projekt</a><a href="support.html" aria-current="page">Hilfe</a><span class="lang"><a href="../support.html">RU</a><a href="../de/support.html" aria-current="page">DE</a><a href="../en/support.html">EN</a></span></span></nav>
 <main>
 <header class="shead"><h1>Hilfe</h1><p>Fehler gefunden, eine Idee oder eine Frage? Schreiben Sie dem Entwickler.</p></header>
 <div class="support">
@@ -97,10 +98,10 @@ aside h2{font-size:1.35rem;text-align:left;margin:.5rem 0 1rem}
 <div class="buttons"><button class="btn main" value="tg">Telegram</button><button class="btn main" value="wa">WhatsApp</button><button class="btn alt" value="mail">E-Mail</button></div>
 <p class="hint">Die gewählte App öffnet sich mit dem fertigen Text. Prüfen Sie ihn und tippen Sie auf „Senden“.</p>
 </form>
-<aside><h2>Häufige Fragen</h2><details><summary>Wo wird mein Fortschritt gespeichert?</summary><p>Auf Ihrem Gerät. Eine Anmeldung ist nicht nötig. Eine Neuinstallation oder das Löschen der Daten kann Ergebnisse und Änderungen entfernen.</p></details><details><summary>Wie lösche ich meine Daten?</summary><p>Öffnen Sie im Profil den Datenschutzbereich, wählen Sie das Löschen der App-Daten und bestätigen Sie.</p></details>
+<aside><h2>Häufige Fragen</h2><details id="install"><summary>Wie installiere ich die APK?</summary><p>Laden Sie die Datei auf Ihr Handy und öffnen Sie sie. Android fragt eventuell, ob die Installation aus dieser Quelle erlaubt werden soll.</p></details><details><summary>Wie prüfe ich die Datei?</summary><p>Vergleichen Sie die SHA-256-Prüfsumme der heruntergeladenen Datei:<br><code>832a255fac35f62fbef33ba18957db4d44b9a298fb71130a593b1112665819af</code></p></details><details><summary>Welches Niveau brauche ich?</summary><p>Sie können mit A1 beginnen. Die erste Lektion erklärt die einfachsten Konjunktionen, danach werden die Themen schwieriger, bis C1.</p></details><details><summary>In welcher Sprache sind die Erklärungen?</summary><p>Regeln, Hinweise und Satzübersetzungen sind in dieser Version auf Russisch.</p></details><details><summary>Gibt es eine Version für das iPhone?</summary><p>Zurzeit gibt es die App nur für Android.</p></details><details><summary>Wo wird mein Fortschritt gespeichert?</summary><p>Auf Ihrem Gerät. Eine Anmeldung ist nicht nötig. Eine Neuinstallation oder das Löschen der Daten kann Ergebnisse und Änderungen entfernen.</p></details><details><summary>Wie lösche ich meine Daten?</summary><p>Öffnen Sie im Profil den Datenschutzbereich, wählen Sie das Löschen der App-Daten und bestätigen Sie.</p></details>
 <div class="own"><b>Sie brauchen eine eigene App?</b><a href="https://fullstudio.github.io/de/">Leistungen von Full Studio →</a></div></aside>
 </div></main>
-<footer><a href="https://fullstudio.github.io/de/">Entwickelt von Full Studio</a><span>© 2026</span></footer>
+<footer><a href="https://fullstudio.github.io/de/">Entwickelt von Full Studio</a><span><a href="privacy.html">Datenschutz</a>© 2026</span></footer>
 </div>
 <script>
 const f = document.getElementById('support');
