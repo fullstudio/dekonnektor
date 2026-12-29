@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "sentences": [
+    { "id": "001", "level": "A1-A2", "connector": "oder", "de": "Möchtest du am Fenster oder am Gang sitzen?", "ru": "Ты хочешь сидеть у окна или у прохода?" },
+    { "id": "002", "level": "A1-A2", "connector": "aber", "de": "Das Zimmer ist klein, aber es hat einen Balkon.", "ru": "Комната маленькая, но в ней есть балкон." },
+    { "id": "003", "level": "A1-A2", "connector": "sobald", "de": "Ich rufe dich an, sobald der Zug ankommt.", "ru": "Я позвоню тебе, как только прибудет поезд." },
+    { "id": "004", "level": "B1-B2", "connector": "weil", "de": "Wir verschieben das Treffen, weil der Raum schon belegt ist.", "ru": "Мы переносим встречу, потому что помещение уже занято." },
+    { "id": "005", "level": "B1-B2", "connector": "deshalb", "de": "Der Aufzug ist kaputt, deshalb nehmen wir die Treppe.", "ru": "Лифт сломан, поэтому мы идём по лестнице." },
+    { "id": "006", "level": "B1-B2", "connector": "entweder ... oder", "de": "Wir können entweder direkt fahren oder unterwegs eine Pause machen.", "ru": "Мы можем либо ехать без остановок, либо сделать перерыв по дороге." },
+    { "id": "007", "level": "C1-C2", "connector": "geschweige denn", "de": "Er hatte kaum Zeit zum Frühstücken, geschweige denn zum Zeitunglesen.", "ru": "У него едва хватило времени на завтрак, не говоря уже о чтении газеты." },
+    { "id": "008", "level": "C1-C2", "connector": "indes", "de": "Die Nachfrage steigt, die Preise bleiben indes stabil.", "ru": "Спрос растёт, однако цены остаются стабильными." }
+  ]
+}
