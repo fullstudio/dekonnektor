@@ -1,31 +1,35 @@
 {
- "version": 4,
+ "version": 6,
  "level": "C1-C2",
  "connectors": {
   "allein": {
    "connectorOptions": [
-    "außer",
-    "ausgenommen",
-    "beziehungsweise",
-    "statt",
-    "ansonsten",
-    "geschweige denn",
-    "respektive",
-    "indes",
-    "indessen",
-    "gleichwie"
-   ],
-   "extraWords": [
-    "oder",
     "sondern",
     "denn",
     "und",
     "außer",
-    "ausgenommen",
+    "sowie",
+    "geschweige denn",
     "beziehungsweise",
+    "ansonsten",
+    "weil",
+    "folglich",
+    "sofern",
+    "statt"
+   ],
+   "extraWords": [
+    "sondern",
+    "denn",
+    "einzeln",
+    "einsam",
+    "außer",
     "weil",
     "damit",
-    "obwohl"
+    "folglich",
+    "wegen",
+    "statt",
+    "zumal",
+    "ohne"
    ],
    "sentences": [
     {
@@ -52,33 +56,57 @@
      "id": "v3-c1-c2-01",
      "de": "Er wollte helfen, allein ihm fehlte die Zeit.",
      "ru": "Он хотел помочь, однако ему не хватало времени."
+    },
+    {
+     "id": "v6-c1-c2-001",
+     "de": "Die Absicht war gut, allein das Ergebnis enttäuschte.",
+     "ru": "Намерение было хорошим, однако результат разочаровал."
+    },
+    {
+     "id": "v6-c1-c2-002",
+     "de": "Man suchte tagelang, allein von dem Boot fehlte jede Spur.",
+     "ru": "Искали несколько дней, однако от лодки не было и следа."
+    },
+    {
+     "id": "v6-c1-c2-003",
+     "de": "Er bat um Verzeihung, allein sie schwieg.",
+     "ru": "Он просил прощения, однако она молчала."
+    },
+    {
+     "id": "v6-c1-c2-004",
+     "de": "Die Argumente sind bekannt, allein es fehlt der politische Wille.",
+     "ru": "Аргументы известны, однако не хватает политической воли."
     }
    ]
   },
   "ausgenommen": {
    "connectorOptions": [
-    "allein",
-    "beziehungsweise",
-    "statt",
-    "ansonsten",
+    "sondern",
     "geschweige denn",
-    "respektive",
-    "indes",
-    "indessen",
-    "gleichwie",
-    "je ... desto"
+    "allein",
+    "einschließlich",
+    "statt",
+    "sowohl",
+    "ansonsten",
+    "trotz",
+    "sofern",
+    "denn",
+    "außerdem",
+    "weil"
    ],
    "extraWords": [
-    "oder",
+    "einschließlich",
+    "statt",
+    "samt",
     "sondern",
+    "sowohl",
+    "trotz",
     "denn",
-    "und",
-    "allein",
-    "beziehungsweise",
-    "aber",
-    "damit",
-    "obwohl",
-    "wenn"
+    "gegenüber",
+    "wegen",
+    "inbegriffen",
+    "sofern",
+    "hinsichtlich"
    ],
    "sentences": [
     {
@@ -93,8 +121,8 @@
     },
     {
      "id": "konjunktionen-a-z-2-ausgenommen-3-task",
-     "de": "Petra stimmt allen zu, ausgenommen du bist dagegen.",
-     "ru": "Петра соглашается со всеми, если только ты не против."
+     "de": "Der Laden öffnet täglich, ausgenommen es ist Feiertag.",
+     "ru": "Магазин открыт каждый день, если только это не праздник."
     },
     {
      "id": "konjunktionen-a-z-2-ausgenommen-4-task",
@@ -110,33 +138,62 @@
      "id": "v3-c1-c2-02",
      "de": "Das Museum zeigt alle Werke, ausgenommen einige empfindliche Zeichnungen.",
      "ru": "Музей показывает все работы, за исключением нескольких хрупких рисунков."
+    },
+    {
+     "id": "v6-c1-c2-005",
+     "de": "Der Betrieb arbeitet durchgehend, ausgenommen in der Weihnachtswoche.",
+     "ru": "Предприятие работает без перерыва, за исключением рождественской недели."
+    },
+    {
+     "id": "v6-c1-c2-006",
+     "de": "Sämtliche Räume sind barrierefrei, ausgenommen der Turm.",
+     "ru": "Все помещения доступны без барьеров, за исключением башни."
+    },
+    {
+     "id": "v6-c1-c2-007",
+     "de": "Die Haftung ist ausgeschlossen, ausgenommen bei Vorsatz.",
+     "ru": "Ответственность исключена, за исключением случаев умысла."
+    },
+    {
+     "id": "v6-c1-c2-008",
+     "de": "Er misstraute allen, ausgenommen seinem ältesten Freund.",
+     "ru": "Он не доверял никому, за исключением своего самого старого друга."
+    },
+    {
+     "id": "v6-c1-c2-009",
+     "de": "Alle Straßen sind befahrbar, ausgenommen die Küstenstraße.",
+     "ru": "Все дороги проезжие, за исключением прибрежной."
     }
    ]
   },
   "außer": {
    "connectorOptions": [
-    "allein",
-    "beziehungsweise",
     "statt",
-    "ansonsten",
+    "sondern",
     "geschweige denn",
-    "respektive",
-    "indes",
-    "indessen",
-    "gleichwie",
-    "je ... desto"
+    "sofern",
+    "ansonsten",
+    "neben",
+    "allein",
+    "denn",
+    "damit",
+    "trotz",
+    "sodass",
+    "einschließlich"
    ],
    "extraWords": [
+    "statt",
+    "neben",
+    "außerhalb",
     "sondern",
+    "sofern",
+    "trotz",
+    "wegen",
     "denn",
-    "und",
-    "allein",
-    "beziehungsweise",
-    "aber",
-    "oder",
-    "obwohl",
-    "wenn",
-    "während"
+    "einschließlich",
+    "damit",
+    "zumal",
+    "gegen"
    ],
    "sentences": [
     {
@@ -168,33 +225,62 @@
      "id": "v3-c1-c2-03",
      "de": "Niemand kannte das Passwort, außer dem Administrator.",
      "ru": "Никто не знал пароля, кроме администратора."
+    },
+    {
+     "id": "v6-c1-c2-010",
+     "de": "Das Gericht entscheidet im Mai, außer es tauchen neue Beweise auf.",
+     "ru": "Суд вынесет решение в мае, если только не появятся новые доказательства."
+    },
+    {
+     "id": "v6-c1-c2-011",
+     "de": "Nichts deutete auf Streit hin, außer dass beide auffallend höflich waren.",
+     "ru": "Ничто не указывало на ссору, кроме того, что оба были подчёркнуто вежливы."
+    },
+    {
+     "id": "v6-c1-c2-012",
+     "de": "Er gibt keine Interviews, außer wenn er ein neues Buch vorstellt.",
+     "ru": "Он не даёт интервью, кроме тех случаев, когда представляет новую книгу."
+    },
+    {
+     "id": "v6-c1-c2-013",
+     "de": "Alle Fraktionen stimmten zu, außer der kleinsten.",
+     "ru": "Согласились все фракции, кроме самой маленькой."
+    },
+    {
+     "id": "v6-c1-c2-014",
+     "de": "Das Verfahren ist zuverlässig, außer bei extremer Kälte.",
+     "ru": "Метод надёжен, кроме как при сильном морозе."
     }
    ]
   },
   "geschweige denn": {
    "connectorOptions": [
+    "sondern",
     "außer",
-    "allein",
-    "ausgenommen",
-    "beziehungsweise",
     "statt",
-    "ansonsten",
+    "beziehungsweise",
+    "sowie",
+    "zumal",
+    "allein",
     "respektive",
-    "indes",
-    "indessen",
-    "gleichwie"
+    "ansonsten",
+    "sowohl",
+    "ausgenommen",
+    "es sei denn"
    ],
    "extraWords": [
-    "und",
-    "außer",
-    "allein",
-    "ausgenommen",
-    "beziehungsweise",
-    "aber",
-    "oder",
+    "schweigen",
     "sondern",
-    "wenn",
-    "während"
+    "außer",
+    "statt",
+    "zumal",
+    "sowohl",
+    "trotz",
+    "sofern",
+    "dennoch",
+    "zwar",
+    "weil",
+    "desto"
    ],
    "sentences": [
     {
@@ -231,33 +317,62 @@
      "id": "v3-c1-c2-04",
      "de": "Sie kann kaum stehen, geschweige denn tanzen.",
      "ru": "Она едва может стоять, не говоря уже о том, чтобы танцевать."
+    },
+    {
+     "id": "v6-c1-c2-015",
+     "de": "Er kann kein Ei kochen, geschweige denn ein ganzes Menü.",
+     "ru": "Он не может сварить и яйца, не говоря уже о целом обеде."
+    },
+    {
+     "id": "v6-c1-c2-016",
+     "de": "Niemand kannte den Autor, geschweige denn sein Werk.",
+     "ru": "Никто не знал автора, не говоря уже о его творчестве."
+    },
+    {
+     "id": "v6-c1-c2-017",
+     "de": "Das Geld reicht kaum für die Miete, geschweige denn für Reisen.",
+     "ru": "Денег едва хватает на аренду, не говоря уже о путешествиях."
+    },
+    {
+     "id": "v6-c1-c2-018",
+     "de": "Die Ursache ist nicht bekannt, geschweige denn behoben.",
+     "ru": "Причина не известна, не говоря уже о том, чтобы она была устранена."
+    },
+    {
+     "id": "v6-c1-c2-019",
+     "de": "Sie hat mich nicht gegrüßt, geschweige denn angelächelt.",
+     "ru": "Она со мной не поздоровалась, не говоря уже об улыбке."
     }
    ]
   },
   "beziehungsweise": {
    "connectorOptions": [
-    "außer",
-    "allein",
-    "ausgenommen",
-    "statt",
-    "ansonsten",
-    "indes",
-    "indessen",
-    "gleichwie",
+    "sondern",
     "geschweige denn",
-    "je ... desto"
+    "allein",
+    "statt",
+    "außer",
+    "denn",
+    "ausgenommen",
+    "sowohl",
+    "zumal",
+    "weder",
+    "indes",
+    "gleichwie"
    ],
    "extraWords": [
-    "außer",
-    "allein",
-    "ausgenommen",
-    "aber",
     "sondern",
+    "statt",
+    "außer",
+    "weder",
+    "sowohl",
+    "geschweige",
+    "bezüglich",
+    "teilweise",
+    "gegenüber",
     "denn",
-    "während",
-    "sodass",
-    "indem",
-    "bevor"
+    "zwischen",
+    "trotz"
    ],
    "sentences": [
     {
@@ -284,33 +399,57 @@
      "id": "v3-c1-c2-05",
      "de": "Die Anträge werden am Montag beziehungsweise am Dienstag bearbeitet.",
      "ru": "Заявления обрабатывают в понедельник или, соответственно, во вторник."
+    },
+    {
+     "id": "v6-c1-c2-020",
+     "de": "Die Beiträge steigen um zwei beziehungsweise drei Prozent.",
+     "ru": "Взносы вырастут на два и три процента соответственно."
+    },
+    {
+     "id": "v6-c1-c2-021",
+     "de": "Der Zeuge irrte sich beziehungsweise verschwieg wichtige Einzelheiten.",
+     "ru": "Свидетель ошибся, точнее, умолчал о важных подробностях."
+    },
+    {
+     "id": "v6-c1-c2-022",
+     "de": "Die Kosten trägt der Käufer beziehungsweise dessen Versicherung.",
+     "ru": "Расходы несёт покупатель или, соответственно, его страховая компания."
+    },
+    {
+     "id": "v6-c1-c2-023",
+     "de": "Bach und Mozart starben in Leipzig beziehungsweise in Wien.",
+     "ru": "Бах и Моцарт умерли в Лейпциге и в Вене соответственно."
     }
    ]
   },
   "respektive": {
    "connectorOptions": [
-    "außer",
+    "sondern",
+    "geschweige denn",
+    "statt",
     "allein",
     "ausgenommen",
-    "statt",
-    "ansonsten",
+    "denn",
+    "außer",
+    "weder",
     "indes",
-    "indessen",
-    "gleichwie",
-    "geschweige denn",
-    "je ... desto"
+    "zumal",
+    "sowohl",
+    "wohingegen"
    ],
    "extraWords": [
-    "außer",
-    "allein",
-    "ausgenommen",
-    "aber",
+    "statt",
     "sondern",
+    "hinsichtlich",
+    "ausgenommen",
+    "weder",
+    "geschweige",
+    "trotz",
     "denn",
-    "sodass",
-    "indem",
-    "bevor",
-    "nachdem"
+    "sowohl",
+    "anstelle",
+    "zumal",
+    "gegenüber"
    ],
    "sentences": [
     {
@@ -337,33 +476,52 @@
      "id": "v3-c1-c2-06",
      "de": "Die beiden Besten erhalten Gold respektive Silber.",
      "ru": "Двое лучших получают соответственно золото и серебро."
+    },
+    {
+     "id": "v6-c1-c2-024",
+     "de": "Die Fusion wurde verschoben respektive ganz aufgegeben.",
+     "ru": "Слияние отложили, точнее, полностью от него отказались."
+    },
+    {
+     "id": "v6-c1-c2-025",
+     "de": "Zuständig ist der Kanton respektive die Gemeinde.",
+     "ru": "Ответственность несёт кантон или, соответственно, община."
+    },
+    {
+     "id": "v6-c1-c2-026",
+     "de": "Der Umsatz stieg im Mai und Juni um vier respektive sechs Prozent.",
+     "ru": "В мае и июне оборот вырос на четыре и шесть процентов соответственно."
     }
    ]
   },
   "indes": {
    "connectorOptions": [
+    "indem",
     "statt",
-    "allein",
-    "ausgenommen",
-    "beziehungsweise",
-    "außer",
     "ansonsten",
-    "gleichwie",
+    "zumal",
+    "folglich",
+    "sofern",
+    "deshalb",
     "geschweige denn",
-    "respektive",
-    "je ... desto"
+    "damit",
+    "außer",
+    "sodass",
+    "beziehungsweise"
    ],
    "extraWords": [
     "indem",
-    "bevor",
-    "nachdem",
-    "ob",
-    "dass",
-    "bis",
-    "sobald",
-    "als",
     "statt",
-    "weil"
+    "zumal",
+    "folglich",
+    "sofern",
+    "damit",
+    "sodass",
+    "bevor",
+    "wegen",
+    "ohne",
+    "sobald",
+    "seit"
    ],
    "sentences": [
     {
@@ -395,33 +553,52 @@
      "id": "v3-c1-c2-07",
      "de": "Der Vertrag war unterschrieben, die Zweifel blieben indes bestehen.",
      "ru": "Договор был подписан, сомнения, однако, остались."
+    },
+    {
+     "id": "v6-c1-c2-027",
+     "de": "Indes die anderen feierten, saß er allein am Fenster.",
+     "ru": "В то время как другие праздновали, он сидел один у окна."
+    },
+    {
+     "id": "v6-c1-c2-028",
+     "de": "Die Regierung zeigt sich optimistisch, Fachleute warnen indes vor Risiken.",
+     "ru": "Правительство настроено оптимистично, эксперты, однако, предупреждают о рисках."
+    },
+    {
+     "id": "v6-c1-c2-029",
+     "de": "Der Bau ist fertig, die Eröffnung verzögert sich indes weiter.",
+     "ru": "Строительство завершено, открытие, однако, снова откладывается."
     }
    ]
   },
   "indessen": {
    "connectorOptions": [
-    "statt",
-    "ausgenommen",
-    "beziehungsweise",
-    "außer",
-    "allein",
+    "indem",
+    "stattdessen",
+    "zumal",
     "ansonsten",
-    "gleichwie",
+    "beziehungsweise",
+    "sofern",
     "geschweige denn",
-    "respektive",
-    "je ... desto"
+    "damit",
+    "sodass",
+    "folglich",
+    "außer",
+    "infolgedessen"
    ],
    "extraWords": [
+    "obgleich",
+    "indem",
+    "stattdessen",
+    "infolgedessen",
+    "zumal",
+    "sofern",
+    "damit",
+    "sodass",
     "bevor",
-    "nachdem",
-    "ob",
-    "dass",
-    "bis",
+    "wegen",
     "sobald",
-    "als",
-    "statt",
-    "weil",
-    "damit"
+    "seit"
    ],
    "sentences": [
     {
@@ -448,33 +625,52 @@
      "id": "v3-c1-c2-08",
      "de": "Alle lobten das Projekt, die Finanzierung blieb indessen offen.",
      "ru": "Все хвалили проект, финансирование, однако, оставалось нерешённым."
+    },
+    {
+     "id": "v6-c1-c2-030",
+     "de": "Indessen der Regen gegen die Scheiben schlug, schrieb sie ihre Briefe.",
+     "ru": "В то время как дождь бил в окна, она писала свои письма."
+    },
+    {
+     "id": "v6-c1-c2-031",
+     "de": "Viele forderten Reformen, der Vorstand blieb indessen untätig.",
+     "ru": "Многие требовали реформ, правление, однако, бездействовало."
+    },
+    {
+     "id": "v6-c1-c2-032",
+     "de": "Der Roman wurde ein Erfolg, der Autor lebte indessen in Armut.",
+     "ru": "Роман имел успех, автор, однако, жил в бедности."
     }
    ]
   },
   "statt": {
    "connectorOptions": [
-    "beziehungsweise",
     "außer",
-    "allein",
-    "ausgenommen",
-    "ansonsten",
-    "gleichwie",
+    "trotz",
+    "wegen",
+    "ohne",
+    "sondern",
+    "indem",
+    "bevor",
     "geschweige denn",
-    "respektive",
-    "indes",
-    "indessen"
+    "um",
+    "obwohl",
+    "nachdem",
+    "allein"
    ],
    "extraWords": [
-    "nachdem",
-    "ob",
-    "dass",
-    "bis",
-    "wohingegen",
-    "sobald",
-    "als",
-    "weil",
+    "ohne",
+    "um",
+    "wegen",
+    "trotz",
+    "außer",
+    "sondern",
+    "stattdessen",
+    "gegen",
+    "indem",
+    "für",
     "damit",
-    "obwohl"
+    "bevor"
    ],
    "sentences": [
     {
@@ -501,33 +697,62 @@
      "id": "v3-c1-c2-09",
      "de": "Er schrieb einen langen Brief, statt kurz anzurufen.",
      "ru": "Он написал длинное письмо вместо того, чтобы просто позвонить."
+    },
+    {
+     "id": "v6-c1-c2-033",
+     "de": "Statt sich zu entschuldigen, wurde er noch lauter.",
+     "ru": "Вместо того чтобы извиниться, он стал ещё громче."
+    },
+    {
+     "id": "v6-c1-c2-034",
+     "de": "Statt das Problem zu lösen, verschob man die Entscheidung.",
+     "ru": "Вместо того чтобы решить проблему, решение отложили."
+    },
+    {
+     "id": "v6-c1-c2-035",
+     "de": "Statt dass jemand half, filmten alle mit dem Handy.",
+     "ru": "Вместо того чтобы кто-то помог, все снимали на телефон."
+    },
+    {
+     "id": "v6-c1-c2-036",
+     "de": "Sie baute das Regal selbst, statt eines zu kaufen.",
+     "ru": "Она собрала полку сама, вместо того чтобы купить."
+    },
+    {
+     "id": "v6-c1-c2-037",
+     "de": "Statt dass die Preise sanken, stiegen sie weiter.",
+     "ru": "Вместо того чтобы снизиться, цены росли дальше."
     }
    ]
   },
   "gleichwie": {
    "connectorOptions": [
     "statt",
-    "außer",
-    "allein",
-    "ausgenommen",
-    "beziehungsweise",
-    "ansonsten",
+    "als",
+    "trotz",
     "geschweige denn",
-    "respektive",
-    "indes",
-    "indessen"
+    "obwohl",
+    "außer",
+    "wohingegen",
+    "zugleich",
+    "sofern",
+    "damit",
+    "ohne",
+    "zumal"
    ],
    "extraWords": [
-    "da",
-    "ob",
-    "denn",
-    "weil",
     "als",
-    "dass",
-    "bis",
-    "wohingegen",
-    "sobald",
-    "statt"
+    "zugleich",
+    "gleichzeitig",
+    "statt",
+    "trotz",
+    "obwohl",
+    "außer",
+    "gegenüber",
+    "sofern",
+    "desto",
+    "wegen",
+    "damit"
    ],
    "sentences": [
     {
@@ -554,33 +779,52 @@
      "id": "v3-c1-c2-10",
      "de": "Sie schwieg, gleichwie ihr Bruder geschwiegen hatte.",
      "ru": "Она молчала, так же как молчал её брат."
+    },
+    {
+     "id": "v6-c1-c2-038",
+     "de": "Gleichwie die Wellen kommen und gehen die Jahre.",
+     "ru": "Подобно волнам, приходят и уходят годы."
+    },
+    {
+     "id": "v6-c1-c2-039",
+     "de": "Er sprach ruhig, gleichwie ein Lehrer zu seinen Schülern spricht.",
+     "ru": "Он говорил спокойно, подобно тому как учитель говорит со своими учениками."
+    },
+    {
+     "id": "v6-c1-c2-040",
+     "de": "Gleichwie die Musik kennt auch die Malerei keine Grenzen.",
+     "ru": "Так же как и музыка, живопись не знает границ."
     }
    ]
   },
   "ansonsten": {
    "connectorOptions": [
-    "statt",
+    "sofern",
+    "folglich",
+    "dennoch",
+    "stattdessen",
+    "zumal",
+    "damit",
+    "deshalb",
     "außer",
-    "allein",
-    "ausgenommen",
-    "beziehungsweise",
-    "geschweige denn",
-    "respektive",
-    "indes",
-    "indessen",
-    "gleichwie"
+    "hingegen",
+    "ferner",
+    "anschließend",
+    "umsonst"
    ],
    "extraWords": [
-    "wenn",
+    "sofern",
+    "folglich",
+    "dennoch",
+    "stattdessen",
+    "zumal",
+    "umsonst",
+    "ausgenommen",
+    "damit",
+    "außer",
     "deshalb",
-    "also",
-    "trotzdem",
-    "außerdem",
-    "danach",
-    "davor",
-    "währenddessen",
-    "jedoch",
-    "dafür"
+    "ferner",
+    "ohne"
    ],
    "sentences": [
     {
@@ -592,33 +836,65 @@
      "id": "v3-c1-c2-11",
      "de": "Reichen Sie die Unterlagen bis Freitag ein, ansonsten verfällt der Anspruch.",
      "ru": "Подайте документы до пятницы, иначе право будет утрачено."
+    },
+    {
+     "id": "v6-c1-c2-041",
+     "de": "Belegen Sie Ihre These, ansonsten bleibt sie bloße Behauptung.",
+     "ru": "Обоснуйте свой тезис, иначе он останется голословным утверждением."
+    },
+    {
+     "id": "v6-c1-c2-042",
+     "de": "Die Mängel sind sofort zu melden, ansonsten erlischt die Garantie.",
+     "ru": "О дефектах нужно сообщать немедленно, иначе гарантия прекратится."
+    },
+    {
+     "id": "v6-c1-c2-043",
+     "de": "Beide Seiten müssen nachgeben, ansonsten scheitern die Verhandlungen.",
+     "ru": "Обе стороны должны уступить, иначе переговоры провалятся."
+    },
+    {
+     "id": "v6-c1-c2-044",
+     "de": "Der Text braucht eine klare Gliederung, ansonsten verliert man den Faden.",
+     "ru": "Тексту нужна чёткая структура, иначе потеряешь нить."
+    },
+    {
+     "id": "v6-c1-c2-045",
+     "de": "Der Staat muss handeln, ansonsten verschärft sich die Krise.",
+     "ru": "Государство должно действовать, иначе кризис обострится."
+    },
+    {
+     "id": "v6-c1-c2-046",
+     "de": "Man sollte die Quellen prüfen, ansonsten verbreitet man Gerüchte.",
+     "ru": "Источники следует проверять, иначе распространяешь слухи."
     }
    ]
   },
   "je ... desto": {
    "connectorOptions": [
-    "statt",
-    "außer",
-    "allein",
-    "ausgenommen",
-    "beziehungsweise",
-    "ansonsten",
-    "geschweige denn",
-    "respektive",
-    "indes",
-    "indessen"
+    "so ... wie",
+    "nicht ... sondern",
+    "zwar ... aber",
+    "sowohl ... als auch",
+    "weder ... noch",
+    "entweder ... oder",
+    "kaum ... als",
+    "so ... dass",
+    "einerseits ... andererseits",
+    "nicht nur ... sondern auch"
    ],
    "extraWords": [
-    "sowohl",
     "als",
-    "auch",
-    "weder",
-    "noch",
+    "wie",
+    "jedoch",
+    "sowohl",
     "zwar",
-    "aber",
-    "einerseits",
-    "andererseits",
-    "entweder"
+    "weder",
+    "sodass",
+    "umsonst",
+    "jeweils",
+    "ob",
+    "indes",
+    "dass"
    ],
    "sentences": [
     {
@@ -630,6 +906,41 @@
      "id": "v3-c1-c2-12",
      "de": "Je komplexer ein Text ist, desto wichtiger werden klare Verknüpfungen.",
      "ru": "Чем сложнее текст, тем важнее становятся понятные связки."
+    },
+    {
+     "id": "v6-c1-c2-047",
+     "de": "Je knapper ein Gut ist, desto höher steigt sein Preis.",
+     "ru": "Чем дефицитнее товар, тем выше поднимается его цена."
+    },
+    {
+     "id": "v6-c1-c2-048",
+     "de": "Je heftiger die Kritik wurde, desto entschlossener wirkte die Ministerin.",
+     "ru": "Чем резче становилась критика, тем решительнее выглядела министр."
+    },
+    {
+     "id": "v6-c1-c2-049",
+     "de": "Je abstrakter die Theorie, desto wichtiger sind anschauliche Beispiele.",
+     "ru": "Чем абстрактнее теория, тем важнее наглядные примеры."
+    },
+    {
+     "id": "v6-c1-c2-050",
+     "de": "Je länger der Konflikt andauert, desto geringer sind die Aussichten auf Frieden.",
+     "ru": "Чем дольше длится конфликт, тем меньше перспективы мира."
+    },
+    {
+     "id": "v6-c1-c2-051",
+     "de": "Je tiefer man in das Thema eindringt, desto mehr Fragen tauchen auf.",
+     "ru": "Чем глубже погружаешься в тему, тем больше возникает вопросов."
+    },
+    {
+     "id": "v6-c1-c2-052",
+     "de": "Je sorgfältiger die Planung ist, desto seltener kommt es zu Verzögerungen.",
+     "ru": "Чем тщательнее планирование, тем реже случаются задержки."
+    },
+    {
+     "id": "v6-c1-c2-053",
+     "de": "Je mehr Quellen man vergleicht, desto klarer wird das Bild.",
+     "ru": "Чем больше источников сравниваешь, тем яснее становится картина."
     }
    ]
   }

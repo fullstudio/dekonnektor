@@ -1,33 +1,37 @@
 {
- "version": 4,
- "date": "2026-12-29",
+ "version": 6,
+ "date": "2026-12-30",
  "language": "de",
  "levels": {
   "A1-A2": {
    "außer": {
     "connectorOptions": [
-     "aber",
-     "oder",
      "sondern",
      "denn",
-     "und",
+     "oder",
+     "ob",
      "weil",
+     "aber",
+     "wenn",
+     "bis",
+     "und",
      "damit",
-     "obwohl",
-     "sodass",
-     "bevor"
+     "ohne dass",
+     "trotzdem"
     ],
     "extraWords": [
-     "aber",
-     "oder",
+     "statt",
+     "neben",
+     "gegen",
+     "für",
+     "wegen",
      "sondern",
-     "denn",
-     "und",
-     "allein",
-     "beziehungsweise",
-     "weil",
+     "sowohl",
+     "kein",
+     "nichts",
+     "zwischen",
      "damit",
-     "obwohl"
+     "denn"
     ],
     "sentences": [
      {
@@ -47,7 +51,7 @@
      },
      {
       "id": "konjunktionen-grundwissen-ausser-4",
-      "de": "Du bist immer höflich, außer wenn du Hunger hast.",
+      "de": "Wir essen um sieben, außer wenn du Training hast.",
       "text": "Ausnahme"
      },
      {
@@ -59,33 +63,77 @@
       "id": "v3-a1-a2-01",
       "de": "Alle Läden sind zu, außer der Bäckerei am Bahnhof.",
       "text": "Ausnahme"
+     },
+     {
+      "id": "v6-a1-a2-001",
+      "de": "Der Laden ist jeden Tag offen, außer am Sonntag.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "v6-a1-a2-002",
+      "de": "Ich esse alles gern, außer Fisch.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "v6-a1-a2-003",
+      "de": "Niemand war im Büro, außer mir.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "v6-a1-a2-004",
+      "de": "Wir essen im Garten, außer es ist zu kalt.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "v6-a1-a2-005",
+      "de": "Ich gehe zu Fuß zur Schule, außer wenn es schneit.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "v6-a1-a2-006",
+      "de": "Alle Fenster sind zu, außer dem kleinen im Bad.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "v6-a1-a2-007",
+      "de": "Der Bus ist immer pünktlich, außer am Montag.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "v6-a1-a2-008",
+      "de": "Ich habe alles eingepackt, außer der Zahnbürste.",
+      "text": "Ausnahme"
      }
     ]
    },
    "aber": {
     "connectorOptions": [
      "sondern",
-     "oder",
      "denn",
+     "oder",
      "und",
      "außer",
-     "damit",
+     "weil",
      "obwohl",
+     "deshalb",
+     "trotzdem",
      "sodass",
-     "bevor",
-     "nachdem"
+     "dass",
+     "sonst"
     ],
     "extraWords": [
      "sondern",
-     "oder",
      "denn",
-     "und",
+     "oder",
+     "weil",
+     "wegen",
+     "kein",
+     "weder",
      "außer",
-     "ausgenommen",
-     "beziehungsweise",
      "damit",
-     "obwohl",
-     "wenn"
+     "dass",
+     "trotz",
+     "statt"
     ],
     "sentences": [
      {
@@ -122,33 +170,77 @@
       "id": "v3-a1-a2-02",
       "de": "Der Pullover ist schön, aber er ist mir zu groß.",
       "text": "Gegensatz"
+     },
+     {
+      "id": "v6-a1-a2-009",
+      "de": "Ich möchte schlafen, aber die Nachbarn sind laut.",
+      "text": "Gegensatz"
+     },
+     {
+      "id": "v6-a1-a2-010",
+      "de": "Die Suppe ist heiß, aber sie schmeckt gut.",
+      "text": "Gegensatz"
+     },
+     {
+      "id": "v6-a1-a2-011",
+      "de": "Er hat ein Auto, aber er fährt lieber mit dem Rad.",
+      "text": "Gegensatz"
+     },
+     {
+      "id": "v6-a1-a2-012",
+      "de": "Ich rufe dreimal an, aber niemand antwortet.",
+      "text": "Gegensatz"
+     },
+     {
+      "id": "v6-a1-a2-013",
+      "de": "Das Hotel war teuer, aber das Frühstück war schlecht.",
+      "text": "Gegensatz"
+     },
+     {
+      "id": "v6-a1-a2-014",
+      "de": "Meine Oma ist alt, aber sie tanzt noch gern.",
+      "text": "Gegensatz"
+     },
+     {
+      "id": "v6-a1-a2-015",
+      "de": "Ich habe den Schlüssel, aber die Tür geht nicht auf.",
+      "text": "Gegensatz"
+     },
+     {
+      "id": "v6-a1-a2-016",
+      "de": "Der Weg ist lang, aber schön.",
+      "text": "Gegensatz"
      }
     ]
    },
    "oder": {
     "connectorOptions": [
+     "und",
+     "aber",
      "sondern",
      "denn",
-     "und",
+     "sonst",
+     "ob",
      "außer",
-     "aber",
-     "obwohl",
-     "sodass",
-     "bevor",
-     "nachdem",
-     "ob"
+     "noch",
+     "sowie",
+     "weder",
+     "wenn",
+     "als"
     ],
     "extraWords": [
      "sondern",
+     "noch",
+     "weder",
+     "ob",
+     "zwischen",
+     "statt",
      "denn",
-     "und",
+     "als",
+     "kein",
+     "damit",
      "außer",
-     "allein",
-     "ausgenommen",
-     "aber",
-     "obwohl",
-     "wenn",
-     "während"
+     "wie"
     ],
     "sentences": [
      {
@@ -185,33 +277,77 @@
       "id": "v3-a1-a2-03",
       "de": "Kochen wir heute selbst oder bestellen wir eine Pizza?",
       "text": "Alternative"
+     },
+     {
+      "id": "v6-a1-a2-017",
+      "de": "Trinkst du den Tee mit Zucker oder ohne Zucker?",
+      "text": "Alternative"
+     },
+     {
+      "id": "v6-a1-a2-018",
+      "de": "Ist das dein Mantel oder der Mantel von Paul?",
+      "text": "Alternative"
+     },
+     {
+      "id": "v6-a1-a2-019",
+      "de": "Kommst du mit oder bleibst du hier?",
+      "text": "Alternative"
+     },
+     {
+      "id": "v6-a1-a2-020",
+      "de": "Zahlen Sie bar oder mit Karte?",
+      "text": "Alternative"
+     },
+     {
+      "id": "v6-a1-a2-021",
+      "de": "Wir treffen uns um drei oder um vier.",
+      "text": "Alternative"
+     },
+     {
+      "id": "v6-a1-a2-022",
+      "de": "Mach die Tür zu, oder die Katze läuft weg.",
+      "text": "Warnung: Was passiert sonst?"
+     },
+     {
+      "id": "v6-a1-a2-023",
+      "de": "Ist die Prüfung am Dienstag oder am Donnerstag?",
+      "text": "Alternative"
+     },
+     {
+      "id": "v6-a1-a2-024",
+      "de": "Soll ich dir helfen oder schaffst du es allein?",
+      "text": "Alternative"
      }
     ]
    },
    "sondern": {
     "connectorOptions": [
      "aber",
+     "und",
      "oder",
      "denn",
-     "und",
+     "doch",
      "außer",
-     "sodass",
-     "bevor",
-     "nachdem",
-     "ob",
-     "dass"
+     "sonst",
+     "statt",
+     "trotzdem",
+     "als",
+     "noch",
+     "deshalb"
     ],
     "extraWords": [
-     "aber",
-     "oder",
-     "denn",
-     "und",
+     "statt",
      "außer",
-     "allein",
-     "ausgenommen",
-     "beziehungsweise",
-     "wenn",
-     "während"
+     "denn",
+     "oder",
+     "weil",
+     "sonst",
+     "ohne",
+     "noch",
+     "als",
+     "damit",
+     "gegen",
+     "wie"
     ],
     "sentences": [
      {
@@ -243,33 +379,77 @@
       "id": "v3-a1-a2-04",
       "de": "Der Termin ist nicht am Montag, sondern am Mittwoch.",
       "text": "Korrektur nach einer Verneinung"
+     },
+     {
+      "id": "v6-a1-a2-025",
+      "de": "Das ist nicht mein Hund, sondern der Hund von Lisa.",
+      "text": "Korrektur nach einer Verneinung"
+     },
+     {
+      "id": "v6-a1-a2-026",
+      "de": "Wir fahren nicht mit dem Auto, sondern mit dem Zug.",
+      "text": "Korrektur nach einer Verneinung"
+     },
+     {
+      "id": "v6-a1-a2-027",
+      "de": "Der Film beginnt nicht um sieben, sondern um acht.",
+      "text": "Korrektur nach einer Verneinung"
+     },
+     {
+      "id": "v6-a1-a2-028",
+      "de": "Er ist kein Lehrer, sondern Arzt.",
+      "text": "Korrektur nach einer Verneinung"
+     },
+     {
+      "id": "v6-a1-a2-029",
+      "de": "Meine Schwester wohnt nicht in Bonn, sondern in Köln.",
+      "text": "Korrektur nach einer Verneinung"
+     },
+     {
+      "id": "v6-a1-a2-030",
+      "de": "Sie geht nicht nach Hause, sondern arbeitet weiter.",
+      "text": "Korrektur nach einer Verneinung"
+     },
+     {
+      "id": "v6-a1-a2-031",
+      "de": "Das Kleid ist nicht blau, sondern grün.",
+      "text": "Korrektur nach einer Verneinung"
+     },
+     {
+      "id": "v6-a1-a2-032",
+      "de": "Ich brauche keinen Löffel, sondern eine Gabel.",
+      "text": "Korrektur nach einer Verneinung"
      }
     ]
    },
    "und": {
     "connectorOptions": [
-     "außer",
      "aber",
      "oder",
      "sondern",
      "denn",
+     "als",
+     "noch",
+     "dann",
+     "wie",
+     "weil",
      "sodass",
-     "bevor",
-     "nachdem",
-     "ob",
-     "dass"
+     "außerdem",
+     "doch"
     ],
     "extraWords": [
-     "außer",
-     "allein",
-     "ausgenommen",
-     "aber",
-     "oder",
      "sondern",
      "denn",
-     "während",
-     "sodass",
-     "indem"
+     "oder",
+     "weder",
+     "noch",
+     "ohne",
+     "statt",
+     "als",
+     "wie",
+     "dass",
+     "gegen",
+     "weil"
     ],
     "sentences": [
      {
@@ -301,33 +481,77 @@
       "id": "v3-a1-a2-05",
       "de": "Meine Schwester studiert in Graz und arbeitet am Wochenende.",
       "text": "Aufzählung oder Verbindung"
+     },
+     {
+      "id": "v6-a1-a2-033",
+      "de": "Der Hund und die Katze schlafen auf dem Sofa.",
+      "text": "Aufzählung oder Verbindung"
+     },
+     {
+      "id": "v6-a1-a2-034",
+      "de": "Zwei und drei sind fünf.",
+      "text": "Aufzählung oder Verbindung"
+     },
+     {
+      "id": "v6-a1-a2-035",
+      "de": "Mein Vater kocht und meine Mutter deckt den Tisch.",
+      "text": "Aufzählung oder Verbindung"
+     },
+     {
+      "id": "v6-a1-a2-036",
+      "de": "Ich stehe um sechs auf und dusche sofort.",
+      "text": "Aufzählung oder Verbindung"
+     },
+     {
+      "id": "v6-a1-a2-037",
+      "de": "Die Bank liegt zwischen der Post und dem Bahnhof.",
+      "text": "Aufzählung oder Verbindung"
+     },
+     {
+      "id": "v6-a1-a2-038",
+      "de": "Setz dich hin und erzähl mir alles.",
+      "text": "Aufzählung oder Verbindung"
+     },
+     {
+      "id": "v6-a1-a2-039",
+      "de": "Salz und Pfeffer stehen schon auf dem Tisch.",
+      "text": "Aufzählung oder Verbindung"
+     },
+     {
+      "id": "v6-a1-a2-040",
+      "de": "Wir haben eine Tochter und zwei Söhne.",
+      "text": "Aufzählung oder Verbindung"
      }
     ]
    },
    "denn": {
     "connectorOptions": [
      "weil",
+     "da",
      "deshalb",
-     "außer",
      "aber",
-     "oder",
      "sondern",
+     "oder",
      "und",
+     "dass",
+     "damit",
      "sodass",
-     "bevor",
-     "nachdem"
+     "dann",
+     "außer"
     ],
     "extraWords": [
-     "weil",
-     "deshalb",
-     "außer",
-     "allein",
-     "ausgenommen",
-     "beziehungsweise",
-     "aber",
-     "oder",
+     "dass",
+     "bevor",
+     "wegen",
      "sondern",
-     "und"
+     "oder",
+     "obwohl",
+     "ohne",
+     "warum",
+     "für",
+     "durch",
+     "wenn",
+     "trotz"
     ],
     "sentences": [
      {
@@ -359,33 +583,77 @@
       "id": "v3-a1-a2-06",
       "de": "Ich nehme den Regenschirm mit, denn am Abend soll es regnen.",
       "text": "Grund (danach ein Hauptsatz)"
+     },
+     {
+      "id": "v6-a1-a2-041",
+      "de": "Wir gehen heute ins Freibad, denn die Sonne scheint.",
+      "text": "Grund (danach ein Hauptsatz)"
+     },
+     {
+      "id": "v6-a1-a2-042",
+      "de": "Sie isst nichts, denn sie hat keinen Hunger.",
+      "text": "Grund (danach ein Hauptsatz)"
+     },
+     {
+      "id": "v6-a1-a2-043",
+      "de": "Er lernt viel, denn morgen ist die Prüfung.",
+      "text": "Grund (danach ein Hauptsatz)"
+     },
+     {
+      "id": "v6-a1-a2-044",
+      "de": "Ich kaufe neue Schuhe, denn meine alten sind kaputt.",
+      "text": "Grund (danach ein Hauptsatz)"
+     },
+     {
+      "id": "v6-a1-a2-045",
+      "de": "Sprich bitte leise, denn das Kind schläft.",
+      "text": "Grund (danach ein Hauptsatz)"
+     },
+     {
+      "id": "v6-a1-a2-046",
+      "de": "Wir nehmen ein Taxi, denn der letzte Bus ist weg.",
+      "text": "Grund (danach ein Hauptsatz)"
+     },
+     {
+      "id": "v6-a1-a2-047",
+      "de": "Das Geschäft ist zu, denn heute ist Feiertag.",
+      "text": "Grund (danach ein Hauptsatz)"
+     },
+     {
+      "id": "v6-a1-a2-048",
+      "de": "Paul lacht, denn der Witz ist gut.",
+      "text": "Grund (danach ein Hauptsatz)"
      }
     ]
    },
    "doch": {
     "connectorOptions": [
-     "oder",
      "sondern",
      "denn",
+     "oder",
      "und",
      "außer",
-     "bevor",
-     "nachdem",
-     "ob",
+     "weil",
+     "obwohl",
+     "deshalb",
+     "sodass",
      "dass",
-     "bis"
+     "sonst",
+     "auch"
     ],
     "extraWords": [
-     "ausgenommen",
-     "beziehungsweise",
-     "oder",
      "sondern",
      "denn",
-     "und",
+     "oder",
+     "weil",
+     "wegen",
+     "dass",
+     "damit",
+     "weder",
      "außer",
-     "indem",
-     "bevor",
-     "nachdem"
+     "trotz",
+     "kein",
+     "sodass"
     ],
     "sentences": [
      {
@@ -412,6 +680,41 @@
       "id": "v3-a1-a2-07",
       "de": "Er sucht seit Wochen eine Wohnung, doch er findet nichts.",
       "text": "Gegensatz"
+     },
+     {
+      "id": "v6-a1-a2-049",
+      "de": "Ich habe überall gesucht, doch die Brille ist weg.",
+      "text": "Gegensatz"
+     },
+     {
+      "id": "v6-a1-a2-050",
+      "de": "Wir wollten grillen, doch dann kam der Regen.",
+      "text": "Gegensatz"
+     },
+     {
+      "id": "v6-a1-a2-051",
+      "de": "Der Kaffee riecht gut, doch er ist noch zu heiß.",
+      "text": "Gegensatz"
+     },
+     {
+      "id": "v6-a1-a2-052",
+      "de": "Sie ruft laut, doch niemand hört sie.",
+      "text": "Gegensatz"
+     },
+     {
+      "id": "v6-a1-a2-053",
+      "de": "Der Zug sollte um acht kommen, doch er kam erst um neun.",
+      "text": "Gegensatz"
+     },
+     {
+      "id": "v6-a1-a2-054",
+      "de": "Ich wollte dir schreiben, doch mein Handy war leer.",
+      "text": "Gegensatz"
+     },
+     {
+      "id": "v6-a1-a2-055",
+      "de": "Das Auto ist alt, doch es fährt noch gut.",
+      "text": "Gegensatz"
      }
     ]
    },
@@ -419,26 +722,30 @@
     "connectorOptions": [
      "denn",
      "deshalb",
-     "bevor",
-     "nachdem",
-     "ob",
+     "obwohl",
      "dass",
+     "damit",
+     "wenn",
+     "ob",
+     "sodass",
+     "bevor",
+     "trotzdem",
      "bis",
-     "sobald",
-     "als",
-     "damit"
+     "als"
     ],
     "extraWords": [
-     "denn",
-     "deshalb",
-     "bevor",
-     "nachdem",
-     "ob",
+     "wegen",
+     "obwohl",
      "dass",
+     "als",
+     "ob",
+     "trotz",
+     "warum",
+     "bevor",
+     "für",
+     "ohne",
      "bis",
-     "wohingegen",
-     "sobald",
-     "als"
+     "durch"
     ],
     "sentences": [
      {
@@ -450,33 +757,87 @@
       "id": "v3-a1-a2-08",
       "de": "Das Baby weint, weil es Hunger hat.",
       "text": "Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-056",
+      "de": "Ich gehe früh ins Bett, weil ich müde bin.",
+      "text": "Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-057",
+      "de": "Er kommt nicht, weil er arbeiten muss.",
+      "text": "Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-058",
+      "de": "Wir bleiben heute drinnen, weil es stark regnet.",
+      "text": "Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-059",
+      "de": "Sie lernt Deutsch, weil sie in Berlin studieren will.",
+      "text": "Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-060",
+      "de": "Ich nehme die Treppe, weil der Aufzug kaputt ist.",
+      "text": "Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-061",
+      "de": "Die Kinder freuen sich, weil morgen Ferien sind.",
+      "text": "Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-062",
+      "de": "Weil der Bus nicht kam, ging ich zu Fuß.",
+      "text": "Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-063",
+      "de": "Ich esse kein Fleisch, weil ich Tiere mag.",
+      "text": "Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-064",
+      "de": "Er ist traurig, weil sein Freund weggezogen ist.",
+      "text": "Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-065",
+      "de": "Weil morgen Ostern ist, färben wir heute Eier.",
+      "text": "Grund (Verb am Ende)"
      }
     ]
    },
    "deshalb": {
     "connectorOptions": [
      "weil",
+     "denn",
      "trotzdem",
-     "nachdem",
-     "ob",
-     "dass",
-     "bis",
-     "sobald",
-     "als",
+     "da",
+     "sonst",
      "damit",
-     "obwohl"
+     "aber",
+     "danach",
+     "außerdem",
+     "davor",
+     "obwohl",
+     "sodass"
     ],
     "extraWords": [
-     "weil",
      "trotzdem",
-     "dafür",
-     "ansonsten",
-     "außerdem",
      "sonst",
-     "danach",
+     "wegen",
      "davor",
-     "währenddessen",
-     "jedoch"
+     "obwohl",
+     "damit",
+     "warum",
+     "dass",
+     "trotz",
+     "für",
+     "ohne",
+     "ob"
     ],
     "sentences": [
      {
@@ -488,6 +849,51 @@
       "id": "v3-a1-a2-09",
       "de": "Der Akku ist leer, deshalb suche ich ein Ladegerät.",
       "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v6-a1-a2-066",
+      "de": "Ich habe Fieber, deshalb bleibe ich im Bett.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v6-a1-a2-067",
+      "de": "Der Kühlschrank ist leer, deshalb gehen wir einkaufen.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v6-a1-a2-068",
+      "de": "Er spricht kein Englisch, deshalb übersetze ich für ihn.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v6-a1-a2-069",
+      "de": "Die Wohnung ist zu klein, deshalb suchen wir eine größere.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v6-a1-a2-070",
+      "de": "Sie mag Kinder, deshalb wird sie Lehrerin.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v6-a1-a2-071",
+      "de": "Es ist sehr heiß, deshalb trinken wir viel Wasser.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v6-a1-a2-072",
+      "de": "Mein Bruder hat heute frei, deshalb schläft er lange.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v6-a1-a2-073",
+      "de": "Ich habe das Wort vergessen, deshalb schaue ich im Heft nach.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v6-a1-a2-074",
+      "de": "Das Licht ist aus, deshalb sehe ich nichts.",
+      "text": "Folge (danach das Verb)"
      }
     ]
    },
@@ -495,26 +901,30 @@
     "connectorOptions": [
      "obwohl",
      "deshalb",
-     "ob",
-     "dass",
-     "bis",
-     "sobald",
-     "als",
-     "weil",
+     "aber",
+     "sonst",
+     "dann",
+     "außerdem",
+     "denn",
      "damit",
+     "weil",
+     "davor",
+     "also",
      "sodass"
     ],
     "extraWords": [
-     "obwohl",
+     "trotz",
      "deshalb",
-     "ansonsten",
-     "also",
-     "außerdem",
+     "weil",
      "sonst",
-     "danach",
+     "wegen",
+     "damit",
+     "darum",
+     "dass",
+     "ohne",
      "davor",
-     "währenddessen",
-     "dafür"
+     "gegen",
+     "ob"
     ],
     "sentences": [
      {
@@ -526,33 +936,82 @@
       "id": "v3-a1-a2-10",
       "de": "Die Suppe ist noch heiß, trotzdem isst er sie schon.",
       "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "v6-a1-a2-075",
+      "de": "Es ist kalt, trotzdem trägt er keine Jacke.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "v6-a1-a2-076",
+      "de": "Ich habe den Wecker gehört, trotzdem bin ich zu spät gekommen.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "v6-a1-a2-077",
+      "de": "Das Essen ist teuer, trotzdem ist das Restaurant voll.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "v6-a1-a2-078",
+      "de": "Er ist krank, trotzdem geht er zur Arbeit.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "v6-a1-a2-079",
+      "de": "Sie hat viel gelernt, trotzdem hat sie Angst vor der Prüfung.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "v6-a1-a2-080",
+      "de": "Der Film ist alt, trotzdem sehen wir ihn jedes Jahr.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "v6-a1-a2-081",
+      "de": "Wir haben verloren, trotzdem feiern wir.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "v6-a1-a2-082",
+      "de": "Das Wasser ist kalt, trotzdem springen die Kinder hinein.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "v6-a1-a2-083",
+      "de": "Ich kenne die Antwort, trotzdem sage ich nichts.",
+      "text": "Gegen die Erwartung (danach das Verb)"
      }
     ]
    },
    "damit": {
     "connectorOptions": [
-     "weil",
-     "deshalb",
      "dass",
-     "bis",
-     "sobald",
-     "als",
+     "dadurch",
+     "weil",
+     "ob",
+     "dafür",
      "obwohl",
-     "bevor",
-     "nachdem",
-     "ob"
+     "wenn",
+     "denn",
+     "dabei",
+     "bis",
+     "um",
+     "bevor"
     ],
     "extraWords": [
-     "weil",
-     "deshalb",
-     "dass",
-     "bis",
-     "wohingegen",
-     "sobald",
-     "als",
-     "statt",
+     "um",
+     "für",
+     "mit",
+     "ob",
      "obwohl",
-     "wenn"
+     "bevor",
+     "bis",
+     "dabei",
+     "ohne",
+     "trotz",
+     "wegen",
+     "gegen"
     ],
     "sentences": [
      {
@@ -564,33 +1023,82 @@
       "id": "v3-a1-a2-11",
       "de": "Ich stelle den Wecker, damit ich nicht verschlafe.",
       "text": "Ziel oder Absicht"
+     },
+     {
+      "id": "v6-a1-a2-084",
+      "de": "Ich mache das Licht an, damit du besser siehst.",
+      "text": "Ziel oder Absicht"
+     },
+     {
+      "id": "v6-a1-a2-085",
+      "de": "Sie schreibt den Namen auf, damit sie ihn nicht vergisst.",
+      "text": "Ziel oder Absicht"
+     },
+     {
+      "id": "v6-a1-a2-086",
+      "de": "Ich nehme einen Schirm mit, damit ich nicht nass werde.",
+      "text": "Ziel oder Absicht"
+     },
+     {
+      "id": "v6-a1-a2-087",
+      "de": "Der Vater hebt das Kind hoch, damit es alles sehen kann.",
+      "text": "Ziel oder Absicht"
+     },
+     {
+      "id": "v6-a1-a2-088",
+      "de": "Wir gehen früh los, damit wir den Zug nicht verpassen.",
+      "text": "Ziel oder Absicht"
+     },
+     {
+      "id": "v6-a1-a2-089",
+      "de": "Er spart Geld, damit seine Kinder studieren können.",
+      "text": "Ziel oder Absicht"
+     },
+     {
+      "id": "v6-a1-a2-090",
+      "de": "Mach das Fenster zu, damit es warm bleibt.",
+      "text": "Ziel oder Absicht"
+     },
+     {
+      "id": "v6-a1-a2-091",
+      "de": "Ich gebe dir meine Nummer, damit du mich anrufen kannst.",
+      "text": "Ziel oder Absicht"
+     },
+     {
+      "id": "v6-a1-a2-092",
+      "de": "Wir stellen Schilder auf, damit alle den Weg finden.",
+      "text": "Ziel oder Absicht"
      }
     ]
    },
    "sodass": {
     "connectorOptions": [
-     "deshalb",
+     "dass",
      "weil",
-     "bis",
-     "sobald",
-     "als",
+     "so",
      "obwohl",
-     "bevor",
-     "nachdem",
      "ob",
-     "dass"
+     "denn",
+     "deshalb",
+     "bevor",
+     "wenn",
+     "bis",
+     "trotzdem",
+     "als"
     ],
     "extraWords": [
-     "deshalb",
-     "weil",
-     "bis",
-     "wohingegen",
-     "sobald",
-     "als",
-     "statt",
+     "ob",
      "obwohl",
-     "wenn",
-     "während"
+     "bevor",
+     "bis",
+     "wegen",
+     "trotz",
+     "als",
+     "für",
+     "um",
+     "gegen",
+     "trotzdem",
+     "ohne"
     ],
     "sentences": [
      {
@@ -602,33 +1110,77 @@
       "id": "v3-a1-a2-12",
       "de": "Der Zug fiel aus, sodass wir ein Taxi nahmen.",
       "text": "Folge (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-093",
+      "de": "Es war sehr dunkel, sodass wir nichts sahen.",
+      "text": "Folge (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-094",
+      "de": "Der Bus kam zu spät, sodass ich den Zug verpasste.",
+      "text": "Folge (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-095",
+      "de": "Er sprach sehr leise, sodass ihn niemand hörte.",
+      "text": "Folge (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-096",
+      "de": "Die Tür war offen, sodass die Katze weglief.",
+      "text": "Folge (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-097",
+      "de": "Meine Uhr ging falsch, sodass ich zu früh kam.",
+      "text": "Folge (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-098",
+      "de": "Alle halfen mit, sodass wir schnell fertig waren.",
+      "text": "Folge (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-099",
+      "de": "Der Koch war krank, sodass es nur Suppe gab.",
+      "text": "Folge (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-100",
+      "de": "Das Kind schrie laut, sodass alle aufwachten.",
+      "text": "Folge (Verb am Ende)"
      }
     ]
    },
    "als": {
     "connectorOptions": [
-     "weil",
-     "damit",
-     "obwohl",
-     "sodass",
+     "wenn",
+     "wie",
      "bevor",
      "ob",
      "dass",
      "bis",
+     "seit",
+     "obwohl",
+     "wann",
      "denn",
-     "und"
+     "dann",
+     "damit"
     ],
     "extraWords": [
-     "wohingegen",
-     "statt",
-     "weil",
-     "damit",
-     "obwohl",
+     "wie",
      "wenn",
-     "während",
-     "sodass",
-     "indem",
-     "bevor"
+     "wann",
+     "bevor",
+     "seit",
+     "bis",
+     "vor",
+     "dass",
+     "ob",
+     "obwohl",
+     "von",
+     "damit"
     ],
     "sentences": [
      {
@@ -638,7 +1190,7 @@
      },
      {
       "id": "subjunktionen-inhalt-frage-als-1-task",
-      "de": "Als ich ein Kind war, spielte ich hier oft.",
+      "de": "Als ich klein war, hatten wir einen Garten.",
       "text": "Ein Zeitpunkt in der Vergangenheit"
      },
      {
@@ -660,33 +1212,77 @@
       "id": "v3-a1-a2-13",
       "de": "Als es klingelte, stand ich unter der Dusche.",
       "text": "Ein Zeitpunkt in der Vergangenheit"
+     },
+     {
+      "id": "v6-a1-a2-101",
+      "de": "Mein Bruder ist älter als ich.",
+      "text": "Vergleich: beides ist verschieden"
+     },
+     {
+      "id": "v6-a1-a2-102",
+      "de": "Heute ist es wärmer als gestern.",
+      "text": "Vergleich: beides ist verschieden"
+     },
+     {
+      "id": "v6-a1-a2-103",
+      "de": "Ich trinke lieber Tee als Kaffee.",
+      "text": "Vergleich: beides ist verschieden"
+     },
+     {
+      "id": "v6-a1-a2-104",
+      "de": "Der Zug ist schneller als der Bus.",
+      "text": "Vergleich: beides ist verschieden"
+     },
+     {
+      "id": "v6-a1-a2-105",
+      "de": "Als ich sechs war, kam ich in die Schule.",
+      "text": "Ein Zeitpunkt in der Vergangenheit"
+     },
+     {
+      "id": "v6-a1-a2-106",
+      "de": "Als wir in Rom waren, war es sehr heiß.",
+      "text": "Ein Zeitpunkt in der Vergangenheit"
+     },
+     {
+      "id": "v6-a1-a2-107",
+      "de": "Ich war sehr froh, als ich deinen Brief bekam.",
+      "text": "Ein Zeitpunkt in der Vergangenheit"
+     },
+     {
+      "id": "v6-a1-a2-108",
+      "de": "Als der Film zu Ende war, gingen wir nach Hause.",
+      "text": "Ein Zeitpunkt in der Vergangenheit"
      }
     ]
    },
    "ob": {
     "connectorOptions": [
      "dass",
-     "sobald",
-     "als",
+     "wenn",
+     "wann",
      "weil",
-     "damit",
+     "wie",
      "obwohl",
-     "sodass",
-     "bevor",
-     "nachdem",
-     "bis"
+     "als",
+     "oder",
+     "damit",
+     "warum",
+     "falls",
+     "bevor"
     ],
     "extraWords": [
      "dass",
-     "sobald",
-     "als",
-     "statt",
-     "weil",
-     "damit",
-     "obwohl",
      "wenn",
-     "während",
-     "sodass"
+     "obwohl",
+     "weil",
+     "oder",
+     "als",
+     "damit",
+     "bis",
+     "denn",
+     "seit",
+     "um",
+     "falls"
     ],
     "sentences": [
      {
@@ -718,33 +1314,77 @@
       "id": "v3-a1-a2-14",
       "de": "Kannst du nachsehen, ob die Tür abgeschlossen ist?",
       "text": "Indirekte Ja-Nein-Frage"
+     },
+     {
+      "id": "v6-a1-a2-109",
+      "de": "Weißt du, ob der Laden noch offen ist?",
+      "text": "Indirekte Ja-Nein-Frage"
+     },
+     {
+      "id": "v6-a1-a2-110",
+      "de": "Sie fragt, ob wir mitkommen.",
+      "text": "Indirekte Ja-Nein-Frage"
+     },
+     {
+      "id": "v6-a1-a2-111",
+      "de": "Ich bin nicht sicher, ob das richtig ist.",
+      "text": "Indirekte Ja-Nein-Frage"
+     },
+     {
+      "id": "v6-a1-a2-112",
+      "de": "Frag bitte, ob das Zimmer noch frei ist.",
+      "text": "Indirekte Ja-Nein-Frage"
+     },
+     {
+      "id": "v6-a1-a2-113",
+      "de": "Wir wissen noch nicht, ob wir umziehen.",
+      "text": "Indirekte Ja-Nein-Frage"
+     },
+     {
+      "id": "v6-a1-a2-114",
+      "de": "Er sieht nach, ob Post gekommen ist.",
+      "text": "Indirekte Ja-Nein-Frage"
+     },
+     {
+      "id": "v6-a1-a2-115",
+      "de": "Können Sie mir sagen, ob der Arzt heute da ist?",
+      "text": "Indirekte Ja-Nein-Frage"
+     },
+     {
+      "id": "v6-a1-a2-116",
+      "de": "Mich interessiert, ob du den Film kennst.",
+      "text": "Indirekte Ja-Nein-Frage"
      }
     ]
    },
    "dass": {
     "connectorOptions": [
      "ob",
-     "als",
      "weil",
      "damit",
+     "wenn",
+     "was",
+     "wie",
      "obwohl",
      "sodass",
+     "als",
+     "denn",
      "bevor",
-     "nachdem",
-     "bis",
-     "sobald"
+     "bis"
     ],
     "extraWords": [
      "ob",
-     "als",
-     "statt",
+     "das",
+     "was",
      "weil",
      "damit",
-     "obwohl",
      "wenn",
-     "während",
-     "sodass",
-     "indem"
+     "obwohl",
+     "als",
+     "denn",
+     "um",
+     "bis",
+     "warum"
     ],
     "sentences": [
      {
@@ -776,6 +1416,46 @@
       "id": "v3-a1-a2-15",
       "de": "Ich hoffe, dass dir das Geschenk gefällt.",
       "text": "Inhalt einer Aussage oder eines Gedankens"
+     },
+     {
+      "id": "v6-a1-a2-117",
+      "de": "Ich finde, dass du recht hast.",
+      "text": "Inhalt einer Aussage oder eines Gedankens"
+     },
+     {
+      "id": "v6-a1-a2-118",
+      "de": "Er sagt, dass er heute später kommt.",
+      "text": "Inhalt einer Aussage oder eines Gedankens"
+     },
+     {
+      "id": "v6-a1-a2-119",
+      "de": "Schön, dass du da bist!",
+      "text": "Inhalt einer Aussage oder eines Gedankens"
+     },
+     {
+      "id": "v6-a1-a2-120",
+      "de": "Es tut mir leid, dass ich zu spät bin.",
+      "text": "Inhalt einer Aussage oder eines Gedankens"
+     },
+     {
+      "id": "v6-a1-a2-121",
+      "de": "Wir freuen uns, dass ihr uns besucht.",
+      "text": "Inhalt einer Aussage oder eines Gedankens"
+     },
+     {
+      "id": "v6-a1-a2-122",
+      "de": "Ich habe gelesen, dass das Museum neu ist.",
+      "text": "Inhalt einer Aussage oder eines Gedankens"
+     },
+     {
+      "id": "v6-a1-a2-123",
+      "de": "Vergiss nicht, dass wir morgen Besuch bekommen.",
+      "text": "Inhalt einer Aussage oder eines Gedankens"
+     },
+     {
+      "id": "v6-a1-a2-124",
+      "de": "Es ist schade, dass der Kurs schon endet.",
+      "text": "Inhalt einer Aussage oder eines Gedankens"
      }
     ]
    },
@@ -783,26 +1463,30 @@
     "connectorOptions": [
      "denn",
      "deshalb",
-     "damit",
      "obwohl",
-     "sodass",
-     "bevor",
-     "nachdem",
-     "ob",
+     "damit",
+     "dann",
      "dass",
+     "wenn",
+     "ob",
+     "sodass",
+     "trotzdem",
+     "bevor",
      "bis"
     ],
     "extraWords": [
-     "denn",
-     "deshalb",
-     "statt",
-     "damit",
+     "wegen",
+     "dass",
+     "bis",
      "obwohl",
+     "dort",
+     "ob",
+     "trotz",
+     "warum",
+     "bevor",
+     "für",
      "wenn",
-     "während",
-     "sodass",
-     "indem",
-     "bevor"
+     "durch"
     ],
     "sentences": [
      {
@@ -814,6 +1498,46 @@
       "id": "v3-a1-a2-16",
       "de": "Da der Laden schon geschlossen war, gingen wir wieder nach Hause.",
       "text": "Bekannter Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-125",
+      "de": "Da es schon spät ist, gehe ich jetzt nach Hause.",
+      "text": "Bekannter Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-126",
+      "de": "Wir essen drinnen, da es draußen windig ist.",
+      "text": "Bekannter Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-127",
+      "de": "Da ich kein Auto habe, fahre ich mit dem Bus.",
+      "text": "Bekannter Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-128",
+      "de": "Da heute Sonntag ist, sind die Geschäfte zu.",
+      "text": "Bekannter Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-129",
+      "de": "Sie bleibt im Büro, da sie noch viel Arbeit hat.",
+      "text": "Bekannter Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-130",
+      "de": "Da der Kurs voll ist, warte ich auf den nächsten.",
+      "text": "Bekannter Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-131",
+      "de": "Ich schreibe eine Nachricht, da du nicht ans Telefon gehst.",
+      "text": "Bekannter Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-132",
+      "de": "Da alle Hunger hatten, machten wir eine Pause.",
+      "text": "Bekannter Grund (Verb am Ende)"
      }
     ]
    },
@@ -821,26 +1545,30 @@
     "connectorOptions": [
      "trotzdem",
      "weil",
-     "damit",
-     "sodass",
-     "bevor",
-     "nachdem",
-     "ob",
+     "aber",
+     "wenn",
      "dass",
-     "bis",
-     "sobald"
+     "ob",
+     "damit",
+     "da",
+     "sodass",
+     "denn",
+     "bevor",
+     "dennoch"
     ],
     "extraWords": [
-     "trotzdem",
+     "trotz",
      "weil",
+     "ob",
+     "wegen",
      "damit",
+     "deshalb",
      "wenn",
-     "während",
-     "sodass",
-     "indem",
-     "bevor",
-     "nachdem",
-     "ob"
+     "dass",
+     "ohne",
+     "gegen",
+     "denn",
+     "sodass"
     ],
     "sentences": [
      {
@@ -852,33 +1580,82 @@
       "id": "v3-a1-a2-17",
       "de": "Obwohl das Wasser kalt ist, schwimmen die Kinder im See.",
       "text": "Gegengrund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-133",
+      "de": "Er geht schwimmen, obwohl das Wasser kalt ist.",
+      "text": "Gegengrund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-134",
+      "de": "Obwohl es regnet, spielen die Kinder draußen.",
+      "text": "Gegengrund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-135",
+      "de": "Ich bin noch müde, obwohl ich lange geschlafen habe.",
+      "text": "Gegengrund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-136",
+      "de": "Sie kauft die Schuhe, obwohl sie sehr teuer sind.",
+      "text": "Gegengrund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-137",
+      "de": "Obwohl er kein Geld hat, lädt er alle ein.",
+      "text": "Gegengrund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-138",
+      "de": "Wir verstehen uns gut, obwohl wir sehr verschieden sind.",
+      "text": "Gegengrund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-139",
+      "de": "Obwohl das Buch dick ist, lese ich es in zwei Tagen.",
+      "text": "Gegengrund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-140",
+      "de": "Der Hund bellt, obwohl niemand an der Tür ist.",
+      "text": "Gegengrund (Verb am Ende)"
+     },
+     {
+      "id": "v6-a1-a2-141",
+      "de": "Obwohl sie Angst hat, steigt sie ins Flugzeug.",
+      "text": "Gegengrund (Verb am Ende)"
      }
     ]
    },
    "bevor": {
     "connectorOptions": [
-     "nachdem",
-     "damit",
-     "obwohl",
-     "sodass",
-     "ob",
-     "dass",
-     "sobald",
-     "als",
-     "weil",
-     "aber"
-    ],
-    "extraWords": [
      "davor",
      "nachdem",
+     "vor",
+     "seit",
+     "als",
+     "sobald",
+     "während",
+     "dass",
      "damit",
+     "weil",
+     "ob",
+     "obwohl"
+    ],
+    "extraWords": [
+     "vor",
+     "trotz",
+     "seit",
+     "dass",
+     "weil",
      "obwohl",
-     "wenn",
+     "ob",
+     "wegen",
+     "für",
      "während",
      "sodass",
-     "indem",
-     "ob",
-     "dass"
+     "wann"
     ],
     "sentences": [
      {
@@ -905,33 +1682,72 @@
       "id": "v3-a1-a2-18",
       "de": "Bevor wir losfahren, prüfe ich die Reifen.",
       "text": "Das passiert später als die andere Handlung"
+     },
+     {
+      "id": "v6-a1-a2-142",
+      "de": "Wasch dir die Hände, bevor du isst.",
+      "text": "Das passiert später als die andere Handlung"
+     },
+     {
+      "id": "v6-a1-a2-143",
+      "de": "Bevor ich einschlafe, lese ich noch ein bisschen.",
+      "text": "Das passiert später als die andere Handlung"
+     },
+     {
+      "id": "v6-a1-a2-144",
+      "de": "Sie trinkt ein Glas Wasser, bevor sie joggen geht.",
+      "text": "Das passiert später als die andere Handlung"
+     },
+     {
+      "id": "v6-a1-a2-145",
+      "de": "Mach das Licht aus, bevor du das Haus verlässt.",
+      "text": "Das passiert später als die andere Handlung"
+     },
+     {
+      "id": "v6-a1-a2-146",
+      "de": "Bevor der Film anfängt, kaufen wir Popcorn.",
+      "text": "Das passiert später als die andere Handlung"
+     },
+     {
+      "id": "v6-a1-a2-147",
+      "de": "Wir müssen tanken, bevor wir auf die Autobahn fahren.",
+      "text": "Das passiert später als die andere Handlung"
+     },
+     {
+      "id": "v6-a1-a2-148",
+      "de": "Bevor ich etwas kaufe, vergleiche ich die Preise.",
+      "text": "Das passiert später als die andere Handlung"
      }
     ]
    },
    "ehe": {
     "connectorOptions": [
-     "obwohl",
-     "sodass",
      "nachdem",
-     "ob",
-     "dass",
-     "sobald",
+     "davor",
+     "vor",
+     "seit",
      "als",
+     "sobald",
+     "während",
+     "dass",
      "weil",
-     "damit",
-     "aber"
+     "obwohl",
+     "ob",
+     "sodass"
     ],
     "extraWords": [
-     "obwohl",
+     "vor",
      "wenn",
+     "seit",
      "während",
-     "sodass",
-     "indem",
-     "nachdem",
-     "ob",
      "dass",
-     "wohingegen",
-     "sobald"
+     "weil",
+     "trotz",
+     "ob",
+     "obwohl",
+     "wegen",
+     "sodass",
+     "wann"
     ],
     "sentences": [
      {
@@ -958,33 +1774,67 @@
       "id": "v3-a1-a2-19",
       "de": "Mach das Fenster zu, ehe es regnet.",
       "text": "Das passiert später als die andere Handlung"
+     },
+     {
+      "id": "v6-a1-a2-149",
+      "de": "Er klopft an, ehe er die Tür öffnet.",
+      "text": "Das passiert später als die andere Handlung"
+     },
+     {
+      "id": "v6-a1-a2-150",
+      "de": "Ehe die Sonne aufging, waren wir schon unterwegs.",
+      "text": "Das passiert später als die andere Handlung"
+     },
+     {
+      "id": "v6-a1-a2-151",
+      "de": "Du musst gut überlegen, ehe du Nein sagst.",
+      "text": "Das passiert später als die andere Handlung"
+     },
+     {
+      "id": "v6-a1-a2-152",
+      "de": "Ehe der Winter kommt, reparieren wir das Dach.",
+      "text": "Das passiert später als die andere Handlung"
+     },
+     {
+      "id": "v6-a1-a2-153",
+      "de": "Sie fragte dreimal, ehe er antwortete.",
+      "text": "Das passiert später als die andere Handlung"
+     },
+     {
+      "id": "v6-a1-a2-154",
+      "de": "Du musst etwas essen, ehe du das Medikament nimmst.",
+      "text": "Das passiert später als die andere Handlung"
      }
     ]
    },
    "bis": {
     "connectorOptions": [
-     "sodass",
      "nachdem",
-     "ob",
-     "dass",
-     "sobald",
+     "seit",
      "als",
+     "sobald",
+     "während",
+     "dass",
+     "ob",
      "weil",
-     "damit",
+     "wenn",
      "obwohl",
-     "oder"
+     "wie",
+     "damit"
     ],
     "extraWords": [
-     "wenn",
-     "während",
-     "sodass",
-     "indem",
+     "seit",
+     "von",
      "nachdem",
-     "ob",
      "dass",
-     "wohingegen",
-     "sobald",
-     "als"
+     "während",
+     "ob",
+     "zu",
+     "weil",
+     "obwohl",
+     "wegen",
+     "wann",
+     "für"
     ],
     "sentences": [
      {
@@ -1011,33 +1861,72 @@
       "id": "v3-a1-a2-20",
       "de": "Das Baby schläft, bis der Hund bellt.",
       "text": "Endpunkt einer Zeit"
+     },
+     {
+      "id": "v6-a1-a2-155",
+      "de": "Ich warte hier, bis du zurückkommst.",
+      "text": "Endpunkt einer Zeit"
+     },
+     {
+      "id": "v6-a1-a2-156",
+      "de": "Die Kinder spielen draußen, bis es dunkel wird.",
+      "text": "Endpunkt einer Zeit"
+     },
+     {
+      "id": "v6-a1-a2-157",
+      "de": "Koch die Nudeln, bis sie weich sind.",
+      "text": "Endpunkt einer Zeit"
+     },
+     {
+      "id": "v6-a1-a2-158",
+      "de": "Bis das Essen fertig ist, decke ich den Tisch.",
+      "text": "Endpunkt einer Zeit"
+     },
+     {
+      "id": "v6-a1-a2-159",
+      "de": "Er übt das Lied, bis er es auswendig kann.",
+      "text": "Endpunkt einer Zeit"
+     },
+     {
+      "id": "v6-a1-a2-160",
+      "de": "Es dauert noch eine Woche, bis das Paket ankommt.",
+      "text": "Endpunkt einer Zeit"
+     },
+     {
+      "id": "v6-a1-a2-161",
+      "de": "Wir haben getanzt, bis die Musik aufhörte.",
+      "text": "Endpunkt einer Zeit"
      }
     ]
    },
    "nachdem": {
     "connectorOptions": [
-     "bevor",
-     "sodass",
-     "ob",
-     "dass",
-     "bis",
-     "weil",
-     "damit",
-     "obwohl",
-     "sondern",
-     "denn"
-    ],
-    "extraWords": [
      "danach",
      "bevor",
-     "während",
-     "sodass",
-     "indem",
-     "ob",
-     "dass",
      "bis",
-     "wohingegen",
-     "statt"
+     "seit",
+     "während",
+     "dass",
+     "weil",
+     "davor",
+     "ob",
+     "damit",
+     "wenn",
+     "obwohl"
+    ],
+    "extraWords": [
+     "nach",
+     "bevor",
+     "vor",
+     "bis",
+     "während",
+     "dass",
+     "ob",
+     "damit",
+     "wegen",
+     "obwohl",
+     "wann",
+     "für"
     ],
     "sentences": [
      {
@@ -1064,33 +1953,72 @@
       "id": "v3-a1-a2-21",
       "de": "Nachdem wir gefrühstückt hatten, machten wir einen Ausflug.",
       "text": "Das ist schon vorher passiert"
+     },
+     {
+      "id": "v6-a1-a2-162",
+      "de": "Nachdem ich geduscht habe, frühstücke ich.",
+      "text": "Das ist schon vorher passiert"
+     },
+     {
+      "id": "v6-a1-a2-163",
+      "de": "Nachdem der Gast bezahlt hatte, verließ er das Café.",
+      "text": "Das ist schon vorher passiert"
+     },
+     {
+      "id": "v6-a1-a2-164",
+      "de": "Sie rief mich an, nachdem sie den Brief gelesen hatte.",
+      "text": "Das ist schon vorher passiert"
+     },
+     {
+      "id": "v6-a1-a2-165",
+      "de": "Nachdem es geregnet hatte, war die Luft frisch.",
+      "text": "Das ist schon vorher passiert"
+     },
+     {
+      "id": "v6-a1-a2-166",
+      "de": "Ich räume die Küche auf, nachdem alle gegessen haben.",
+      "text": "Das ist schon vorher passiert"
+     },
+     {
+      "id": "v6-a1-a2-167",
+      "de": "Nachdem Tom umgezogen war, fand er schnell neue Freunde.",
+      "text": "Das ist schon vorher passiert"
+     },
+     {
+      "id": "v6-a1-a2-168",
+      "de": "Nachdem die Gäste gegangen waren, wurde es still.",
+      "text": "Das ist schon vorher passiert"
      }
     ]
    },
    "sobald": {
     "connectorOptions": [
-     "sodass",
-     "bevor",
-     "ob",
-     "dass",
      "bis",
-     "weil",
-     "damit",
+     "bevor",
+     "dann",
+     "dass",
+     "ob",
      "obwohl",
-     "denn",
-     "und"
+     "während",
+     "damit",
+     "seit",
+     "weil",
+     "sodass",
+     "danach"
     ],
     "extraWords": [
-     "sodass",
-     "indem",
+     "bis",
      "bevor",
+     "seit",
      "ob",
      "dass",
-     "bis",
-     "wohingegen",
-     "statt",
-     "weil",
-     "damit"
+     "obwohl",
+     "damit",
+     "wann",
+     "während",
+     "vor",
+     "um",
+     "wegen"
     ],
     "sentences": [
      {
@@ -1122,6 +2050,36 @@
       "id": "v3-a1-a2-22",
       "de": "Sobald das Paket da ist, gebe ich dir Bescheid.",
       "text": "Direkt danach, ohne Pause"
+     },
+     {
+      "id": "v6-a1-a2-169",
+      "de": "Sobald es dunkel wird, gehen die Lampen an.",
+      "text": "Direkt danach, ohne Pause"
+     },
+     {
+      "id": "v6-a1-a2-170",
+      "de": "Schreib mir, sobald du angekommen bist.",
+      "text": "Direkt danach, ohne Pause"
+     },
+     {
+      "id": "v6-a1-a2-171",
+      "de": "Sobald das Wasser kocht, gebe ich die Nudeln hinein.",
+      "text": "Direkt danach, ohne Pause"
+     },
+     {
+      "id": "v6-a1-a2-172",
+      "de": "Wir fahren los, sobald alle im Auto sitzen.",
+      "text": "Direkt danach, ohne Pause"
+     },
+     {
+      "id": "v6-a1-a2-173",
+      "de": "Sobald die Ampel grün ist, dürfen wir gehen.",
+      "text": "Direkt danach, ohne Pause"
+     },
+     {
+      "id": "v6-a1-a2-174",
+      "de": "Das Baby lacht, sobald es seine Mutter sieht.",
+      "text": "Direkt danach, ohne Pause"
      }
     ]
    }
@@ -1133,24 +2091,26 @@
      "weder ... noch",
      "je ... desto",
      "je ... umso",
-     "weil",
-     "damit",
-     "obwohl",
-     "wenn",
-     "während",
-     "sodass"
+     "obwohl ... trotzdem",
+     "wenn ... dann",
+     "ob ... oder",
+     "erst ... dann",
+     "so ... wie",
+     "mehr ... als"
     ],
     "extraWords": [
      "entweder",
      "oder",
      "weder",
      "noch",
+     "sowohl",
      "je",
      "desto",
+     "wohingegen",
+     "beiderseits",
+     "statt",
      "umso",
-     "weil",
-     "damit",
-     "obwohl"
+     "damit"
     ],
     "sentences": [
      {
@@ -1177,33 +2137,65 @@
       "id": "v3-b1-b2-01",
       "de": "Einerseits möchte sie umziehen, andererseits mag sie ihre Nachbarn.",
       "text": "Zwei Seiten einer Sache"
+     },
+     {
+      "id": "v6-b1-b2-001",
+      "de": "Einerseits lebe ich gern in der Stadt, andererseits fehlt mir die Natur.",
+      "text": "Zwei Seiten einer Sache"
+     },
+     {
+      "id": "v6-b1-b2-002",
+      "de": "Einerseits spart das neue Gerät Strom, andererseits kostet es sehr viel.",
+      "text": "Zwei Seiten einer Sache"
+     },
+     {
+      "id": "v6-b1-b2-003",
+      "de": "Einerseits freut er sich auf die Rente, andererseits hat er Angst vor Langeweile.",
+      "text": "Zwei Seiten einer Sache"
+     },
+     {
+      "id": "v6-b1-b2-004",
+      "de": "Einerseits verstehe ich deinen Ärger, andererseits war es keine Absicht.",
+      "text": "Zwei Seiten einer Sache"
+     },
+     {
+      "id": "v6-b1-b2-005",
+      "de": "Einerseits will das Dorf mehr Touristen, andererseits stört viele der Lärm.",
+      "text": "Zwei Seiten einer Sache"
+     },
+     {
+      "id": "v6-b1-b2-006",
+      "de": "Einerseits hilft das Handy beim Lernen, andererseits lenkt es ständig ab.",
+      "text": "Zwei Seiten einer Sache"
      }
     ]
    },
    "entweder ... oder": {
     "connectorOptions": [
-     "einerseits ... andererseits",
-     "nicht nur ... sondern auch",
-     "sowohl ... als auch",
      "weder ... noch",
+     "sowohl ... als auch",
+     "nicht nur ... sondern auch",
      "zwar ... aber",
      "je ... desto",
+     "einerseits ... andererseits",
+     "so ... wie",
+     "wenn ... dann",
      "je ... umso",
-     "damit",
-     "obwohl",
-     "wenn"
+     "mehr ... als"
     ],
     "extraWords": [
-     "nicht",
-     "nur",
-     "sondern",
-     "auch",
-     "sowohl",
-     "als",
      "weder",
      "noch",
+     "sowohl",
      "zwar",
-     "aber"
+     "sondern",
+     "je",
+     "desto",
+     "beide",
+     "statt",
+     "ob",
+     "kein",
+     "außer"
     ],
     "sentences": [
      {
@@ -1235,33 +2227,65 @@
       "id": "v3-b1-b2-02",
       "de": "Entweder rufst du heute an oder du schreibst eine E-Mail.",
       "text": "Nur eine von zwei Möglichkeiten"
+     },
+     {
+      "id": "v6-b1-b2-007",
+      "de": "Der Schlüssel liegt entweder in der Küche oder im Auto.",
+      "text": "Nur eine von zwei Möglichkeiten"
+     },
+     {
+      "id": "v6-b1-b2-008",
+      "de": "Entweder kommst du pünktlich, oder wir fahren ohne dich.",
+      "text": "Nur eine von zwei Möglichkeiten"
+     },
+     {
+      "id": "v6-b1-b2-009",
+      "de": "Sie möchte entweder Medizin oder Biologie studieren.",
+      "text": "Nur eine von zwei Möglichkeiten"
+     },
+     {
+      "id": "v6-b1-b2-010",
+      "de": "Die Sitzung findet entweder am Montag oder am Freitag statt.",
+      "text": "Nur eine von zwei Möglichkeiten"
+     },
+     {
+      "id": "v6-b1-b2-011",
+      "de": "Entweder hat er mich nicht gesehen, oder er wollte nicht grüßen.",
+      "text": "Nur eine von zwei Möglichkeiten"
+     },
+     {
+      "id": "v6-b1-b2-012",
+      "de": "Man kann die Rechnung entweder bar oder online bezahlen.",
+      "text": "Nur eine von zwei Möglichkeiten"
      }
     ]
    },
    "nicht nur ... sondern auch": {
     "connectorOptions": [
-     "entweder ... oder",
      "weder ... noch",
+     "entweder ... oder",
      "zwar ... aber",
      "je ... desto",
      "je ... umso",
-     "obwohl",
-     "wenn",
-     "während",
-     "sodass",
-     "indem"
+     "so ... wie",
+     "nicht ... sondern",
+     "mehr ... als",
+     "wenn ... dann",
+     "kaum ... als"
     ],
     "extraWords": [
      "weder",
      "noch",
+     "entweder",
+     "oder",
      "zwar",
      "aber",
      "je",
      "desto",
-     "umso",
-     "entweder",
-     "oder",
-     "obwohl"
+     "kein",
+     "statt",
+     "außer",
+     "als"
     ],
     "sentences": [
      {
@@ -1288,33 +2312,65 @@
       "id": "v3-b1-b2-03",
       "de": "Das Café hat nicht nur guten Kuchen, sondern auch einen schönen Garten.",
       "text": "Das Zweite kommt verstärkend dazu"
+     },
+     {
+      "id": "v6-b1-b2-013",
+      "de": "Das Buch ist nicht nur spannend, sondern auch lehrreich.",
+      "text": "Das Zweite kommt verstärkend dazu"
+     },
+     {
+      "id": "v6-b1-b2-014",
+      "de": "Sie spielt nicht nur Klavier, sondern auch Geige.",
+      "text": "Das Zweite kommt verstärkend dazu"
+     },
+     {
+      "id": "v6-b1-b2-015",
+      "de": "Er hat nicht nur gekocht, sondern auch das Geschirr gespült.",
+      "text": "Das Zweite kommt verstärkend dazu"
+     },
+     {
+      "id": "v6-b1-b2-016",
+      "de": "Die Firma verkauft nicht nur in Europa, sondern auch in Asien.",
+      "text": "Das Zweite kommt verstärkend dazu"
+     },
+     {
+      "id": "v6-b1-b2-017",
+      "de": "Wir waren nicht nur müde, sondern auch völlig durchnässt.",
+      "text": "Das Zweite kommt verstärkend dazu"
+     },
+     {
+      "id": "v6-b1-b2-018",
+      "de": "Sport macht nicht nur fit, sondern auch glücklich.",
+      "text": "Das Zweite kommt verstärkend dazu"
      }
     ]
    },
    "sowohl ... als auch": {
     "connectorOptions": [
-     "entweder ... oder",
      "weder ... noch",
+     "entweder ... oder",
      "zwar ... aber",
      "je ... desto",
      "je ... umso",
-     "wenn",
-     "während",
-     "sodass",
-     "indem",
-     "wohingegen"
+     "so ... wie",
+     "nicht ... sondern",
+     "mehr ... als",
+     "wenn ... dann",
+     "obwohl ... trotzdem"
     ],
     "extraWords": [
      "weder",
      "noch",
-     "zwar",
-     "aber",
-     "je",
-     "desto",
-     "umso",
      "entweder",
      "oder",
-     "wenn"
+     "zwar",
+     "aber",
+     "trotz",
+     "statt",
+     "desto",
+     "kein",
+     "außer",
+     "ohne"
     ],
     "sentences": [
      {
@@ -1341,33 +2397,65 @@
       "id": "v3-b1-b2-04",
       "de": "Der Film gefällt sowohl den Kindern als auch den Großeltern.",
       "text": "Beides gilt"
+     },
+     {
+      "id": "v6-b1-b2-019",
+      "de": "Das Museum ist sowohl für Kinder als auch für Erwachsene interessant.",
+      "text": "Beides gilt"
+     },
+     {
+      "id": "v6-b1-b2-020",
+      "de": "Sie arbeitet sowohl im Büro als auch von zu Hause.",
+      "text": "Beides gilt"
+     },
+     {
+      "id": "v6-b1-b2-021",
+      "de": "Sowohl der Preis als auch die Qualität überzeugen mich.",
+      "text": "Beides gilt"
+     },
+     {
+      "id": "v6-b1-b2-022",
+      "de": "Er kann sowohl gut zuhören als auch klar erklären.",
+      "text": "Beides gilt"
+     },
+     {
+      "id": "v6-b1-b2-023",
+      "de": "Der Mantel schützt sowohl vor Wind als auch vor Regen.",
+      "text": "Beides gilt"
+     },
+     {
+      "id": "v6-b1-b2-024",
+      "de": "Wir haben sowohl Berlin als auch Dresden besucht.",
+      "text": "Beides gilt"
      }
     ]
    },
    "weder ... noch": {
     "connectorOptions": [
-     "einerseits ... andererseits",
+     "sowohl ... als auch",
      "entweder ... oder",
      "nicht nur ... sondern auch",
-     "sowohl ... als auch",
      "zwar ... aber",
+     "einerseits ... andererseits",
      "je ... desto",
-     "je ... umso",
-     "während",
-     "sodass",
-     "indem"
+     "nicht ... sondern",
+     "so ... wie",
+     "mehr ... als",
+     "je ... umso"
     ],
     "extraWords": [
-     "zwar",
-     "aber",
-     "je",
-     "desto",
-     "umso",
-     "einerseits",
-     "andererseits",
      "entweder",
      "oder",
-     "nicht"
+     "sowohl",
+     "auch",
+     "zwar",
+     "aber",
+     "sondern",
+     "kein",
+     "desto",
+     "statt",
+     "außer",
+     "niemand"
     ],
     "sentences": [
      {
@@ -1394,33 +2482,65 @@
       "id": "v3-b1-b2-05",
       "de": "Im Hotel gab es weder Internet noch warmes Wasser.",
       "text": "Beides gilt nicht"
+     },
+     {
+      "id": "v6-b1-b2-025",
+      "de": "Er isst weder Fleisch noch Fisch.",
+      "text": "Beides gilt nicht"
+     },
+     {
+      "id": "v6-b1-b2-026",
+      "de": "Ich habe weder den Brief noch das Paket bekommen.",
+      "text": "Beides gilt nicht"
+     },
+     {
+      "id": "v6-b1-b2-027",
+      "de": "Sie war weder überrascht noch enttäuscht.",
+      "text": "Beides gilt nicht"
+     },
+     {
+      "id": "v6-b1-b2-028",
+      "de": "In dem Dorf gibt es weder eine Schule noch einen Arzt.",
+      "text": "Beides gilt nicht"
+     },
+     {
+      "id": "v6-b1-b2-029",
+      "de": "Weder mein Vater noch mein Bruder kann schwimmen.",
+      "text": "Beides gilt nicht"
+     },
+     {
+      "id": "v6-b1-b2-030",
+      "de": "Der Film war weder lustig noch spannend.",
+      "text": "Beides gilt nicht"
      }
     ]
    },
    "zwar ... aber": {
     "connectorOptions": [
-     "entweder ... oder",
-     "nicht nur ... sondern auch",
-     "sowohl ... als auch",
      "weder ... noch",
+     "entweder ... oder",
+     "sowohl ... als auch",
+     "nicht nur ... sondern auch",
      "je ... desto",
+     "wenn ... dann",
+     "so ... wie",
      "je ... umso",
-     "sodass",
-     "indem",
-     "wohingegen",
-     "als"
+     "nicht ... sondern",
+     "mehr ... als"
     ],
     "extraWords": [
-     "je",
-     "desto",
-     "umso",
+     "sondern",
+     "weder",
+     "noch",
      "entweder",
      "oder",
-     "nicht",
-     "nur",
-     "sondern",
-     "auch",
-     "sowohl"
+     "sowohl",
+     "trotz",
+     "wegen",
+     "je",
+     "denn",
+     "weil",
+     "statt"
     ],
     "sentences": [
      {
@@ -1447,33 +2567,65 @@
       "id": "v3-b1-b2-06",
       "de": "Die Wohnung ist zwar teuer, aber sie liegt sehr zentral.",
       "text": "Einschränkung, dann der wichtigere Punkt"
+     },
+     {
+      "id": "v6-b1-b2-031",
+      "de": "Er hat zwar einen Führerschein, aber er fährt nie.",
+      "text": "Einschränkung, dann der wichtigere Punkt"
+     },
+     {
+      "id": "v6-b1-b2-032",
+      "de": "Das Hotel liegt zwar zentral, aber es ist sehr ruhig.",
+      "text": "Einschränkung, dann der wichtigere Punkt"
+     },
+     {
+      "id": "v6-b1-b2-033",
+      "de": "Ich kenne ihn zwar, aber ich vertraue ihm nicht.",
+      "text": "Einschränkung, dann der wichtigere Punkt"
+     },
+     {
+      "id": "v6-b1-b2-034",
+      "de": "Zwar ist der Plan gut, aber uns fehlt das Geld.",
+      "text": "Einschränkung, dann der wichtigere Punkt"
+     },
+     {
+      "id": "v6-b1-b2-035",
+      "de": "Die Schuhe sind zwar bequem, aber nicht wasserdicht.",
+      "text": "Einschränkung, dann der wichtigere Punkt"
+     },
+     {
+      "id": "v6-b1-b2-036",
+      "de": "Sie hat zwar gewonnen, aber richtig freuen kann sie sich nicht.",
+      "text": "Einschränkung, dann der wichtigere Punkt"
      }
     ]
    },
    "je ... desto": {
     "connectorOptions": [
-     "einerseits ... andererseits",
-     "entweder ... oder",
-     "nicht nur ... sondern auch",
-     "sowohl ... als auch",
-     "weder ... noch",
+     "so ... wie",
+     "mehr ... als",
      "zwar ... aber",
-     "indem",
-     "wohingegen",
-     "als",
-     "weil"
+     "sowohl ... als auch",
+     "entweder ... oder",
+     "weder ... noch",
+     "wenn ... dann",
+     "einerseits ... andererseits",
+     "so ... dass",
+     "nicht nur ... sondern auch"
     ],
     "extraWords": [
-     "einerseits",
-     "andererseits",
-     "entweder",
-     "oder",
-     "nicht",
-     "nur",
-     "sondern",
-     "auch",
+     "als",
+     "wie",
+     "jeder",
+     "jetzt",
+     "weder",
      "sowohl",
-     "als"
+     "zwar",
+     "statt",
+     "jedoch",
+     "dass",
+     "dafür",
+     "zu"
     ],
     "sentences": [
      {
@@ -1510,33 +2662,65 @@
       "id": "v3-b1-b2-07",
       "de": "Je länger wir warteten, desto unruhiger wurden die Kinder.",
       "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "v6-b1-b2-037",
+      "de": "Je älter er wird, desto ruhiger ist er.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "v6-b1-b2-038",
+      "de": "Je mehr Leute helfen, desto schneller sind wir fertig.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "v6-b1-b2-039",
+      "de": "Je später der Abend, desto lauter die Musik.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "v6-b1-b2-040",
+      "de": "Je dunkler es wurde, desto langsamer fuhren die Autos.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "v6-b1-b2-041",
+      "de": "Je besser du dich vorbereitest, desto ruhiger gehst du in die Prüfung.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "v6-b1-b2-042",
+      "de": "Je größer die Stadt, desto teurer die Wohnungen.",
+      "text": "Zwei Dinge ändern sich zusammen"
      }
     ]
    },
    "je ... umso": {
     "connectorOptions": [
-     "einerseits ... andererseits",
-     "entweder ... oder",
-     "nicht nur ... sondern auch",
-     "sowohl ... als auch",
-     "weder ... noch",
+     "so ... wie",
+     "mehr ... als",
      "zwar ... aber",
-     "wohingegen",
-     "als",
-     "weil",
-     "damit"
+     "weder ... noch",
+     "entweder ... oder",
+     "sowohl ... als auch",
+     "wenn ... dann",
+     "nicht ... sondern",
+     "einerseits ... andererseits",
+     "nicht nur ... sondern auch"
     ],
     "extraWords": [
-     "einerseits",
-     "andererseits",
-     "entweder",
-     "oder",
-     "nicht",
-     "nur",
-     "sondern",
-     "auch",
+     "als",
+     "wie",
+     "umsonst",
+     "jeder",
      "sowohl",
-     "als"
+     "zwar",
+     "noch",
+     "sodass",
+     "jedoch",
+     "um",
+     "dadurch",
+     "ob"
     ],
     "sentences": [
      {
@@ -1573,33 +2757,62 @@
       "id": "v3-b1-b2-08",
       "de": "Je früher du buchst, umso günstiger ist das Ticket.",
       "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "v6-b1-b2-043",
+      "de": "Je näher der Termin rückt, umso nervöser werde ich.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "v6-b1-b2-044",
+      "de": "Je einfacher ein Rezept ist, umso lieber koche ich es.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "v6-b1-b2-045",
+      "de": "Je länger man wartet, umso schwieriger wird die Entscheidung.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "v6-b1-b2-046",
+      "de": "Je weniger du sagst, umso mehr fragen die anderen.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "v6-b1-b2-047",
+      "de": "Je wärmer der Sommer ist, umso süßer werden die Trauben.",
+      "text": "Zwei Dinge ändern sich zusammen"
      }
     ]
    },
    "als": {
     "connectorOptions": [
      "wie",
-     "da",
-     "weil",
-     "wohingegen",
-     "damit",
-     "obwohl",
      "wenn",
-     "während",
-     "sodass",
-     "indem"
+     "wann",
+     "ob",
+     "bevor",
+     "seit",
+     "dass",
+     "denn",
+     "obwohl",
+     "damit",
+     "bis",
+     "gleichwie"
     ],
     "extraWords": [
      "wie",
-     "da",
+     "wenn",
+     "wann",
      "ob",
-     "denn",
-     "weil",
      "dass",
+     "vor",
+     "bevor",
+     "seit",
      "bis",
-     "wohingegen",
-     "statt",
-     "damit"
+     "von",
+     "damit",
+     "zu"
     ],
     "sentences": [
      {
@@ -1626,33 +2839,67 @@
       "id": "v3-b1-b2-09",
       "de": "Zu Fuß bist du schneller dort als mit dem Auto.",
       "text": "Vergleich: beides ist verschieden"
+     },
+     {
+      "id": "v6-b1-b2-048",
+      "de": "Es dauerte länger, als wir gedacht hatten.",
+      "text": "Vergleich: beides ist verschieden"
+     },
+     {
+      "id": "v6-b1-b2-049",
+      "de": "Sie reagierte ganz anders als erwartet.",
+      "text": "Vergleich: beides ist verschieden"
+     },
+     {
+      "id": "v6-b1-b2-050",
+      "de": "Dieses Jahr kamen mehr Besucher als im letzten.",
+      "text": "Vergleich: beides ist verschieden"
+     },
+     {
+      "id": "v6-b1-b2-051",
+      "de": "Als das Telefon klingelte, erschrak ich.",
+      "text": "Ein Zeitpunkt in der Vergangenheit"
+     },
+     {
+      "id": "v6-b1-b2-052",
+      "de": "Er lebte in Spanien, als die Mauer fiel.",
+      "text": "Ein Zeitpunkt in der Vergangenheit"
+     },
+     {
+      "id": "v6-b1-b2-053",
+      "de": "Als wir ankamen, hatte das Konzert schon begonnen.",
+      "text": "Ein Zeitpunkt in der Vergangenheit"
      }
     ]
    },
    "wie": {
     "connectorOptions": [
-     "da",
-     "weil",
      "als",
-     "wohingegen",
-     "damit",
-     "obwohl",
+     "ob",
+     "dass",
      "wenn",
-     "während",
-     "sodass",
-     "indem"
+     "denn",
+     "wann",
+     "damit",
+     "so",
+     "bis",
+     "sowie",
+     "weil",
+     "obwohl"
     ],
     "extraWords": [
-     "da",
-     "ob",
-     "denn",
-     "weil",
      "als",
+     "ob",
      "dass",
-     "bis",
-     "wohingegen",
-     "sobald",
-     "statt"
+     "wenn",
+     "wann",
+     "damit",
+     "denn",
+     "desto",
+     "statt",
+     "ohne",
+     "was",
+     "gegen"
     ],
     "sentences": [
      {
@@ -1679,33 +2926,67 @@
       "id": "v3-b1-b2-10",
       "de": "Der neue Drucker ist so leise wie ein Kühlschrank.",
       "text": "Vergleich: beides ist gleich"
+     },
+     {
+      "id": "v6-b1-b2-054",
+      "de": "Der zweite Teil ist genauso spannend wie der erste.",
+      "text": "Vergleich: beides ist gleich"
+     },
+     {
+      "id": "v6-b1-b2-055",
+      "de": "Sie ist so groß wie ihre Mutter.",
+      "text": "Vergleich: beides ist gleich"
+     },
+     {
+      "id": "v6-b1-b2-056",
+      "de": "Wir haben alles so gemacht, wie es im Plan steht.",
+      "text": "So, auf diese Weise"
+     },
+     {
+      "id": "v6-b1-b2-057",
+      "de": "Heute ist es nicht so kalt wie gestern.",
+      "text": "Vergleich: beides ist gleich"
+     },
+     {
+      "id": "v6-b1-b2-058",
+      "de": "Ich hörte, wie jemand die Treppe hinaufging.",
+      "text": "Nach einer Wahrnehmung: Was hört oder sieht man?"
+     },
+     {
+      "id": "v6-b1-b2-059",
+      "de": "Die Kinder sahen zu, wie der Schnee schmolz.",
+      "text": "Nach einer Wahrnehmung: Was hört oder sieht man?"
      }
     ]
    },
    "gleichwie": {
     "connectorOptions": [
-     "da",
-     "weil",
      "als",
-     "wohingegen",
-     "damit",
+     "statt",
      "obwohl",
-     "wenn",
-     "während",
-     "sodass",
-     "indem"
+     "zugleich",
+     "trotz",
+     "sobald",
+     "außer",
+     "damit",
+     "weder",
+     "ohne",
+     "sowie",
+     "gegenüber"
     ],
     "extraWords": [
-     "da",
-     "ob",
-     "denn",
-     "weil",
      "als",
-     "dass",
-     "bis",
-     "wohingegen",
+     "statt",
+     "trotz",
+     "ohne",
+     "obwohl",
+     "zugleich",
+     "gegen",
+     "außer",
+     "wegen",
      "sobald",
-     "statt"
+     "gegenüber",
+     "desto"
     ],
     "sentences": [
      {
@@ -1732,33 +3013,52 @@
       "id": "v3-b1-b2-11",
       "de": "Das Kind lachte gleichwie sein Vater.",
       "text": "Vergleich, gehoben"
+     },
+     {
+      "id": "v6-b1-b2-060",
+      "de": "Gleichwie ein Schatten folgte ihm der Hund.",
+      "text": "Vergleich, gehoben"
+     },
+     {
+      "id": "v6-b1-b2-061",
+      "de": "Gleichwie ihre Mutter liebte sie die Malerei.",
+      "text": "Vergleich, gehoben"
+     },
+     {
+      "id": "v6-b1-b2-062",
+      "de": "Gleichwie ein Schiff im Sturm schwankte der alte Turm.",
+      "text": "Vergleich, gehoben"
      }
     ]
    },
    "weil": {
     "connectorOptions": [
      "deshalb",
-     "wohingegen",
-     "als",
-     "damit",
+     "denn",
      "obwohl",
+     "damit",
+     "dass",
      "wenn",
-     "während",
      "sodass",
+     "trotzdem",
      "indem",
-     "beziehungsweise"
+     "ob",
+     "bis",
+     "darum"
     ],
     "extraWords": [
-     "denn",
-     "deshalb",
-     "bis",
-     "wohingegen",
-     "sobald",
-     "als",
-     "statt",
-     "damit",
+     "wegen",
+     "aufgrund",
      "obwohl",
-     "wenn"
+     "durch",
+     "dass",
+     "trotz",
+     "warum",
+     "indem",
+     "für",
+     "ob",
+     "bevor",
+     "ohne"
     ],
     "sentences": [
      {
@@ -1790,33 +3090,67 @@
       "id": "v3-b1-b2-12",
       "de": "Das Konzert wurde verlegt, weil die Halle zu klein war.",
       "text": "Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-063",
+      "de": "Die Straße ist gesperrt, weil ein Baum umgestürzt ist.",
+      "text": "Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-064",
+      "de": "Weil sie sich gut vorbereitet hatte, bekam sie die Stelle.",
+      "text": "Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-065",
+      "de": "Er hat gekündigt, weil er sich selbstständig machen will.",
+      "text": "Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-066",
+      "de": "Sie ziehen aufs Land, weil die Mieten dort niedriger sind.",
+      "text": "Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-067",
+      "de": "Ich konnte nicht schlafen, weil nebenan gefeiert wurde.",
+      "text": "Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-068",
+      "de": "Weil der Akku schwach war, schaltete sich das Tablet aus.",
+      "text": "Grund (Verb am Ende)"
      }
     ]
    },
    "da": {
     "connectorOptions": [
-     "deshalb",
-     "wohingegen",
-     "als",
-     "damit",
+     "denn",
+     "deswegen",
      "obwohl",
-     "wenn",
-     "während",
+     "damit",
+     "dass",
+     "dann",
      "sodass",
+     "trotzdem",
+     "falls",
+     "bevor",
      "indem",
-     "beziehungsweise"
+     "ob"
     ],
     "extraWords": [
-     "denn",
-     "deshalb",
-     "wohingegen",
-     "sobald",
+     "wegen",
+     "dank",
+     "dass",
      "als",
-     "statt",
-     "damit",
      "obwohl",
-     "wenn",
-     "während"
+     "dort",
+     "dabei",
+     "trotz",
+     "bevor",
+     "falls",
+     "warum",
+     "ob"
     ],
     "sentences": [
      {
@@ -1843,33 +3177,62 @@
       "id": "v3-b1-b2-13",
       "de": "Da die Heizung ausgefallen ist, tragen alle im Büro eine Jacke.",
       "text": "Bekannter Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-069",
+      "de": "Da niemand widersprach, wurde der Vorschlag angenommen.",
+      "text": "Bekannter Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-070",
+      "de": "Wir mussten umdrehen, da der Pass verschneit war.",
+      "text": "Bekannter Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-071",
+      "de": "Da sie fließend Polnisch spricht, betreut sie die Kunden in Warschau.",
+      "text": "Bekannter Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-072",
+      "de": "Da die Frist morgen endet, schicke ich den Antrag heute ab.",
+      "text": "Bekannter Grund (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-073",
+      "de": "Das Spiel wurde abgesagt, da der Rasen unter Wasser stand.",
+      "text": "Bekannter Grund (Verb am Ende)"
      }
     ]
    },
    "zumal": {
     "connectorOptions": [
-     "als",
-     "damit",
      "obwohl",
-     "wenn",
-     "während",
+     "denn",
+     "damit",
+     "deshalb",
+     "falls",
      "sodass",
-     "indem",
-     "wohingegen",
-     "beziehungsweise",
-     "außerdem"
+     "außerdem",
+     "trotzdem",
+     "bevor",
+     "dass",
+     "bis",
+     "sonst"
     ],
     "extraWords": [
-     "sobald",
-     "als",
-     "statt",
-     "damit",
+     "einmal",
+     "zuerst",
+     "trotz",
+     "wegen",
      "obwohl",
-     "wenn",
-     "während",
-     "sodass",
-     "indem",
-     "bevor"
+     "für",
+     "dass",
+     "falls",
+     "bis",
+     "ohne",
+     "bevor",
+     "niemals"
     ],
     "sentences": [
      {
@@ -1896,33 +3259,62 @@
       "id": "v3-b1-b2-14",
       "de": "Nimm lieber den Zug, zumal die Autobahn gesperrt ist.",
       "text": "Zusätzlicher, wichtiger Grund"
+     },
+     {
+      "id": "v6-b1-b2-074",
+      "de": "Ich nehme die Stelle gern an, zumal sie gut bezahlt ist.",
+      "text": "Zusätzlicher, wichtiger Grund"
+     },
+     {
+      "id": "v6-b1-b2-075",
+      "de": "Wir sollten bald buchen, zumal nur noch wenige Zimmer frei sind.",
+      "text": "Zusätzlicher, wichtiger Grund"
+     },
+     {
+      "id": "v6-b1-b2-076",
+      "de": "Er blieb lieber zu Hause, zumal er sich nicht wohlfühlte.",
+      "text": "Zusätzlicher, wichtiger Grund"
+     },
+     {
+      "id": "v6-b1-b2-077",
+      "de": "Den Umweg sparen wir uns, zumal es schon dunkel wird.",
+      "text": "Zusätzlicher, wichtiger Grund"
+     },
+     {
+      "id": "v6-b1-b2-078",
+      "de": "Das Geschenk passt perfekt, zumal sie so gern liest.",
+      "text": "Zusätzlicher, wichtiger Grund"
      }
     ]
    },
    "damit": {
     "connectorOptions": [
-     "weil",
-     "deshalb",
-     "als",
+     "dass",
+     "um",
+     "dafür",
      "obwohl",
+     "weil",
+     "ob",
+     "dadurch",
      "wenn",
-     "während",
      "indem",
-     "wohingegen",
-     "beziehungsweise",
-     "sonst"
+     "deshalb",
+     "bevor",
+     "dabei"
     ],
     "extraWords": [
-     "weil",
-     "deshalb",
-     "als",
-     "statt",
+     "um",
+     "für",
      "obwohl",
-     "wenn",
-     "während",
-     "indem",
+     "ob",
+     "dabei",
+     "mit",
      "bevor",
-     "nachdem"
+     "trotz",
+     "ohne",
+     "wegen",
+     "gegen",
+     "wenn"
     ],
     "sentences": [
      {
@@ -1949,33 +3341,67 @@
       "id": "v3-b1-b2-15",
       "de": "Sie spricht leise, damit das Baby nicht aufwacht.",
       "text": "Ziel oder Absicht"
+     },
+     {
+      "id": "v6-b1-b2-079",
+      "de": "Wir drehen die Heizung herunter, damit die Kosten sinken.",
+      "text": "Ziel oder Absicht"
+     },
+     {
+      "id": "v6-b1-b2-080",
+      "de": "Die Lehrerin wiederholt den Satz, damit ihn alle mitschreiben können.",
+      "text": "Ziel oder Absicht"
+     },
+     {
+      "id": "v6-b1-b2-081",
+      "de": "Damit nichts verloren geht, speichere ich die Fotos doppelt.",
+      "text": "Ziel oder Absicht"
+     },
+     {
+      "id": "v6-b1-b2-082",
+      "de": "Der Arzt gab ihr eine Spritze, damit die Schmerzen nachlassen.",
+      "text": "Ziel oder Absicht"
+     },
+     {
+      "id": "v6-b1-b2-083",
+      "de": "Sie stellte das Handy aus, damit niemand sie stört.",
+      "text": "Ziel oder Absicht"
+     },
+     {
+      "id": "v6-b1-b2-084",
+      "de": "Damit der Teig aufgeht, muss er eine Stunde ruhen.",
+      "text": "Ziel oder Absicht"
      }
     ]
    },
    "sodass": {
     "connectorOptions": [
-     "deshalb",
+     "dass",
      "weil",
      "obwohl",
-     "wenn",
-     "während",
+     "deshalb",
+     "denn",
+     "bevor",
      "indem",
-     "wohingegen",
-     "als",
-     "beziehungsweise",
-     "danach"
+     "folglich",
+     "falls",
+     "wenn",
+     "trotzdem",
+     "ob"
     ],
     "extraWords": [
-     "deshalb",
-     "weil",
-     "statt",
      "obwohl",
-     "wenn",
-     "während",
-     "indem",
+     "ob",
      "bevor",
-     "nachdem",
-     "ob"
+     "falls",
+     "wegen",
+     "trotz",
+     "um",
+     "trotzdem",
+     "indem",
+     "ohne",
+     "wenn",
+     "bis"
     ],
     "sentences": [
      {
@@ -2007,33 +3433,62 @@
       "id": "v3-b1-b2-16",
       "de": "Der Nebel war dicht, sodass die Fähre nicht fahren konnte.",
       "text": "Folge (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-085",
+      "de": "Der Fluss trat über die Ufer, sodass viele Keller voll Wasser liefen.",
+      "text": "Folge (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-086",
+      "de": "Er hatte sich den Fuß gebrochen, sodass er wochenlang nicht arbeiten konnte.",
+      "text": "Folge (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-087",
+      "de": "Die Nachfrage war groß, sodass alle Karten schnell weg waren.",
+      "text": "Folge (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-088",
+      "de": "Das Programm stürzte ab, sodass ich von vorn anfangen musste.",
+      "text": "Folge (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-089",
+      "de": "Sie hatte alles gut erklärt, sodass niemand mehr Fragen hatte.",
+      "text": "Folge (Verb am Ende)"
      }
     ]
    },
    "wenn": {
     "connectorOptions": [
      "als",
-     "weil",
-     "damit",
-     "obwohl",
-     "während",
-     "sodass",
-     "indem",
-     "wohingegen",
-     "beziehungsweise",
-     "davor"
-    ],
-    "extraWords": [
-     "als",
+     "wann",
      "ob",
      "weil",
-     "damit",
+     "dass",
+     "dann",
      "obwohl",
-     "während",
-     "sodass",
-     "indem",
+     "damit",
+     "denn",
      "bevor",
-     "nachdem"
+     "bis",
+     "deshalb"
+    ],
+    "extraWords": [
+     "wann",
+     "ob",
+     "obwohl",
+     "dass",
+     "damit",
+     "bis",
+     "bevor",
+     "trotz",
+     "ohne",
+     "bei",
+     "wegen",
+     "indem"
     ],
     "sentences": [
      {
@@ -2060,33 +3515,67 @@
       "id": "v3-b1-b2-17",
       "de": "Wenn du Fragen hast, kannst du mir jederzeit schreiben.",
       "text": "Bedingung"
+     },
+     {
+      "id": "v6-b1-b2-090",
+      "de": "Wenn der Alarm losgeht, verlassen wir das Gebäude.",
+      "text": "Bedingung"
+     },
+     {
+      "id": "v6-b1-b2-091",
+      "de": "Das Gerät hält lange, wenn man es richtig pflegt.",
+      "text": "Bedingung"
+     },
+     {
+      "id": "v6-b1-b2-092",
+      "de": "Wenn ich mehr Zeit hätte, würde ich Gitarre lernen.",
+      "text": "Bedingung"
+     },
+     {
+      "id": "v6-b1-b2-093",
+      "de": "Immer wenn wir die Großeltern besuchten, gab es Apfelkuchen.",
+      "text": "Wiederholung in der Vergangenheit: jedes Mal"
+     },
+     {
+      "id": "v6-b1-b2-094",
+      "de": "Wenn das Angebot stimmt, unterschreiben wir noch heute.",
+      "text": "Bedingung"
+     },
+     {
+      "id": "v6-b1-b2-095",
+      "de": "Sag mir Bescheid, wenn du etwas brauchst.",
+      "text": "Bedingung"
      }
     ]
    },
    "falls": {
     "connectorOptions": [
-     "damit",
+     "ob",
+     "dass",
      "obwohl",
-     "während",
-     "sodass",
-     "indem",
-     "wohingegen",
-     "als",
+     "damit",
      "weil",
-     "beziehungsweise",
-     "währenddessen"
+     "dann",
+     "sonst",
+     "bevor",
+     "als",
+     "denn",
+     "indem",
+     "deshalb"
     ],
     "extraWords": [
      "ob",
-     "damit",
-     "obwohl",
-     "während",
-     "sodass",
-     "indem",
-     "bevor",
-     "nachdem",
+     "bei",
      "dass",
-     "bis"
+     "obwohl",
+     "damit",
+     "bevor",
+     "wegen",
+     "wann",
+     "trotz",
+     "ohne",
+     "gegen",
+     "indem"
     ],
     "sentences": [
      {
@@ -2113,33 +3602,62 @@
       "id": "v3-b1-b2-18",
       "de": "Falls der Schlüssel fehlt, klingle bitte bei den Nachbarn.",
       "text": "Bedingung, die vielleicht nicht eintritt"
+     },
+     {
+      "id": "v6-b1-b2-096",
+      "de": "Falls es Probleme gibt, erreichen Sie mich unter dieser Nummer.",
+      "text": "Bedingung, die vielleicht nicht eintritt"
+     },
+     {
+      "id": "v6-b1-b2-097",
+      "de": "Nimm Bargeld mit, falls die Karte nicht funktioniert.",
+      "text": "Bedingung, die vielleicht nicht eintritt"
+     },
+     {
+      "id": "v6-b1-b2-098",
+      "de": "Falls du Lisa triffst, grüß sie von mir.",
+      "text": "Bedingung, die vielleicht nicht eintritt"
+     },
+     {
+      "id": "v6-b1-b2-099",
+      "de": "Wir haben Decken dabei, falls es am Abend kühl wird.",
+      "text": "Bedingung, die vielleicht nicht eintritt"
+     },
+     {
+      "id": "v6-b1-b2-100",
+      "de": "Falls der Flug ausfällt, bekommen wir das Geld zurück.",
+      "text": "Bedingung, die vielleicht nicht eintritt"
      }
     ]
    },
    "sofern": {
     "connectorOptions": [
      "obwohl",
-     "während",
-     "sodass",
-     "indem",
-     "wohingegen",
-     "als",
-     "weil",
+     "ob",
      "damit",
-     "beziehungsweise",
-     "jedoch"
+     "dass",
+     "weil",
+     "sonst",
+     "bevor",
+     "indem",
+     "ferner",
+     "trotzdem",
+     "denn",
+     "bis"
     ],
     "extraWords": [
-     "obwohl",
-     "während",
-     "sodass",
-     "indem",
-     "bevor",
-     "nachdem",
+     "insgesamt",
      "ob",
      "dass",
-     "bis",
-     "wohingegen"
+     "damit",
+     "obwohl",
+     "fern",
+     "bevor",
+     "wegen",
+     "trotz",
+     "ohne",
+     "bei",
+     "indem"
     ],
     "sentences": [
      {
@@ -2166,33 +3684,62 @@
       "id": "v3-b1-b2-19",
       "de": "Sofern das Wetter mitspielt, grillen wir am Samstag.",
       "text": "Bedingung, etwas formeller"
+     },
+     {
+      "id": "v6-b1-b2-101",
+      "de": "Man darf hier parken, sofern man einen Ausweis hat.",
+      "text": "Bedingung, etwas formeller"
+     },
+     {
+      "id": "v6-b1-b2-102",
+      "de": "Sofern nichts dazwischenkommt, liefern wir am Donnerstag.",
+      "text": "Bedingung, etwas formeller"
+     },
+     {
+      "id": "v6-b1-b2-103",
+      "de": "Die Reise lohnt sich, sofern man genug Zeit mitbringt.",
+      "text": "Bedingung, etwas formeller"
+     },
+     {
+      "id": "v6-b1-b2-104",
+      "de": "Sofern der Arzt es erlaubt, darf ich bald wieder trainieren.",
+      "text": "Bedingung, etwas formeller"
+     },
+     {
+      "id": "v6-b1-b2-105",
+      "de": "Hunde sind willkommen, sofern sie an der Leine bleiben.",
+      "text": "Bedingung, etwas formeller"
      }
     ]
    },
    "insofern": {
     "connectorOptions": [
-     "während",
-     "sodass",
-     "indem",
-     "wohingegen",
-     "als",
-     "weil",
-     "damit",
      "obwohl",
-     "beziehungsweise",
-     "dafür"
+     "dass",
+     "damit",
+     "ob",
+     "trotzdem",
+     "bevor",
+     "ferner",
+     "sonst",
+     "indem",
+     "deshalb",
+     "denn",
+     "bis"
     ],
     "extraWords": [
-     "während",
-     "sodass",
-     "indem",
-     "bevor",
-     "nachdem",
-     "ob",
+     "obwohl",
      "dass",
-     "bis",
-     "wohingegen",
-     "als"
+     "ob",
+     "damit",
+     "inmitten",
+     "wegen",
+     "trotz",
+     "ohne",
+     "bevor",
+     "ferner",
+     "indem",
+     "innerhalb"
     ],
     "sentences": [
      {
@@ -2219,33 +3766,57 @@
       "id": "v3-b1-b2-20",
       "de": "Der Vorschlag ist gut, insofern als er allen Zeit spart.",
       "text": "Grund und Umfang: in dieser Hinsicht"
+     },
+     {
+      "id": "v6-b1-b2-106",
+      "de": "Der Film ist insofern interessant, als er auf Tatsachen beruht.",
+      "text": "Grund und Umfang: in dieser Hinsicht"
+     },
+     {
+      "id": "v6-b1-b2-107",
+      "de": "Die Lage ist insofern schwierig, als uns die Zeit fehlt.",
+      "text": "Grund und Umfang: in dieser Hinsicht"
+     },
+     {
+      "id": "v6-b1-b2-108",
+      "de": "Er hatte insofern Glück, als niemand den Fehler bemerkte.",
+      "text": "Grund und Umfang: in dieser Hinsicht"
+     },
+     {
+      "id": "v6-b1-b2-109",
+      "de": "Die Reform ist insofern gerecht, als sie alle gleich behandelt.",
+      "text": "Grund und Umfang: in dieser Hinsicht"
      }
     ]
    },
    "insoweit": {
     "connectorOptions": [
-     "während",
-     "sodass",
-     "indem",
-     "wohingegen",
-     "als",
-     "weil",
-     "damit",
      "obwohl",
-     "beziehungsweise",
-     "ansonsten"
+     "dass",
+     "damit",
+     "ob",
+     "trotzdem",
+     "bevor",
+     "indem",
+     "wohin",
+     "denn",
+     "bis",
+     "deshalb",
+     "ferner"
     ],
     "extraWords": [
-     "während",
-     "sodass",
-     "indem",
-     "bevor",
-     "nachdem",
-     "ob",
+     "weit",
+     "obwohl",
      "dass",
-     "bis",
-     "wohingegen",
-     "als"
+     "ob",
+     "damit",
+     "wegen",
+     "trotz",
+     "ohne",
+     "außerhalb",
+     "bevor",
+     "inzwischen",
+     "indem"
     ],
     "sentences": [
      {
@@ -2272,33 +3843,57 @@
       "id": "v3-b1-b2-21",
       "de": "Wir übernehmen die Kosten, insoweit sie vereinbart waren.",
       "text": "Umfang: nur in diesem Maß"
+     },
+     {
+      "id": "v6-b1-b2-110",
+      "de": "Der Bericht ist hilfreich, insoweit er neue Zahlen enthält.",
+      "text": "Umfang: nur in diesem Maß"
+     },
+     {
+      "id": "v6-b1-b2-111",
+      "de": "Die Regel gilt, insoweit der Vertrag nichts anderes bestimmt.",
+      "text": "Umfang: nur in diesem Maß"
+     },
+     {
+      "id": "v6-b1-b2-112",
+      "de": "Ich unterstütze den Plan, insoweit er realistisch bleibt.",
+      "text": "Umfang: nur in diesem Maß"
+     },
+     {
+      "id": "v6-b1-b2-113",
+      "de": "Die Daten werden gespeichert, insoweit das Gesetz es verlangt.",
+      "text": "Umfang: nur in diesem Maß"
      }
     ]
    },
    "so": {
     "connectorOptions": [
-     "sodass",
-     "indem",
-     "wohingegen",
-     "als",
-     "weil",
-     "damit",
+     "dass",
+     "ob",
      "obwohl",
-     "während",
-     "beziehungsweise",
-     "also"
+     "damit",
+     "als",
+     "wie",
+     "denn",
+     "dann",
+     "bevor",
+     "bis",
+     "also",
+     "sonst"
     ],
     "extraWords": [
-     "sodass",
-     "indem",
-     "bevor",
-     "nachdem",
+     "wie",
+     "als",
      "ob",
      "dass",
+     "damit",
+     "obwohl",
+     "bevor",
+     "zu",
      "bis",
-     "wohingegen",
-     "als",
-     "statt"
+     "trotz",
+     "ohne",
+     "wegen"
     ],
     "sentences": [
      {
@@ -2325,33 +3920,52 @@
       "id": "v3-b1-b2-22",
       "de": "So es die Zeit erlaubt, besuchen wir noch das Schloss.",
       "text": "Bedingung, veraltet und gehoben"
+     },
+     {
+      "id": "v6-b1-b2-114",
+      "de": "So das Wetter hält, feiern wir im Garten.",
+      "text": "Bedingung, veraltet und gehoben"
+     },
+     {
+      "id": "v6-b1-b2-115",
+      "de": "So nichts dazwischenkommt, reisen wir im Mai.",
+      "text": "Bedingung, veraltet und gehoben"
+     },
+     {
+      "id": "v6-b1-b2-116",
+      "de": "Wir helfen gern, so man uns darum bittet.",
+      "text": "Bedingung, veraltet und gehoben"
      }
     ]
    },
    "seit": {
     "connectorOptions": [
-     "indem",
-     "wohingegen",
-     "als",
-     "weil",
-     "damit",
-     "obwohl",
+     "bis",
+     "bevor",
      "wenn",
+     "als",
+     "trotzdem",
      "während",
-     "sodass",
-     "beziehungsweise"
+     "dass",
+     "danach",
+     "obwohl",
+     "damit",
+     "ob",
+     "sobald"
     ],
     "extraWords": [
-     "nachdem",
-     "indem",
+     "vor",
+     "ab",
+     "bis",
+     "von",
      "bevor",
+     "während",
+     "obwohl",
+     "damit",
      "ob",
      "dass",
-     "bis",
-     "wohingegen",
-     "sobald",
-     "als",
-     "statt"
+     "wann",
+     "um"
     ],
     "sentences": [
      {
@@ -2378,33 +3992,62 @@
       "id": "v3-b1-b2-23",
       "de": "Seit wir einen Hund haben, gehen wir mehr spazieren.",
       "text": "Beginn in der Vergangenheit, gilt bis heute"
+     },
+     {
+      "id": "v6-b1-b2-117",
+      "de": "Seit er nicht mehr raucht, hat er mehr Energie.",
+      "text": "Beginn in der Vergangenheit, gilt bis heute"
+     },
+     {
+      "id": "v6-b1-b2-118",
+      "de": "Wir sehen uns seltener, seit sie in Hamburg arbeitet.",
+      "text": "Beginn in der Vergangenheit, gilt bis heute"
+     },
+     {
+      "id": "v6-b1-b2-119",
+      "de": "Seit die Tram fährt, brauche ich kein Auto mehr.",
+      "text": "Beginn in der Vergangenheit, gilt bis heute"
+     },
+     {
+      "id": "v6-b1-b2-120",
+      "de": "Es geht mir viel besser, seit ich genug schlafe.",
+      "text": "Beginn in der Vergangenheit, gilt bis heute"
+     },
+     {
+      "id": "v6-b1-b2-121",
+      "de": "Seit das Café geöffnet hat, ist die Straße lebendiger.",
+      "text": "Beginn in der Vergangenheit, gilt bis heute"
      }
     ]
    },
    "seitdem": {
     "connectorOptions": [
-     "wohingegen",
-     "als",
-     "weil",
-     "damit",
-     "obwohl",
-     "wenn",
+     "bevor",
+     "bis",
+     "trotzdem",
      "während",
-     "sodass",
-     "indem",
-     "beziehungsweise"
+     "davor",
+     "obwohl",
+     "damit",
+     "außerdem",
+     "dass",
+     "sonst",
+     "ob",
+     "indem"
     ],
     "extraWords": [
-     "nachdem",
-     "bevor",
-     "ob",
-     "dass",
+     "vor",
      "bis",
-     "wohingegen",
-     "sobald",
-     "als",
-     "statt",
-     "weil"
+     "bevor",
+     "trotzdem",
+     "obwohl",
+     "außerdem",
+     "davor",
+     "während",
+     "damit",
+     "ob",
+     "trotz",
+     "wann"
     ],
     "sentences": [
      {
@@ -2439,7 +4082,7 @@
      },
      {
       "id": "konjunktionaladverbien-zeit-seitdem-3-task",
-      "de": "Maria hat einen neuen Job gefunden, seitdem hat sie mehr Zeit.",
+      "de": "Im Herbst bekamen wir einen Hund, seitdem gehen wir viel spazieren.",
       "text": "Beginn in der Vergangenheit, gilt bis heute"
      },
      {
@@ -2451,33 +4094,57 @@
       "id": "v3-b1-b2-24",
       "de": "Seitdem die Straße gesperrt ist, hört man die Vögel.",
       "text": "Beginn in der Vergangenheit, gilt bis heute"
+     },
+     {
+      "id": "v6-b1-b2-122",
+      "de": "Seitdem er einen Garten hat, ist er ständig draußen.",
+      "text": "Beginn in der Vergangenheit, gilt bis heute"
+     },
+     {
+      "id": "v6-b1-b2-123",
+      "de": "Seitdem wir umgezogen sind, schlafe ich viel besser.",
+      "text": "Beginn in der Vergangenheit, gilt bis heute"
+     },
+     {
+      "id": "v6-b1-b2-124",
+      "de": "Sie hatte einen Unfall, seitdem fährt sie vorsichtiger.",
+      "text": "Beginn in der Vergangenheit, gilt bis heute"
+     },
+     {
+      "id": "v6-b1-b2-125",
+      "de": "Im März haben wir uns gestritten, seitdem herrscht Funkstille.",
+      "text": "Beginn in der Vergangenheit, gilt bis heute"
      }
     ]
    },
    "solange": {
     "connectorOptions": [
-     "als",
-     "weil",
-     "damit",
+     "bis",
+     "seit",
+     "bevor",
+     "nachdem",
+     "dass",
      "obwohl",
-     "sodass",
-     "indem",
-     "beziehungsweise",
-     "außerdem",
-     "sonst",
-     "danach"
+     "damit",
+     "lange",
+     "ob",
+     "davor",
+     "als",
+     "sodass"
     ],
     "extraWords": [
-     "nachdem",
-     "ob",
-     "dass",
+     "lange",
      "bis",
-     "als",
-     "statt",
-     "weil",
-     "damit",
+     "seit",
+     "bevor",
+     "entlang",
+     "dass",
      "obwohl",
-     "sodass"
+     "damit",
+     "vor",
+     "trotz",
+     "wann",
+     "ob"
     ],
     "sentences": [
      {
@@ -2504,33 +4171,62 @@
       "id": "v3-b1-b2-25",
       "de": "Solange der Kuchen warm ist, schmeckt er am besten.",
       "text": "Gleiche Dauer"
+     },
+     {
+      "id": "v6-b1-b2-126",
+      "de": "Solange du Fieber hast, bleibst du im Bett.",
+      "text": "Gleiche Dauer"
+     },
+     {
+      "id": "v6-b1-b2-127",
+      "de": "Wir können reden, solange die Kinder in der Schule sind.",
+      "text": "Gleiche Dauer"
+     },
+     {
+      "id": "v6-b1-b2-128",
+      "de": "Solange ich lebe, vergesse ich diesen Tag nicht.",
+      "text": "Gleiche Dauer"
+     },
+     {
+      "id": "v6-b1-b2-129",
+      "de": "Iss das Brot, solange es noch frisch ist.",
+      "text": "Gleiche Dauer"
+     },
+     {
+      "id": "v6-b1-b2-130",
+      "de": "Solange nichts entschieden ist, sage ich dazu nichts.",
+      "text": "Gleiche Dauer"
      }
     ]
    },
    "sooft": {
     "connectorOptions": [
-     "wohingegen",
-     "als",
-     "weil",
-     "damit",
+     "bevor",
+     "bis",
      "obwohl",
-     "während",
+     "dass",
+     "damit",
+     "seit",
+     "ob",
+     "oft",
+     "währenddessen",
+     "als",
      "sodass",
-     "indem",
-     "beziehungsweise",
-     "sonst"
+     "denn"
     ],
     "extraWords": [
-     "ob",
-     "dass",
+     "oft",
+     "manchmal",
+     "selten",
+     "bevor",
      "bis",
-     "wohingegen",
-     "als",
-     "statt",
-     "weil",
-     "damit",
      "obwohl",
-     "während"
+     "dass",
+     "ob",
+     "damit",
+     "seit",
+     "trotz",
+     "wann"
     ],
     "sentences": [
      {
@@ -2557,33 +4253,57 @@
       "id": "v3-b1-b2-26",
       "de": "Sooft das Telefon klingelt, bellt der Hund.",
       "text": "Jedes Mal"
+     },
+     {
+      "id": "v6-b1-b2-131",
+      "de": "Du kannst uns besuchen, sooft du willst.",
+      "text": "Jedes Mal"
+     },
+     {
+      "id": "v6-b1-b2-132",
+      "de": "Sooft ich das Lied höre, denke ich an den Sommer.",
+      "text": "Jedes Mal"
+     },
+     {
+      "id": "v6-b1-b2-133",
+      "de": "Sooft er verliert, fordert er eine Revanche.",
+      "text": "Jedes Mal"
+     },
+     {
+      "id": "v6-b1-b2-134",
+      "de": "Sie half den Nachbarn, sooft sie konnte.",
+      "text": "Jedes Mal"
      }
     ]
    },
    "während": {
     "connectorOptions": [
+     "bevor",
+     "nachdem",
+     "bis",
      "währenddessen",
-     "als",
-     "weil",
+     "seit",
+     "seitdem",
      "damit",
      "obwohl",
-     "wenn",
-     "sodass",
-     "indem",
-     "beziehungsweise",
-     "danach"
+     "dass",
+     "weil",
+     "davor",
+     "sobald"
     ],
     "extraWords": [
-     "währenddessen",
+     "bei",
+     "seit",
+     "vor",
+     "bevor",
+     "bis",
      "nachdem",
      "dass",
-     "bis",
-     "sobald",
-     "als",
-     "statt",
-     "weil",
      "damit",
-     "obwohl"
+     "obwohl",
+     "wegen",
+     "ob",
+     "trotz"
     ],
     "sentences": [
      {
@@ -2610,33 +4330,67 @@
       "id": "v3-b1-b2-27",
       "de": "Während das Wasser kocht, schneide ich das Gemüse.",
       "text": "Zwei Handlungen zur gleichen Zeit"
+     },
+     {
+      "id": "v6-b1-b2-135",
+      "de": "Während wir frühstücken, hören wir Nachrichten.",
+      "text": "Zwei Handlungen zur gleichen Zeit"
+     },
+     {
+      "id": "v6-b1-b2-136",
+      "de": "Man darf nicht telefonieren, während man Auto fährt.",
+      "text": "Zwei Handlungen zur gleichen Zeit"
+     },
+     {
+      "id": "v6-b1-b2-137",
+      "de": "Während er schlief, schneite es ununterbrochen.",
+      "text": "Zwei Handlungen zur gleichen Zeit"
+     },
+     {
+      "id": "v6-b1-b2-138",
+      "de": "Während sie gern reist, bleibt ihr Mann lieber daheim.",
+      "text": "Vergleich von zwei Gegensätzen"
+     },
+     {
+      "id": "v6-b1-b2-139",
+      "de": "Die Mieten steigen, während die Löhne gleich bleiben.",
+      "text": "Vergleich von zwei Gegensätzen"
+     },
+     {
+      "id": "v6-b1-b2-140",
+      "de": "Während der Norden flach ist, gibt es im Süden hohe Berge.",
+      "text": "Vergleich von zwei Gegensätzen"
      }
     ]
    },
    "sowie": {
     "connectorOptions": [
-     "wohingegen",
-     "weil",
-     "damit",
-     "obwohl",
+     "bis",
+     "bevor",
+     "wie",
      "während",
-     "sodass",
-     "indem",
-     "beziehungsweise",
-     "davor",
-     "währenddessen"
+     "seit",
+     "obwohl",
+     "dass",
+     "damit",
+     "sowohl",
+     "danach",
+     "ob",
+     "davor"
     ],
     "extraWords": [
+     "wie",
+     "sowohl",
      "bis",
-     "wohingegen",
-     "statt",
-     "weil",
-     "damit",
-     "obwohl",
+     "bevor",
+     "seit",
      "während",
-     "sodass",
-     "indem",
-     "bevor"
+     "dass",
+     "obwohl",
+     "damit",
+     "vor",
+     "wann",
+     "ob"
     ],
     "sentences": [
      {
@@ -2663,6 +4417,26 @@
       "id": "v3-b1-b2-28",
       "de": "Sowie die Tickets verfügbar sind, bekommst du eine Nachricht.",
       "text": "Direkt danach, ohne Pause"
+     },
+     {
+      "id": "v6-b1-b2-141",
+      "de": "Sowie die Glocke läutet, rennen alle auf den Hof.",
+      "text": "Direkt danach, ohne Pause"
+     },
+     {
+      "id": "v6-b1-b2-142",
+      "de": "Sowie ich Genaueres weiß, melde ich mich bei Ihnen.",
+      "text": "Direkt danach, ohne Pause"
+     },
+     {
+      "id": "v6-b1-b2-143",
+      "de": "Er schlief ein, sowie er im Bett lag.",
+      "text": "Direkt danach, ohne Pause"
+     },
+     {
+      "id": "v6-b1-b2-144",
+      "de": "Sowie das Eis schmilzt, kehren die Vögel zurück.",
+      "text": "Direkt danach, ohne Pause"
      }
     ]
    },
@@ -2670,26 +4444,30 @@
     "connectorOptions": [
      "trotzdem",
      "weil",
-     "wohingegen",
-     "als",
-     "damit",
+     "ob",
      "wenn",
-     "während",
+     "damit",
+     "deshalb",
+     "dass",
      "sodass",
-     "indem",
-     "beziehungsweise"
+     "aber",
+     "dennoch",
+     "falls",
+     "denn"
     ],
     "extraWords": [
-     "trotzdem",
+     "trotz",
      "weil",
-     "wohingegen",
-     "sobald",
-     "als",
-     "statt",
+     "ob",
+     "wegen",
      "damit",
-     "wenn",
-     "während",
-     "sodass"
+     "falls",
+     "dass",
+     "deshalb",
+     "sodass",
+     "wohl",
+     "ohne",
+     "bevor"
     ],
     "sentences": [
      {
@@ -2716,38 +4494,72 @@
       "id": "v3-b1-b2-29",
       "de": "Obwohl er den Weg kannte, kam er zu spät.",
       "text": "Gegengrund (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-145",
+      "de": "Sie bewarb sich, obwohl ihr die Erfahrung fehlte.",
+      "text": "Gegengrund (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-146",
+      "de": "Obwohl die Ampel rot war, fuhr der Wagen weiter.",
+      "text": "Gegengrund (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-147",
+      "de": "Er lehnte ab, obwohl das Angebot sehr gut war.",
+      "text": "Gegengrund (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-148",
+      "de": "Obwohl wir nebeneinander wohnen, sehen wir uns kaum.",
+      "text": "Gegengrund (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-149",
+      "de": "Obwohl das Medikament teuer ist, bezahlt die Kasse alles.",
+      "text": "Gegengrund (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-150",
+      "de": "Der Saal war halb leer, obwohl der Eintritt frei war.",
+      "text": "Gegengrund (Verb am Ende)"
      }
     ]
    },
    "obgleich": {
     "connectorOptions": [
-     "trotzdem",
+     "dennoch",
      "weil",
-     "als",
      "damit",
-     "wenn",
-     "während",
-     "sodass",
-     "indem",
-     "wohingegen",
-     "beziehungsweise"
+     "falls",
+     "dass",
+     "gleich",
+     "deswegen",
+     "zumal",
+     "bevor",
+     "trotzdem",
+     "ob",
+     "sodass"
     ],
     "extraWords": [
-     "trotzdem",
+     "trotz",
+     "gleich",
      "weil",
-     "sobald",
-     "als",
-     "statt",
+     "ob",
+     "falls",
      "damit",
-     "wenn",
-     "während",
-     "sodass",
-     "indem"
+     "wegen",
+     "dass",
+     "zumal",
+     "deswegen",
+     "bevor",
+     "ohne"
     ],
     "sentences": [
      {
       "id": "subjunktionen-konzessiv-obgleich-1-task",
-      "de": "Obgleich die Zeit drängt, bleiben wir ruhig.",
+      "de": "Obgleich der Koch neu ist, schmeckt alles wunderbar.",
       "text": "Gegengrund, gehoben (Verb am Ende)"
      },
      {
@@ -2769,43 +4581,67 @@
       "id": "v3-b1-b2-30",
       "de": "Obgleich die Kritik hart war, blieb er freundlich.",
       "text": "Gegengrund, gehoben (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-151",
+      "de": "Obgleich niemand ihn eingeladen hatte, erschien er zum Fest.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-152",
+      "de": "Sie lächelte, obgleich ihr zum Weinen zumute war.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-153",
+      "de": "Obgleich der Winter mild war, froren die Pflanzen.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-154",
+      "de": "Er unterschrieb, obgleich er noch Zweifel hatte.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
      }
     ]
    },
    "obschon": {
     "connectorOptions": [
-     "als",
-     "weil",
+     "trotzdem",
+     "da",
      "damit",
-     "wenn",
-     "während",
+     "ob",
+     "falls",
+     "schon",
+     "deshalb",
      "sodass",
-     "indem",
-     "wohingegen",
-     "beziehungsweise",
-     "dafür"
+     "jedoch",
+     "dass",
+     "seitdem",
+     "denn"
     ],
     "extraWords": [
-     "als",
-     "statt",
-     "weil",
+     "trotz",
+     "schon",
+     "da",
+     "ob",
+     "falls",
      "damit",
-     "wenn",
-     "während",
+     "dass",
+     "wegen",
      "sodass",
-     "indem",
-     "bevor",
-     "nachdem"
+     "darum",
+     "bis",
+     "gegen"
     ],
     "sentences": [
      {
       "id": "subjunktionen-konzessiv-obschon-1-task",
-      "de": "Obschon er krank war, kam er zur Schule.",
+      "de": "Obschon die Lampe brannte, sah man kaum etwas.",
       "text": "Gegengrund, gehoben (Verb am Ende)"
      },
      {
       "id": "subjunktionen-konzessiv-obschon-2-task",
-      "de": "Obschon es heiß war, kamen viele Leute.",
+      "de": "Obschon der Zug voll war, fanden wir zwei Plätze.",
       "text": "Gegengrund, gehoben (Verb am Ende)"
      },
      {
@@ -2822,33 +4658,57 @@
       "id": "v3-b1-b2-31",
       "de": "Obschon das Haus alt ist, wirkt es sehr gepflegt.",
       "text": "Gegengrund, gehoben (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-155",
+      "de": "Obschon sie wenig verdient, spendet sie jeden Monat.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-156",
+      "de": "Er kannte den Weg nicht, obschon er oft dort gewesen war.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-157",
+      "de": "Obschon der Text kurz ist, enthält er viele Ideen.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-158",
+      "de": "Die Halle blieb kalt, obschon den ganzen Tag geheizt wurde.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
      }
     ]
    },
    "wenngleich": {
     "connectorOptions": [
-     "weil",
-     "damit",
+     "dennoch",
+     "zumal",
      "wenn",
-     "während",
+     "damit",
      "sodass",
-     "indem",
-     "wohingegen",
-     "als",
-     "beziehungsweise",
-     "ansonsten"
+     "ob",
+     "gleichwie",
+     "darum",
+     "weil",
+     "trotzdem",
+     "bevor",
+     "dass"
     ],
     "extraWords": [
-     "statt",
+     "wenn",
+     "gleich",
+     "trotz",
      "weil",
      "damit",
-     "wenn",
-     "während",
+     "ob",
      "sodass",
-     "indem",
+     "dass",
+     "wegen",
+     "zumal",
      "bevor",
-     "nachdem",
-     "ob"
+     "statt"
     ],
     "sentences": [
      {
@@ -2858,7 +4718,7 @@
      },
      {
       "id": "subjunktionen-konzessiv-wenngleich-2-task",
-      "de": "Wenngleich ihm die Arbeit wenig Freude macht, gibt er sich Mühe.",
+      "de": "Wenngleich der Aufstieg anstrengend ist, lohnt sich die Aussicht.",
       "text": "Gegengrund, gehoben (Verb am Ende)"
      },
      {
@@ -2875,33 +4735,57 @@
       "id": "v3-b1-b2-32",
       "de": "Wenngleich der Anfang schwer war, gab niemand auf.",
       "text": "Gegengrund, gehoben (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-159",
+      "de": "Der Versuch gelang, wenngleich er viel Kraft kostete.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-160",
+      "de": "Wenngleich er selten lobt, schätzt er seine Mitarbeiter.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-161",
+      "de": "Ich stimme zu, wenngleich ich einige Punkte anders sehe.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-162",
+      "de": "Wenngleich die Kosten hoch sind, lohnt sich der Umbau.",
+      "text": "Gegengrund, gehoben (Verb am Ende)"
      }
     ]
    },
    "wennschon": {
     "connectorOptions": [
+     "trotzdem",
      "weil",
-     "damit",
      "wenn",
-     "während",
-     "sodass",
-     "indem",
-     "wohingegen",
-     "als",
-     "beziehungsweise",
-     "also"
+     "damit",
+     "dass",
+     "deshalb",
+     "falls",
+     "schon",
+     "ob",
+     "da",
+     "dennoch",
+     "sodass"
     ],
     "extraWords": [
+     "wenn",
+     "schon",
+     "trotz",
      "weil",
      "damit",
-     "wenn",
-     "während",
-     "sodass",
-     "indem",
-     "bevor",
-     "nachdem",
+     "dass",
      "ob",
-     "dass"
+     "falls",
+     "wegen",
+     "bis",
+     "sodass",
+     "ohne"
     ],
     "sentences": [
      {
@@ -2928,38 +4812,57 @@
       "id": "v3-b1-b2-33",
       "de": "Wennschon das Essen kalt war, schmeckte es allen.",
       "text": "Gegengrund, selten (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-163",
+      "de": "Wennschon die Reise anstrengend war, bereue ich sie nicht.",
+      "text": "Gegengrund, selten (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-164",
+      "de": "Wennschon das Haus klein ist, hat jeder sein eigenes Zimmer.",
+      "text": "Gegengrund, selten (Verb am Ende)"
+     },
+     {
+      "id": "v6-b1-b2-165",
+      "de": "Wennschon niemand darüber spricht, kennen wir das Problem.",
+      "text": "Gegengrund, selten (Verb am Ende)"
      }
     ]
    },
    "wohingegen": {
     "connectorOptions": [
-     "damit",
-     "obwohl",
-     "wenn",
-     "sodass",
-     "indem",
-     "als",
      "weil",
-     "beziehungsweise",
-     "deshalb",
-     "trotzdem"
+     "damit",
+     "sodass",
+     "ob",
+     "falls",
+     "hingegen",
+     "trotzdem",
+     "indem",
+     "dass",
+     "wohin",
+     "zumal",
+     "bevor"
     ],
     "extraWords": [
+     "gegen",
+     "wohin",
+     "wegen",
+     "weil",
      "damit",
-     "obwohl",
-     "wenn",
-     "sodass",
-     "indem",
-     "bevor",
-     "nachdem",
-     "ob",
      "dass",
-     "bis"
+     "ob",
+     "statt",
+     "falls",
+     "indem",
+     "sodass",
+     "trotz"
     ],
     "sentences": [
      {
       "id": "subjunktionen-konzessiv-wohingegen-1-task",
-      "de": "Mein Bruder hat schwarzes Haar, wohingegen meine Schwester blonde Haare hat.",
+      "de": "Lea steht früh auf, wohingegen ihr Bruder bis mittags schläft.",
       "text": "Vergleich von zwei Gegensätzen"
      },
      {
@@ -2981,38 +4884,62 @@
       "id": "v3-b1-b2-34",
       "de": "Im Süden scheint die Sonne, wohingegen es im Norden schneit.",
       "text": "Vergleich von zwei Gegensätzen"
+     },
+     {
+      "id": "v6-b1-b2-166",
+      "de": "Sie trinkt nur Wasser, wohingegen er Kaffee liebt.",
+      "text": "Vergleich von zwei Gegensätzen"
+     },
+     {
+      "id": "v6-b1-b2-167",
+      "de": "Früher schrieb man Briefe, wohingegen heute alle Nachrichten tippen.",
+      "text": "Vergleich von zwei Gegensätzen"
+     },
+     {
+      "id": "v6-b1-b2-168",
+      "de": "Holz schwimmt, wohingegen Eisen untergeht.",
+      "text": "Vergleich von zwei Gegensätzen"
+     },
+     {
+      "id": "v6-b1-b2-169",
+      "de": "Die Miete ist gestiegen, wohingegen mein Gehalt gleich geblieben ist.",
+      "text": "Vergleich von zwei Gegensätzen"
      }
     ]
    },
    "indem": {
     "connectorOptions": [
-     "obwohl",
-     "wenn",
-     "während",
-     "sodass",
-     "wohingegen",
-     "als",
-     "weil",
+     "ohne dass",
      "damit",
-     "beziehungsweise",
-     "trotzdem"
+     "sodass",
+     "obwohl",
+     "dadurch",
+     "wodurch",
+     "bevor",
+     "dass",
+     "ob",
+     "während",
+     "statt dass",
+     "falls"
     ],
     "extraWords": [
+     "durch",
+     "mit",
+     "damit",
+     "ohne",
      "obwohl",
-     "wenn",
-     "während",
-     "sodass",
-     "bevor",
-     "nachdem",
      "ob",
      "dass",
-     "bis",
-     "wohingegen"
+     "um",
+     "bevor",
+     "trotz",
+     "wegen",
+     "sodass"
     ],
     "sentences": [
      {
       "id": "subjunktionen-art-einschraenkung-indem-1-task",
-      "de": "Wir schützen die Umwelt, indem wir weniger Auto fahren.",
+      "de": "Sie lernt neue Wörter, indem sie kleine Karten schreibt.",
       "text": "Art und Weise: Wie macht man das?"
      },
      {
@@ -3034,38 +4961,67 @@
       "id": "v3-b1-b2-35",
       "de": "Du öffnest die Dose, indem du am Ring ziehst.",
       "text": "Art und Weise: Wie macht man das?"
+     },
+     {
+      "id": "v6-b1-b2-170",
+      "de": "Er beruhigte das Kind, indem er ihm ein Lied vorsang.",
+      "text": "Art und Weise: Wie macht man das?"
+     },
+     {
+      "id": "v6-b1-b2-171",
+      "de": "Sie halten sich fit, indem sie täglich Treppen steigen.",
+      "text": "Art und Weise: Wie macht man das?"
+     },
+     {
+      "id": "v6-b1-b2-172",
+      "de": "Man löscht die Datei, indem man auf das Symbol tippt.",
+      "text": "Art und Weise: Wie macht man das?"
+     },
+     {
+      "id": "v6-b1-b2-173",
+      "de": "Indem du nachfragst, vermeidest du Missverständnisse.",
+      "text": "Art und Weise: Wie macht man das?"
+     },
+     {
+      "id": "v6-b1-b2-174",
+      "de": "Die Firma wuchs, indem sie neue Märkte erschloss.",
+      "text": "Art und Weise: Wie macht man das?"
      }
     ]
    },
    "soweit": {
     "connectorOptions": [
-     "wenn",
-     "während",
-     "sodass",
-     "indem",
-     "wohingegen",
-     "als",
-     "weil",
-     "damit",
+     "dass",
+     "ob",
      "obwohl",
-     "beziehungsweise"
+     "damit",
+     "bis",
+     "sobald",
+     "bevor",
+     "weil",
+     "sofort",
+     "wenn",
+     "sodass",
+     "trotzdem"
     ],
     "extraWords": [
-     "wenn",
-     "während",
-     "sodass",
-     "indem",
-     "bevor",
-     "nachdem",
-     "ob",
-     "dass",
+     "weit",
      "bis",
-     "wohingegen"
+     "dass",
+     "ob",
+     "obwohl",
+     "damit",
+     "bevor",
+     "so",
+     "sofort",
+     "wegen",
+     "trotz",
+     "sodass"
     ],
     "sentences": [
      {
       "id": "subjunktionen-art-einschraenkung-soweit-1-task",
-      "de": "Soweit ich weiß, ist das Kino heute geschlossen.",
+      "de": "Soweit ich weiß, wohnen die Nachbarn erst seit Mai hier.",
       "text": "Einschränkung: nach meinem Wissen"
      },
      {
@@ -3075,45 +5031,69 @@
      },
      {
       "id": "subjunktionen-art-einschraenkung-soweit-3-task",
-      "de": "Soweit mir bekannt ist, ist Herr Weber verreist.",
+      "de": "Soweit mir bekannt ist, wird die Brücke bald gesperrt.",
       "text": "Einschränkung: nach meinem Wissen"
      },
      {
       "id": "subjunktionen-art-einschraenkung-soweit-4-task",
-      "de": "Soweit ich es beurteilen kann, ist die Antwort richtig.",
+      "de": "Soweit ich sehe, fehlt hier nur ein Komma.",
       "text": "Einschränkung: nach meinem Wissen"
      },
      {
       "id": "v3-b1-b2-36",
       "de": "Soweit ich sehe, sind alle Plätze besetzt.",
       "text": "Einschränkung: nach meinem Wissen"
+     },
+     {
+      "id": "v6-b1-b2-175",
+      "de": "Soweit ich mich erinnere, heirateten sie im August.",
+      "text": "Einschränkung: nach meinem Wissen"
+     },
+     {
+      "id": "v6-b1-b2-176",
+      "de": "Alle Gäste sind da, soweit ich das überblicken kann.",
+      "text": "Einschränkung: nach meinem Wissen"
+     },
+     {
+      "id": "v6-b1-b2-177",
+      "de": "Soweit es möglich ist, vermeiden wir Plastik.",
+      "text": "Umfang: nur in diesem Maß"
+     },
+     {
+      "id": "v6-b1-b2-178",
+      "de": "Soweit die Polizei mitteilt, wurde niemand verletzt.",
+      "text": "Einschränkung: nach meinem Wissen"
      }
     ]
    },
    "soviel": {
     "connectorOptions": [
-     "während",
-     "sodass",
-     "indem",
-     "wohingegen",
-     "als",
-     "weil",
-     "damit",
+     "dass",
+     "ob",
      "obwohl",
-     "wenn",
-     "beziehungsweise"
+     "damit",
+     "solange",
+     "sobald",
+     "viel",
+     "bevor",
+     "weil",
+     "sooft",
+     "sodass",
+     "denn"
     ],
     "extraWords": [
-     "während",
-     "sodass",
-     "indem",
-     "bevor",
-     "nachdem",
-     "ob",
+     "viel",
+     "mehr",
+     "zu",
      "dass",
-     "bis",
-     "wohingegen",
-     "sobald"
+     "ob",
+     "obwohl",
+     "damit",
+     "sobald",
+     "insgesamt",
+     "bevor",
+     "sooft",
+     "trotz"
     ],
     "sentences": [
      {
@@ -3133,40 +5113,64 @@
      },
      {
       "id": "subjunktionen-art-einschraenkung-soviel-4-task",
-      "de": "Soviel ich mich auch bemühe, ich schaffe es nicht.",
+      "de": "Soviel er auch übt, das Lied klingt falsch.",
       "text": "Eine große Mühe ändert nichts am Ergebnis"
      },
      {
       "id": "v3-b1-b2-37",
       "de": "Soviel man hört, zieht die Firma nach Linz um.",
       "text": "Einschränkung: nach meinem Wissen"
+     },
+     {
+      "id": "v6-b1-b2-179",
+      "de": "Soviel ich gehört habe, heiraten die beiden im Juni.",
+      "text": "Einschränkung: nach meinem Wissen"
+     },
+     {
+      "id": "v6-b1-b2-180",
+      "de": "Der Laden macht zu, soviel ich mitbekommen habe.",
+      "text": "Einschränkung: nach meinem Wissen"
+     },
+     {
+      "id": "v6-b1-b2-181",
+      "de": "Soviel ich verstanden habe, beginnt der Kurs erst im Herbst.",
+      "text": "Einschränkung: nach meinem Wissen"
+     },
+     {
+      "id": "v6-b1-b2-182",
+      "de": "Soviel wir wissen, ist die Straße wieder offen.",
+      "text": "Einschränkung: nach meinem Wissen"
      }
     ]
    },
    "sowenig": {
     "connectorOptions": [
-     "sodass",
-     "indem",
-     "wohingegen",
-     "als",
      "weil",
+     "dass",
      "damit",
-     "obwohl",
-     "wenn",
-     "während",
-     "beziehungsweise"
+     "sodass",
+     "wenig",
+     "sobald",
+     "ob",
+     "falls",
+     "bevor",
+     "da",
+     "sowohl",
+     "deshalb"
     ],
     "extraWords": [
-     "sodass",
-     "indem",
-     "bevor",
-     "nachdem",
-     "ob",
+     "wenig",
+     "kaum",
+     "zu",
+     "weil",
      "dass",
-     "bis",
-     "wohingegen",
-     "sobald",
-     "als"
+     "damit",
+     "trotz",
+     "sowohl",
+     "sodass",
+     "falls",
+     "ob",
+     "mehr"
     ],
     "sentences": [
      {
@@ -3193,33 +5197,52 @@
       "id": "v3-b1-b2-38",
       "de": "Sowenig mir der Plan auch gefällt, ich mache mit.",
       "text": "Eine kleine Menge ändert nichts am Ergebnis"
+     },
+     {
+      "id": "v6-b1-b2-183",
+      "de": "Sowenig ich ihn auch mag, ich respektiere seine Arbeit.",
+      "text": "Eine kleine Menge ändert nichts am Ergebnis"
+     },
+     {
+      "id": "v6-b1-b2-184",
+      "de": "Sowenig sie auch isst, sie nimmt nicht ab.",
+      "text": "Eine kleine Menge ändert nichts am Ergebnis"
+     },
+     {
+      "id": "v6-b1-b2-185",
+      "de": "Sowenig er auch übt, er spielt erstaunlich gut.",
+      "text": "Eine kleine Menge ändert nichts am Ergebnis"
      }
     ]
    },
    "wieweit": {
     "connectorOptions": [
-     "indem",
-     "wohingegen",
-     "als",
+     "dass",
      "weil",
      "damit",
      "obwohl",
-     "wenn",
-     "während",
+     "wofür",
+     "sobald",
+     "weit",
+     "bevor",
+     "falls",
      "sodass",
-     "beziehungsweise"
+     "wohin",
+     "woher"
     ],
     "extraWords": [
-     "indem",
-     "bevor",
-     "nachdem",
-     "ob",
+     "weit",
+     "wofür",
      "dass",
+     "weil",
+     "obwohl",
+     "damit",
+     "wohin",
      "bis",
-     "wohingegen",
-     "sobald",
-     "als",
-     "statt"
+     "bevor",
+     "sodass",
+     "von",
+     "falls"
     ],
     "sentences": [
      {
@@ -3246,38 +5269,57 @@
       "id": "v3-b1-b2-39",
       "de": "Es ist unklar, wieweit der Sturm die Ernte beschädigt hat.",
       "text": "Indirekte Frage nach dem Umfang"
+     },
+     {
+      "id": "v6-b1-b2-186",
+      "de": "Wir müssen klären, wieweit die Versicherung den Schaden bezahlt.",
+      "text": "Indirekte Frage nach dem Umfang"
+     },
+     {
+      "id": "v6-b1-b2-187",
+      "de": "Niemand weiß, wieweit man seinen Worten trauen kann.",
+      "text": "Indirekte Frage nach dem Umfang"
+     },
+     {
+      "id": "v6-b1-b2-188",
+      "de": "Die Studie zeigt, wieweit Musik das Lernen beeinflusst.",
+      "text": "Indirekte Frage nach dem Umfang"
      }
     ]
    },
    "wo": {
     "connectorOptions": [
-     "wohingegen",
-     "als",
+     "dass",
      "damit",
-     "obwohl",
-     "wenn",
-     "während",
+     "ob",
+     "woher",
+     "wohin",
      "sodass",
+     "deshalb",
+     "bevor",
+     "denn",
      "indem",
-     "beziehungsweise",
-     "währenddessen"
+     "seit",
+     "trotzdem"
     ],
     "extraWords": [
-     "bevor",
-     "nachdem",
-     "ob",
+     "woher",
+     "wohin",
+     "dort",
      "dass",
-     "bis",
-     "wohingegen",
-     "sobald",
-     "als",
-     "statt",
-     "damit"
+     "ob",
+     "wann",
+     "wegen",
+     "trotz",
+     "hier",
+     "bevor",
+     "woran",
+     "wozu"
     ],
     "sentences": [
      {
       "id": "subjunktionen-art-einschraenkung-wo-1-task",
-      "de": "Ich will dir helfen, wo du mir doch oft geholfen hast.",
+      "de": "Ich lade dich ein, wo du doch heute Geburtstag hast.",
       "text": "Grund, der allen bekannt ist"
      },
      {
@@ -3299,33 +5341,57 @@
       "id": "v3-b1-b2-40",
       "de": "Warum nimmst du das Auto, wo du doch gleich um die Ecke wohnst?",
       "text": "Grund, der dagegen spricht und allen bekannt ist"
+     },
+     {
+      "id": "v6-b1-b2-189",
+      "de": "Wo du schon stehst, bring mir bitte ein Glas mit.",
+      "text": "Grund, der allen bekannt ist"
+     },
+     {
+      "id": "v6-b1-b2-190",
+      "de": "Warum kaufst du Brot, wo wir doch noch welches haben?",
+      "text": "Grund, der dagegen spricht und allen bekannt ist"
+     },
+     {
+      "id": "v6-b1-b2-191",
+      "de": "Wir sollten feiern, wo doch heute dein letzter Tag ist.",
+      "text": "Grund, der allen bekannt ist"
+     },
+     {
+      "id": "v6-b1-b2-192",
+      "de": "Wie kannst du frieren, wo es doch so warm ist?",
+      "text": "Grund, der dagegen spricht und allen bekannt ist"
      }
     ]
    },
    "also": {
     "connectorOptions": [
-     "jedoch",
-     "dafür",
-     "ansonsten",
      "trotzdem",
-     "außerdem",
+     "weil",
      "sonst",
+     "denn",
      "danach",
+     "sodass",
+     "außerdem",
+     "als",
+     "allerdings",
      "davor",
-     "währenddessen",
-     "wohingegen"
+     "auch",
+     "damit"
     ],
     "extraWords": [
-     "jedoch",
-     "dafür",
-     "ansonsten",
+     "als",
      "trotzdem",
-     "außerdem",
      "sonst",
-     "danach",
+     "obwohl",
+     "trotz",
+     "wegen",
+     "warum",
+     "damit",
      "davor",
-     "währenddessen",
-     "nachdem"
+     "außerdem",
+     "um",
+     "dass"
     ],
     "sentences": [
      {
@@ -3340,7 +5406,7 @@
      },
      {
       "id": "konjunktionaladverbien-folge-also-3-task",
-      "de": "Es ist spät, also müssen wir uns beeilen.",
+      "de": "Der Akku ist leer, also suche ich das Ladegerät.",
       "text": "Schlussfolgerung"
      },
      {
@@ -3352,33 +5418,62 @@
       "id": "v3-b1-b2-41",
       "de": "Das Licht brennt noch, also ist jemand zu Hause.",
       "text": "Schlussfolgerung aus einem Hinweis"
+     },
+     {
+      "id": "v6-b1-b2-193",
+      "de": "Der Akku ist leer, also muss ich das Handy laden.",
+      "text": "Schlussfolgerung"
+     },
+     {
+      "id": "v6-b1-b2-194",
+      "de": "Alle sind einverstanden, also können wir anfangen.",
+      "text": "Schlussfolgerung"
+     },
+     {
+      "id": "v6-b1-b2-195",
+      "de": "Sein Mantel hängt hier, also kann er nicht weit sein.",
+      "text": "Schlussfolgerung aus einem Hinweis"
+     },
+     {
+      "id": "v6-b1-b2-196",
+      "de": "Die Straße ist nass, also hat es geregnet.",
+      "text": "Schlussfolgerung aus einem Hinweis"
+     },
+     {
+      "id": "v6-b1-b2-197",
+      "de": "Der Automat nimmt keine Karte, also brauche ich Münzen.",
+      "text": "Schlussfolgerung"
      }
     ]
    },
    "dadurch": {
     "connectorOptions": [
-     "dafür",
-     "ansonsten",
-     "trotzdem",
-     "außerdem",
-     "sonst",
-     "danach",
+     "stattdessen",
+     "ferner",
      "davor",
-     "währenddessen",
-     "jedoch",
-     "wohingegen"
+     "damit",
+     "trotzdem",
+     "indem",
+     "sonst",
+     "weil",
+     "danach",
+     "außerdem",
+     "obwohl",
+     "seitdem"
     ],
     "extraWords": [
-     "dafür",
-     "ansonsten",
-     "trotzdem",
-     "außerdem",
-     "sonst",
-     "danach",
+     "durch",
+     "daneben",
+     "dagegen",
      "davor",
-     "währenddessen",
-     "jedoch",
-     "ob"
+     "damit",
+     "obwohl",
+     "trotz",
+     "sonst",
+     "wegen",
+     "trotzdem",
+     "ohne",
+     "dass"
     ],
     "sentences": [
      {
@@ -3405,33 +5500,62 @@
       "id": "v3-b1-b2-42",
       "de": "Die Straße wurde verbreitert, dadurch gibt es weniger Staus.",
       "text": "Mittel und Ergebnis"
+     },
+     {
+      "id": "v6-b1-b2-198",
+      "de": "Sie fährt mit dem Rad zur Arbeit, dadurch spart sie viel Geld.",
+      "text": "Mittel und Ergebnis"
+     },
+     {
+      "id": "v6-b1-b2-199",
+      "de": "Der Zug hatte Verspätung, dadurch verpassten wir den Anschluss.",
+      "text": "Mittel und Ergebnis"
+     },
+     {
+      "id": "v6-b1-b2-200",
+      "de": "Wir haben die Wände gedämmt, dadurch bleibt es im Haus warm.",
+      "text": "Mittel und Ergebnis"
+     },
+     {
+      "id": "v6-b1-b2-201",
+      "de": "Er hat das Fenster geputzt, dadurch wirkt der Raum heller.",
+      "text": "Mittel und Ergebnis"
+     },
+     {
+      "id": "v6-b1-b2-202",
+      "de": "Die Tabletten machen müde, dadurch fällt mir das Lernen schwer.",
+      "text": "Mittel und Ergebnis"
      }
     ]
    },
    "darum": {
     "connectorOptions": [
-     "weil",
      "trotzdem",
-     "ansonsten",
-     "außerdem",
+     "weil",
+     "stattdessen",
      "sonst",
-     "danach",
+     "warum",
      "davor",
-     "währenddessen",
-     "jedoch",
-     "dafür"
+     "um",
+     "denn",
+     "damit",
+     "außerdem",
+     "allerdings",
+     "darauf"
     ],
     "extraWords": [
-     "weil",
+     "warum",
+     "um",
      "trotzdem",
-     "ansonsten",
-     "außerdem",
+     "wegen",
      "sonst",
-     "danach",
      "davor",
-     "währenddessen",
-     "jedoch",
-     "dafür"
+     "damit",
+     "trotz",
+     "obwohl",
+     "daran",
+     "dass",
+     "für"
     ],
     "sentences": [
      {
@@ -3463,6 +5587,31 @@
       "id": "v3-b1-b2-43",
       "de": "Die Praxis hat heute zu, darum gehe ich morgen zum Arzt.",
       "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-203",
+      "de": "Er hat gelogen, darum glaubt ihm keiner mehr.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-204",
+      "de": "Das Paket war zu schwer, darum half mir der Nachbar.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-205",
+      "de": "Wir haben Gäste, darum koche ich heute mehr.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-206",
+      "de": "Der Drucker ist defekt, darum schicke ich alles per Mail.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-207",
+      "de": "Sie ist allergisch gegen Nüsse, darum liest sie jedes Etikett.",
+      "text": "Folge (danach das Verb)"
      }
     ]
    },
@@ -3470,26 +5619,30 @@
     "connectorOptions": [
      "weil",
      "trotzdem",
-     "außerdem",
+     "denn",
      "sonst",
-     "danach",
-     "davor",
-     "währenddessen",
+     "da",
+     "dennoch",
+     "außerdem",
+     "weshalb",
+     "sodass",
      "jedoch",
-     "dafür",
-     "ansonsten"
+     "davor",
+     "damit"
     ],
     "extraWords": [
-     "weil",
+     "dabei",
      "trotzdem",
-     "außerdem",
+     "wegen",
      "sonst",
-     "danach",
+     "halb",
+     "obwohl",
+     "damit",
+     "trotz",
      "davor",
-     "währenddessen",
-     "jedoch",
-     "dafür",
-     "ansonsten"
+     "dennoch",
+     "dass",
+     "um"
     ],
     "sentences": [
      {
@@ -3521,6 +5674,36 @@
       "id": "v3-b1-b2-44",
       "de": "Morgen ist Feiertag, deshalb kaufen wir heute ein.",
       "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-208",
+      "de": "Die Firma wächst schnell, deshalb werden neue Leute eingestellt.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-209",
+      "de": "Der Vertrag ist unklar, deshalb frage ich einen Anwalt.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-210",
+      "de": "Viele Bienen sterben, deshalb pflanzen wir Wildblumen.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-211",
+      "de": "Ich vertrage keine Milch, deshalb bestelle ich den Kaffee schwarz.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-212",
+      "de": "Das Wetter war schlecht, deshalb wurde das Fest verschoben.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-213",
+      "de": "Niemand war zu Hause, deshalb nahm die Nachbarin das Paket an.",
+      "text": "Folge (danach das Verb)"
      }
     ]
    },
@@ -3528,26 +5711,30 @@
     "connectorOptions": [
      "weil",
      "trotzdem",
+     "denn",
+     "ansonsten",
+     "dagegen",
+     "sodass",
+     "zumal",
+     "weswegen",
      "außerdem",
-     "sonst",
-     "danach",
-     "davor",
-     "währenddessen",
-     "jedoch",
-     "dafür",
-     "ansonsten"
+     "obwohl",
+     "allerdings",
+     "davor"
     ],
     "extraWords": [
-     "weil",
+     "wegen",
+     "daneben",
      "trotzdem",
-     "außerdem",
-     "sonst",
-     "danach",
+     "dagegen",
+     "ansonsten",
+     "obwohl",
+     "trotz",
+     "damit",
+     "gegen",
      "davor",
-     "währenddessen",
-     "jedoch",
-     "dafür",
-     "ansonsten"
+     "dass",
+     "ohne"
     ],
     "sentences": [
      {
@@ -3579,33 +5766,62 @@
       "id": "v3-b1-b2-45",
       "de": "Mein Fahrrad hat einen Platten, deswegen komme ich zu Fuß.",
       "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-214",
+      "de": "Der Lift ist zu klein, deswegen tragen wir das Sofa hoch.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-215",
+      "de": "Ich habe schlecht geschlafen, deswegen bin ich so unkonzentriert.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-216",
+      "de": "Sie will Pilotin werden, deswegen lernt sie viel Physik.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-217",
+      "de": "Das Museum wird renoviert, deswegen ist es bis Mai geschlossen.",
+      "text": "Folge (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-218",
+      "de": "Die Milch war abgelaufen, deswegen habe ich sie weggeschüttet.",
+      "text": "Folge (danach das Verb)"
      }
     ]
    },
    "folglich": {
     "connectorOptions": [
-     "trotzdem",
-     "außerdem",
-     "sonst",
-     "danach",
-     "davor",
-     "währenddessen",
-     "jedoch",
-     "dafür",
+     "dennoch",
+     "weil",
      "ansonsten",
-     "als"
+     "sodass",
+     "danach",
+     "zumal",
+     "ferner",
+     "da",
+     "jedoch",
+     "damit",
+     "währenddessen",
+     "davor"
     ],
     "extraWords": [
-     "trotzdem",
-     "außerdem",
-     "sonst",
-     "danach",
-     "davor",
-     "währenddessen",
-     "jedoch",
-     "dafür",
+     "infolge",
+     "dennoch",
      "ansonsten",
-     "sobald"
+     "trotz",
+     "obwohl",
+     "wegen",
+     "damit",
+     "täglich",
+     "ferner",
+     "davor",
+     "aufgrund",
+     "dass"
     ],
     "sentences": [
      {
@@ -3632,33 +5848,62 @@
       "id": "v3-b1-b2-46",
       "de": "Niemand hat sich angemeldet, folglich fällt der Ausflug aus.",
       "text": "Logische Folge"
+     },
+     {
+      "id": "v6-b1-b2-219",
+      "de": "Alle Zeugen schweigen, folglich bleibt der Fall ungelöst.",
+      "text": "Logische Folge"
+     },
+     {
+      "id": "v6-b1-b2-220",
+      "de": "Der Antrag kam zu spät, folglich wurde er abgelehnt.",
+      "text": "Logische Folge"
+     },
+     {
+      "id": "v6-b1-b2-221",
+      "de": "Die Zahl ist durch zwei teilbar, folglich ist sie gerade.",
+      "text": "Logische Folge"
+     },
+     {
+      "id": "v6-b1-b2-222",
+      "de": "Das Gerät hat keinen Strom, folglich kann es nicht starten.",
+      "text": "Logische Folge"
+     },
+     {
+      "id": "v6-b1-b2-223",
+      "de": "Die Einnahmen sinken, folglich muss die Stadt sparen.",
+      "text": "Logische Folge"
      }
     ]
    },
    "anschließend": {
     "connectorOptions": [
+     "davor",
+     "nachdem",
+     "währenddessen",
+     "bevor",
+     "trotzdem",
+     "dafür",
      "außerdem",
      "sonst",
-     "davor",
-     "währenddessen",
-     "jedoch",
-     "dafür",
-     "ansonsten",
-     "also",
-     "deshalb",
-     "trotzdem"
+     "sobald",
+     "zuerst",
+     "stattdessen",
+     "deshalb"
     ],
     "extraWords": [
-     "außerdem",
+     "ausschließlich",
+     "bis",
+     "während",
+     "trotzdem",
+     "wegen",
+     "seit",
      "sonst",
-     "davor",
-     "währenddessen",
-     "jedoch",
-     "dafür",
-     "ansonsten",
-     "also",
+     "stattdessen",
+     "obwohl",
+     "daneben",
      "deshalb",
-     "trotzdem"
+     "trotz"
     ],
     "sentences": [
      {
@@ -3685,33 +5930,62 @@
       "id": "v3-b1-b2-47",
       "de": "Wir besichtigen die Altstadt, anschließend essen wir am Hafen.",
       "text": "Der nächste Schritt"
+     },
+     {
+      "id": "v6-b1-b2-224",
+      "de": "Wir kochen gemeinsam, anschließend sehen wir einen Film.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "v6-b1-b2-225",
+      "de": "Er machte eine Lehre, anschließend studierte er Architektur.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "v6-b1-b2-226",
+      "de": "Der Direktor hielt eine Rede, anschließend gab es ein Buffet.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "v6-b1-b2-227",
+      "de": "Die Wäsche wird gewaschen, anschließend hängt sie im Garten.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "v6-b1-b2-228",
+      "de": "Ich lese den Text einmal durch, anschließend beantworte ich die Fragen.",
+      "text": "Der nächste Schritt"
      }
     ]
    },
    "danach": {
     "connectorOptions": [
-     "davor",
-     "sonst",
-     "währenddessen",
-     "jedoch",
-     "dafür",
-     "ansonsten",
-     "also",
-     "deshalb",
-     "trotzdem",
-     "außerdem"
-    ],
-    "extraWords": [
      "nachdem",
      "davor",
-     "sonst",
      "währenddessen",
-     "jedoch",
+     "bevor",
      "dafür",
-     "ansonsten",
-     "also",
-     "deshalb",
-     "trotzdem"
+     "trotzdem",
+     "daneben",
+     "außerdem",
+     "sonst",
+     "sobald",
+     "dabei",
+     "deshalb"
+    ],
+    "extraWords": [
+     "daneben",
+     "dagegen",
+     "dafür",
+     "während",
+     "trotzdem",
+     "seit",
+     "sonst",
+     "obwohl",
+     "bis",
+     "wegen",
+     "daran",
+     "stattdessen"
     ],
     "sentences": [
      {
@@ -3738,33 +6012,62 @@
       "id": "v3-b1-b2-48",
       "de": "Zuerst streichen wir die Wand, danach hängen wir die Bilder auf.",
       "text": "Der nächste Schritt"
+     },
+     {
+      "id": "v6-b1-b2-229",
+      "de": "Erst gehen wir schwimmen, danach essen wir ein Eis.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "v6-b1-b2-230",
+      "de": "Er arbeitete zehn Jahre in Kanada, danach kehrte er zurück.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "v6-b1-b2-231",
+      "de": "Die Sitzung dauerte bis drei, danach war ich erschöpft.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "v6-b1-b2-232",
+      "de": "Ich dusche kurz, danach können wir los.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "v6-b1-b2-233",
+      "de": "Der Arzt untersuchte sie, danach schrieb er ein Rezept.",
+      "text": "Der nächste Schritt"
      }
     ]
    },
    "dann": {
     "connectorOptions": [
+     "wann",
+     "denn",
      "davor",
      "währenddessen",
-     "jedoch",
-     "dafür",
-     "ansonsten",
-     "also",
-     "deshalb",
+     "als",
+     "bevor",
+     "nachdem",
      "trotzdem",
-     "außerdem",
-     "sonst"
+     "damals",
+     "sonst",
+     "sobald",
+     "stattdessen"
     ],
     "extraWords": [
-     "davor",
-     "währenddessen",
-     "jedoch",
-     "dafür",
-     "ansonsten",
-     "also",
-     "deshalb",
+     "wann",
+     "denn",
+     "damals",
+     "dabei",
+     "wenn",
+     "während",
+     "sonst",
      "trotzdem",
-     "außerdem",
-     "sonst"
+     "bis",
+     "obwohl",
+     "dafür",
+     "seit"
     ],
     "sentences": [
      {
@@ -3791,33 +6094,62 @@
       "id": "v3-b1-b2-49",
       "de": "Erst putzt er die Schuhe, dann geht er los.",
       "text": "Der nächste Schritt"
+     },
+     {
+      "id": "v6-b1-b2-234",
+      "de": "Dreh den Schlüssel nach links, dann geht die Tür auf.",
+      "text": "Ergebnis: Was passiert danach?"
+     },
+     {
+      "id": "v6-b1-b2-235",
+      "de": "Zuerst kommt die Vorspeise, dann bringt der Kellner den Fisch.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "v6-b1-b2-236",
+      "de": "Er überlegte lange, dann schüttelte er den Kopf.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "v6-b1-b2-237",
+      "de": "Erst spült sie ab, dann ruft sie ihre Schwester an.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "v6-b1-b2-238",
+      "de": "Wir warteten eine Stunde, dann gaben wir auf.",
+      "text": "Der nächste Schritt"
      }
     ]
    },
    "darauf": {
     "connectorOptions": [
      "davor",
-     "währenddessen",
-     "jedoch",
      "dafür",
-     "ansonsten",
-     "also",
-     "deshalb",
+     "währenddessen",
+     "nachdem",
      "trotzdem",
+     "darum",
+     "sonst",
+     "sobald",
+     "daran",
      "außerdem",
-     "sonst"
+     "bevor",
+     "darin"
     ],
     "extraWords": [
-     "davor",
-     "währenddessen",
-     "jedoch",
+     "daran",
+     "darin",
      "dafür",
-     "ansonsten",
-     "also",
-     "deshalb",
+     "auf",
      "trotzdem",
-     "außerdem",
-     "sonst"
+     "sonst",
+     "darüber",
+     "obwohl",
+     "während",
+     "seit",
+     "darunter",
+     "wegen"
     ],
     "sentences": [
      {
@@ -3844,38 +6176,62 @@
       "id": "v3-b1-b2-50",
       "de": "Der Dirigent hob den Stab, darauf begann das Orchester zu spielen.",
       "text": "Der nächste Schritt"
+     },
+     {
+      "id": "v6-b1-b2-239",
+      "de": "Sie erzählte einen Witz, darauf lachten alle.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "v6-b1-b2-240",
+      "de": "Er drückte auf den Knopf, darauf setzte sich der Aufzug in Bewegung.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "v6-b1-b2-241",
+      "de": "Der Hund knurrte, darauf wich der Mann zurück.",
+      "text": "Der nächste Schritt"
+     },
+     {
+      "id": "v6-b1-b2-242",
+      "de": "Ein Gast beschwerte sich, darauf kam der Chef selbst an den Tisch.",
+      "text": "Der nächste Schritt"
      }
     ]
    },
    "davor": {
     "connectorOptions": [
      "danach",
-     "währenddessen",
-     "jedoch",
+     "bevor",
      "dafür",
-     "ansonsten",
-     "also",
+     "anschließend",
+     "währenddessen",
+     "nachdem",
+     "dann",
+     "seitdem",
      "deshalb",
-     "trotzdem",
-     "außerdem",
-     "sonst"
+     "sonst",
+     "dahinter",
+     "trotzdem"
     ],
     "extraWords": [
-     "bevor",
-     "danach",
-     "währenddessen",
-     "jedoch",
      "dafür",
-     "ansonsten",
-     "also",
+     "dahinter",
+     "während",
+     "seit",
      "deshalb",
-     "trotzdem",
-     "außerdem"
+     "bis",
+     "dagegen",
+     "sonst",
+     "daran",
+     "darin",
+     "daneben",
+     "wegen"
     ],
     "sentences": [
      {
       "id": "konjunktionaladverbien-zeit-davor-1-task",
-      "de": "Um 18 Uhr gehe ich zum Kurs, davor mache ich Hausaufgaben.",
+      "de": "Um acht beginnt der Film, davor essen wir eine Pizza.",
       "text": "Der Schritt vorher"
      },
      {
@@ -3897,6 +6253,26 @@
       "id": "v3-b1-b2-51",
       "de": "Um neun beginnt die Sitzung, davor trinke ich einen Tee.",
       "text": "Der Schritt vorher"
+     },
+     {
+      "id": "v6-b1-b2-243",
+      "de": "Seit Mai lebt er in Bern, davor wohnte er in Genf.",
+      "text": "Der Schritt vorher"
+     },
+     {
+      "id": "v6-b1-b2-244",
+      "de": "Am Abend gehen wir tanzen, davor essen wir eine Kleinigkeit.",
+      "text": "Der Schritt vorher"
+     },
+     {
+      "id": "v6-b1-b2-245",
+      "de": "Um elf kommt der Handwerker, davor muss ich aufräumen.",
+      "text": "Der Schritt vorher"
+     },
+     {
+      "id": "v6-b1-b2-246",
+      "de": "Jetzt ist das Gebäude ein Hotel, davor war es eine Fabrik.",
+      "text": "Der Schritt vorher"
      }
     ]
    },
@@ -3904,36 +6280,40 @@
     "connectorOptions": [
      "während",
      "danach",
-     "jedoch",
-     "dafür",
-     "ansonsten",
-     "also",
+     "davor",
+     "bevor",
+     "seitdem",
      "deshalb",
+     "stattdessen",
+     "anschließend",
+     "sonst",
      "trotzdem",
-     "außerdem",
-     "sonst"
+     "nachdem",
+     "dafür"
     ],
     "extraWords": [
-     "während",
+     "davor",
      "danach",
-     "jedoch",
-     "dafür",
-     "ansonsten",
-     "also",
+     "seit",
      "deshalb",
+     "dessen",
+     "bis",
+     "sonst",
+     "infolgedessen",
      "trotzdem",
-     "außerdem",
-     "sonst"
+     "vor",
+     "stattdessen",
+     "obwohl"
     ],
     "sentences": [
      {
       "id": "konjunktionaladverbien-zeit-w-hrenddessen-1-task",
-      "de": "Ich räume auf, währenddessen kannst du die Übung machen.",
+      "de": "Papa deckt den Tisch, währenddessen wasche ich den Salat.",
       "text": "Zur gleichen Zeit (danach das Verb)"
      },
      {
       "id": "konjunktionaladverbien-zeit-w-hrenddessen-2-task",
-      "de": "Mein Bruder fuhr einkaufen, währenddessen kochte ich.",
+      "de": "Die Kinder bauten eine Burg, währenddessen las ich Zeitung.",
       "text": "Zur gleichen Zeit (danach das Verb)"
      },
      {
@@ -3950,38 +6330,62 @@
       "id": "v3-b1-b2-52",
       "de": "Papa parkt das Auto, währenddessen kaufe ich die Eintrittskarten.",
       "text": "Zur gleichen Zeit (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-247",
+      "de": "Die Kinder machen Hausaufgaben, währenddessen kocht ihr Vater.",
+      "text": "Zur gleichen Zeit (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-248",
+      "de": "Das Brot backt im Ofen, währenddessen bereite ich den Salat zu.",
+      "text": "Zur gleichen Zeit (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-249",
+      "de": "Der Computer startet neu, währenddessen hole ich mir einen Kaffee.",
+      "text": "Zur gleichen Zeit (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-250",
+      "de": "Sie suchte einen Parkplatz, währenddessen stellte ich mich an der Kasse an.",
+      "text": "Zur gleichen Zeit (danach das Verb)"
      }
     ]
    },
    "allerdings": {
     "connectorOptions": [
-     "obwohl",
+     "weil",
      "deshalb",
-     "dafür",
-     "ansonsten",
-     "also",
-     "außerdem",
+     "denn",
      "sonst",
+     "außerdem",
+     "sondern",
      "danach",
+     "damit",
+     "ferner",
+     "folglich",
      "davor",
-     "währenddessen"
+     "seitdem"
     ],
     "extraWords": [
-     "obwohl",
      "deshalb",
-     "dafür",
-     "ansonsten",
-     "also",
      "außerdem",
      "sonst",
+     "wegen",
+     "denn",
+     "weil",
+     "damit",
      "danach",
-     "davor",
-     "währenddessen"
+     "neuerdings",
+     "darum",
+     "sondern",
+     "trotz"
     ],
     "sentences": [
      {
       "id": "konjunktionaladverbien-zusatz-kontrast-allerdings-1-task",
-      "de": "Ich würde gern kommen, allerdings habe ich keine Zeit.",
+      "de": "Das Angebot klingt gut, allerdings muss ich noch überlegen.",
       "text": "Einschränkung (danach das Verb)"
      },
      {
@@ -3991,7 +6395,7 @@
      },
      {
       "id": "konjunktionaladverbien-zusatz-kontrast-allerdings-3-task",
-      "de": "Tanja hat gute Noten, allerdings nicht in Mathe.",
+      "de": "Das Hotel ist schön, allerdings liegt es weit draußen.",
       "text": "Einschränkung (danach das Verb)"
      },
      {
@@ -4008,43 +6412,72 @@
       "id": "v3-b1-b2-53",
       "de": "Das Hotel liegt direkt am Strand, allerdings ist es im Sommer sehr laut.",
       "text": "Einschränkung (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-251",
+      "de": "Die Wohnung ist schön, allerdings fehlt ein Balkon.",
+      "text": "Einschränkung (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-252",
+      "de": "Du kannst das Auto haben, allerdings musst du noch tanken.",
+      "text": "Einschränkung (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-253",
+      "de": "Er spricht fließend Deutsch, allerdings mit starkem Akzent.",
+      "text": "Einschränkung (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-254",
+      "de": "Das Rezept ist einfach, allerdings dauert es drei Stunden.",
+      "text": "Einschränkung (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-255",
+      "de": "Wir haben einen Tisch bekommen, allerdings erst um neun.",
+      "text": "Einschränkung (danach das Verb)"
      }
     ]
    },
    "außerdem": {
     "connectorOptions": [
-     "ansonsten",
-     "also",
-     "deshalb",
      "trotzdem",
      "sonst",
-     "danach",
-     "davor",
-     "währenddessen",
+     "deshalb",
+     "außer",
+     "allerdings",
      "jedoch",
-     "dafür"
+     "danach",
+     "stattdessen",
+     "dafür",
+     "folglich",
+     "davor",
+     "währenddessen"
     ],
     "extraWords": [
-     "ansonsten",
-     "also",
-     "deshalb",
+     "außer",
      "trotzdem",
      "sonst",
-     "danach",
+     "deshalb",
+     "außerhalb",
+     "damit",
+     "statt",
      "davor",
-     "währenddessen",
+     "obwohl",
+     "ohne",
      "jedoch",
-     "dafür"
+     "weil"
     ],
     "sentences": [
      {
       "id": "konjunktionaladverbien-zusatz-kontrast-au-erdem-1-task",
-      "de": "Sie spricht gut Deutsch, außerdem lernt sie Englisch.",
+      "de": "Das Café ist gemütlich, außerdem hat es lange offen.",
       "text": "Ein weiterer Punkt"
      },
      {
       "id": "konjunktionaladverbien-zusatz-kontrast-au-erdem-2-task",
-      "de": "Ich brauche Mehl, außerdem brauche ich zwei Eier.",
+      "de": "Der Tisch ist zu groß, außerdem kostet er zu viel.",
       "text": "Ein weiterer Punkt"
      },
      {
@@ -4061,33 +6494,62 @@
       "id": "v3-b1-b2-54",
       "de": "Die Tasche ist leicht, außerdem passt sie unter jeden Sitz.",
       "text": "Ein weiterer Punkt"
+     },
+     {
+      "id": "v6-b1-b2-256",
+      "de": "Der Zug ist schneller, außerdem kann ich dort arbeiten.",
+      "text": "Ein weiterer Punkt"
+     },
+     {
+      "id": "v6-b1-b2-257",
+      "de": "Ich habe keine Lust, außerdem ist es schon spät.",
+      "text": "Ein weiterer Punkt"
+     },
+     {
+      "id": "v6-b1-b2-258",
+      "de": "Das Hotel hat ein Schwimmbad, außerdem gibt es eine Sauna.",
+      "text": "Ein weiterer Punkt"
+     },
+     {
+      "id": "v6-b1-b2-259",
+      "de": "Bring bitte Brot mit, außerdem brauchen wir Butter.",
+      "text": "Ein weiterer Punkt"
+     },
+     {
+      "id": "v6-b1-b2-260",
+      "de": "Sie leitet das Team, außerdem betreut sie die Praktikanten.",
+      "text": "Ein weiterer Punkt"
      }
     ]
    },
    "bloß": {
     "connectorOptions": [
-     "also",
      "deshalb",
      "außerdem",
+     "denn",
      "sonst",
+     "sondern",
      "danach",
-     "davor",
+     "darum",
+     "damit",
+     "weil",
      "währenddessen",
-     "dafür",
-     "ansonsten",
-     "indem"
+     "davor",
+     "obwohl"
     ],
     "extraWords": [
-     "also",
      "deshalb",
      "außerdem",
      "sonst",
+     "sondern",
+     "weil",
+     "wegen",
+     "damit",
+     "ferner",
      "danach",
-     "davor",
-     "währenddessen",
-     "dafür",
-     "ansonsten",
-     "indem"
+     "darum",
+     "denn",
+     "los"
     ],
     "sentences": [
      {
@@ -4114,33 +6576,57 @@
       "id": "v3-b1-b2-55",
       "de": "Der Mantel gefällt mir, bloß ist er viel zu teuer.",
       "text": "Kleine Einschränkung, umgangssprachlich"
+     },
+     {
+      "id": "v6-b1-b2-261",
+      "de": "Der Urlaub war toll, bloß war er viel zu kurz.",
+      "text": "Kleine Einschränkung, umgangssprachlich"
+     },
+     {
+      "id": "v6-b1-b2-262",
+      "de": "Ich würde gern helfen, bloß weiß ich nicht wie.",
+      "text": "Kleine Einschränkung, umgangssprachlich"
+     },
+     {
+      "id": "v6-b1-b2-263",
+      "de": "Das Zimmer ist gemütlich, bloß ist es abends sehr laut.",
+      "text": "Kleine Einschränkung, umgangssprachlich"
+     },
+     {
+      "id": "v6-b1-b2-264",
+      "de": "Das Kleid ist hübsch, bloß fehlt ein Knopf.",
+      "text": "Kleine Einschränkung, umgangssprachlich"
      }
     ]
    },
    "dabei": {
     "connectorOptions": [
      "deshalb",
-     "außerdem",
-     "sonst",
-     "danach",
+     "damit",
+     "dadurch",
      "davor",
-     "währenddessen",
-     "dafür",
-     "ansonsten",
-     "also",
-     "wohingegen"
+     "daneben",
+     "sonst",
+     "obwohl",
+     "weil",
+     "außerdem",
+     "danach",
+     "folglich",
+     "sodass"
     ],
     "extraWords": [
+     "bei",
+     "damit",
+     "daneben",
+     "darin",
      "deshalb",
-     "außerdem",
-     "sonst",
-     "danach",
+     "weil",
      "davor",
-     "währenddessen",
-     "dafür",
-     "ansonsten",
-     "also",
-     "bevor"
+     "sonst",
+     "darum",
+     "wegen",
+     "daran",
+     "dahinter"
     ],
     "sentences": [
      {
@@ -4155,7 +6641,7 @@
      },
      {
       "id": "konjunktionaladverbien-zusatz-kontrast-dabei-3-task",
-      "de": "Die Zeichnung ist zerrissen, dabei fand ich sie gelungen.",
+      "de": "Das Handy geht nicht an, dabei habe ich es gerade geladen.",
       "text": "Überraschender Gegensatz (danach das Verb)"
      },
      {
@@ -4167,6 +6653,31 @@
       "id": "v3-b1-b2-56",
       "de": "Sie friert schon wieder, dabei trägt sie zwei Pullover.",
       "text": "Überraschender Gegensatz (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-265",
+      "de": "Er hat die Prüfung nicht bestanden, dabei hatte er so viel gelernt.",
+      "text": "Überraschender Gegensatz (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-266",
+      "de": "Sie kauft schon wieder Schuhe, dabei hat sie zwanzig Paar.",
+      "text": "Überraschender Gegensatz (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-267",
+      "de": "Alle sind schon gegangen, dabei ist es erst neun Uhr.",
+      "text": "Überraschender Gegensatz (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-268",
+      "de": "Du beschwerst dich ständig, dabei geht es dir doch gut.",
+      "text": "Überraschender Gegensatz (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-269",
+      "de": "Ich habe mich verlaufen, dabei kenne ich die Gegend gut.",
+      "text": "Überraschender Gegensatz (danach das Verb)"
      }
     ]
    },
@@ -4174,26 +6685,30 @@
     "connectorOptions": [
      "obwohl",
      "deshalb",
-     "außerdem",
+     "denn",
      "sonst",
+     "außerdem",
+     "noch",
+     "darum",
+     "weil",
      "danach",
+     "folglich",
      "davor",
-     "währenddessen",
-     "dafür",
-     "ansonsten",
-     "also"
+     "sodass"
     ],
     "extraWords": [
-     "obwohl",
+     "denn",
      "deshalb",
-     "außerdem",
+     "trotz",
      "sonst",
-     "danach",
+     "weil",
+     "wegen",
+     "darum",
+     "demnach",
      "davor",
-     "währenddessen",
-     "dafür",
-     "ansonsten",
-     "also"
+     "damit",
+     "außerdem",
+     "sodass"
     ],
     "sentences": [
      {
@@ -4225,33 +6740,62 @@
       "id": "v3-b1-b2-57",
       "de": "Der Test war schwer, dennoch haben alle bestanden.",
       "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-270",
+      "de": "Die Kritiken waren schlecht, dennoch wurde der Film ein Erfolg.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-271",
+      "de": "Er hatte kaum Hoffnung, dennoch bewarb er sich noch einmal.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-272",
+      "de": "Der Winter war hart, dennoch überlebten alle Tiere.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-273",
+      "de": "Beide Seiten sind müde, dennoch gehen die Gespräche weiter.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-274",
+      "de": "Das Risiko ist bekannt, dennoch wird zu wenig getan.",
+      "text": "Gegen die Erwartung (danach das Verb)"
      }
     ]
    },
    "jedoch": {
     "connectorOptions": [
      "obwohl",
-     "deshalb",
-     "außerdem",
+     "deswegen",
+     "sondern",
+     "ferner",
+     "je",
+     "weil",
      "sonst",
-     "danach",
-     "davor",
-     "währenddessen",
-     "dafür",
-     "ansonsten",
-     "also"
+     "denn",
+     "anschließend",
+     "außerdem",
+     "damit",
+     "folglich"
     ],
     "extraWords": [
-     "obwohl",
-     "deshalb",
+     "deswegen",
+     "sondern",
+     "jeder",
+     "denn",
      "außerdem",
      "sonst",
-     "danach",
-     "davor",
-     "währenddessen",
-     "dafür",
-     "ansonsten",
-     "also"
+     "weil",
+     "wegen",
+     "damit",
+     "trotz",
+     "ferner",
+     "sodass"
     ],
     "sentences": [
      {
@@ -4283,6 +6827,31 @@
       "id": "v3-b1-b2-58",
       "de": "Die Ausstellung ist klein, jedoch lohnt sich der Besuch.",
       "text": "Gegensatz (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-275",
+      "de": "Der Vorschlag klingt gut, jedoch gibt es rechtliche Probleme.",
+      "text": "Gegensatz (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-276",
+      "de": "Viele Menschen wollen helfen, jedoch wissen sie nicht wie.",
+      "text": "Gegensatz (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-277",
+      "de": "Die Operation verlief gut, jedoch braucht er noch viel Ruhe.",
+      "text": "Gegensatz (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-278",
+      "de": "Das Team kämpfte, jedoch fiel kein Tor mehr.",
+      "text": "Gegensatz (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-279",
+      "de": "Der Eintritt ist frei, jedoch bitten wir um Spenden.",
+      "text": "Gegensatz (danach das Verb)"
      }
     ]
    },
@@ -4290,26 +6859,30 @@
     "connectorOptions": [
      "obwohl",
      "deshalb",
+     "außerdem",
      "sonst",
+     "seitdem",
+     "weil",
      "danach",
+     "folglich",
+     "denn",
+     "dadurch",
      "davor",
-     "währenddessen",
-     "dafür",
-     "ansonsten",
-     "also",
-     "außerdem"
+     "damit"
     ],
     "extraWords": [
-     "obwohl",
+     "trotz",
      "deshalb",
+     "weil",
      "sonst",
-     "danach",
+     "seitdem",
+     "wegen",
+     "denn",
+     "damit",
+     "darum",
+     "zudem",
      "davor",
-     "währenddessen",
-     "dafür",
-     "ansonsten",
-     "also",
-     "außerdem"
+     "sodass"
     ],
     "sentences": [
      {
@@ -4336,6 +6909,31 @@
       "id": "v3-b1-b2-59",
       "de": "Er hat sich beeilt, trotzdem war der Zug schon weg.",
       "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-280",
+      "de": "Der Arzt hat es ihm verboten, trotzdem raucht er weiter.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-281",
+      "de": "Die Arbeit ist hart, trotzdem macht sie mir Spaß.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-282",
+      "de": "Wir kannten niemanden, trotzdem war die Party lustig.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-283",
+      "de": "Der Computer ist neu, trotzdem ist er sehr langsam.",
+      "text": "Gegen die Erwartung (danach das Verb)"
+     },
+     {
+      "id": "v6-b1-b2-284",
+      "de": "Sie hatte Schmerzen, trotzdem spielte sie bis zum Schluss.",
+      "text": "Gegen die Erwartung (danach das Verb)"
      }
     ]
    },
@@ -4343,26 +6941,30 @@
     "connectorOptions": [
      "wenn",
      "deshalb",
-     "danach",
-     "davor",
-     "währenddessen",
-     "jedoch",
-     "dafür",
-     "also",
+     "dann",
      "trotzdem",
-     "außerdem"
+     "falls",
+     "dafür",
+     "außerdem",
+     "danach",
+     "sondern",
+     "damit",
+     "denn",
+     "dadurch"
     ],
     "extraWords": [
-     "wenn",
+     "umsonst",
+     "sondern",
      "deshalb",
-     "danach",
-     "davor",
-     "währenddessen",
-     "jedoch",
      "dafür",
-     "also",
      "trotzdem",
-     "außerdem"
+     "außer",
+     "damit",
+     "wenn",
+     "danach",
+     "dabei",
+     "ferner",
+     "dass"
     ],
     "sentences": [
      {
@@ -4377,7 +6979,7 @@
      },
      {
       "id": "konjunktionaladverbien-sonstige-ansonsten-3-task",
-      "de": "Sprich bitte leiser, ansonsten fange ich nicht an.",
+      "de": "Halt die Vase gut fest, ansonsten fällt sie um.",
       "text": "Was passiert, wenn man es nicht tut"
      },
      {
@@ -4389,38 +6991,62 @@
       "id": "v3-b1-b2-60",
       "de": "Gieß die Blumen heute noch, ansonsten vertrocknen sie.",
       "text": "Was passiert, wenn man es nicht tut"
+     },
+     {
+      "id": "v6-b1-b2-285",
+      "de": "Trag eine Mütze, ansonsten frierst du an den Ohren.",
+      "text": "Was passiert, wenn man es nicht tut"
+     },
+     {
+      "id": "v6-b1-b2-286",
+      "de": "Wir müssen heute zusagen, ansonsten bekommt ein anderer die Wohnung.",
+      "text": "Was passiert, wenn man es nicht tut"
+     },
+     {
+      "id": "v6-b1-b2-287",
+      "de": "Halte Abstand, ansonsten wird es gefährlich.",
+      "text": "Was passiert, wenn man es nicht tut"
+     },
+     {
+      "id": "v6-b1-b2-288",
+      "de": "Zahlen Sie bis Montag, ansonsten entstehen zusätzliche Kosten.",
+      "text": "Was passiert, wenn man es nicht tut"
      }
     ]
    },
    "dafür": {
     "connectorOptions": [
      "davor",
-     "währenddessen",
-     "jedoch",
-     "ansonsten",
-     "also",
-     "deshalb",
-     "trotzdem",
-     "außerdem",
+     "für",
+     "damit",
+     "danach",
      "sonst",
-     "danach"
+     "währenddessen",
+     "außerdem",
+     "seitdem",
+     "denn",
+     "sodass",
+     "wofür",
+     "ansonsten"
     ],
     "extraWords": [
+     "für",
+     "daran",
      "davor",
-     "währenddessen",
-     "jedoch",
-     "ansonsten",
-     "also",
-     "deshalb",
-     "trotzdem",
-     "außerdem",
+     "danach",
+     "darin",
+     "wegen",
      "sonst",
-     "danach"
+     "um",
+     "statt",
+     "dahinter",
+     "seitdem",
+     "trotz"
     ],
     "sentences": [
      {
       "id": "konjunktionaladverbien-sonstige-daf-r-1-task",
-      "de": "Wir wollen den Sonnenaufgang sehen, dafür stehen wir früh auf.",
+      "de": "Im Sommer wollen wir wandern, dafür kaufen wir neue Schuhe.",
       "text": "Zweck: Was ist nötig?"
      },
      {
@@ -4442,38 +7068,67 @@
       "id": "v3-b1-b2-61",
       "de": "Das Zimmer hat keinen Balkon, dafür ist der Ausblick herrlich.",
       "text": "Ausgleich für einen Nachteil"
+     },
+     {
+      "id": "v6-b1-b2-289",
+      "de": "Das Essen war einfach, dafür gab es große Portionen.",
+      "text": "Ausgleich für einen Nachteil"
+     },
+     {
+      "id": "v6-b1-b2-290",
+      "de": "Er ist nicht besonders schnell, dafür arbeitet er sehr genau.",
+      "text": "Ausgleich für einen Nachteil"
+     },
+     {
+      "id": "v6-b1-b2-291",
+      "de": "Ich möchte im Chor singen, dafür muss ich Noten lesen lernen.",
+      "text": "Zweck: Was ist nötig?"
+     },
+     {
+      "id": "v6-b1-b2-292",
+      "de": "Der Weg ist steil, dafür hat man oben eine tolle Aussicht.",
+      "text": "Ausgleich für einen Nachteil"
+     },
+     {
+      "id": "v6-b1-b2-293",
+      "de": "Wir planen ein Sommerfest, dafür suchen wir noch Helfer.",
+      "text": "Zweck: Was ist nötig?"
      }
     ]
    },
    "ferner": {
     "connectorOptions": [
-     "währenddessen",
      "jedoch",
-     "dafür",
-     "ansonsten",
-     "also",
+     "sonst",
      "deshalb",
      "trotzdem",
-     "sonst",
+     "sofern",
+     "obwohl",
      "danach",
-     "davor"
+     "stattdessen",
+     "allerdings",
+     "dafür",
+     "davor",
+     "folglich"
     ],
     "extraWords": [
-     "währenddessen",
-     "jedoch",
-     "dafür",
-     "ansonsten",
-     "also",
-     "deshalb",
+     "fern",
+     "sofern",
      "trotzdem",
      "sonst",
-     "danach",
-     "davor"
+     "statt",
+     "damit",
+     "davor",
+     "außer",
+     "deshalb",
+     "ohne",
+     "jedoch",
+     "weit"
     ],
     "sentences": [
      {
       "id": "konjunktionaladverbien-sonstige-ferner-1-task",
-      "de": "Wir brauchen einen Hammer, ferner brauchen wir Nägel.",
+      "de": "Das Haus hat einen Keller, ferner gehört eine Garage dazu.",
       "text": "Ein weiterer Punkt, formell"
      },
      {
@@ -4495,38 +7150,62 @@
       "id": "v3-b1-b2-62",
       "de": "Der Preis enthält das Frühstück, ferner sind alle Führungen inbegriffen.",
       "text": "Ein weiterer Punkt, formell"
+     },
+     {
+      "id": "v6-b1-b2-294",
+      "de": "Der Bericht nennt die Ursachen, ferner enthält er Empfehlungen.",
+      "text": "Ein weiterer Punkt, formell"
+     },
+     {
+      "id": "v6-b1-b2-295",
+      "de": "Rauchen ist verboten, ferner dürfen keine Tiere mitgebracht werden.",
+      "text": "Ein weiterer Punkt, formell"
+     },
+     {
+      "id": "v6-b1-b2-296",
+      "de": "Das Haus wurde saniert, ferner entstand eine neue Garage.",
+      "text": "Ein weiterer Punkt, formell"
+     },
+     {
+      "id": "v6-b1-b2-297",
+      "de": "Die Bibliothek verleiht Bücher, ferner bietet sie Kurse an.",
+      "text": "Ein weiterer Punkt, formell"
      }
     ]
    },
    "beziehungsweise": {
     "connectorOptions": [
-     "als",
-     "weil",
-     "damit",
-     "obwohl",
-     "wenn",
-     "während",
-     "sodass",
-     "indem",
-     "wohingegen",
-     "jedoch"
-    ],
-    "extraWords": [
      "aber",
      "sondern",
      "denn",
-     "außer",
-     "allein",
-     "ausgenommen",
      "als",
-     "statt",
+     "weder",
      "weil",
-     "damit"
+     "sowohl",
+     "dass",
+     "außer",
+     "obwohl",
+     "damit",
+     "wie"
+    ],
+    "extraWords": [
+     "sondern",
+     "denn",
+     "weder",
+     "statt",
+     "außer",
+     "als",
+     "zwischen",
+     "gegenüber",
+     "dass",
+     "ausnahmsweise",
+     "ohne",
+     "obwohl"
     ],
     "sentences": [
      {
       "id": "konjunktionaladverbien-sonstige-beziehungsweise-1-task",
-      "de": "Tanja wohnt in München beziehungsweise am Rand von München.",
+      "de": "Der Termin ist im Mai beziehungsweise Ende Mai.",
       "text": "Genauere Angabe"
      },
      {
@@ -4548,38 +7227,62 @@
       "id": "v3-b1-b2-63",
       "de": "Die Kinder sind sechs beziehungsweise neun Jahre alt.",
       "text": "Zuordnung: das Erste zum Ersten, das Zweite zum Zweiten"
+     },
+     {
+      "id": "v6-b1-b2-298",
+      "de": "Der Kurs kostet fünfzig beziehungsweise achtzig Euro.",
+      "text": "Zuordnung: das Erste zum Ersten, das Zweite zum Zweiten"
+     },
+     {
+      "id": "v6-b1-b2-299",
+      "de": "Anna und Jan studieren Jura beziehungsweise Chemie.",
+      "text": "Zuordnung: das Erste zum Ersten, das Zweite zum Zweiten"
+     },
+     {
+      "id": "v6-b1-b2-300",
+      "de": "Er arbeitet bei der Bahn beziehungsweise bei einer Tochterfirma der Bahn.",
+      "text": "Genauere Angabe"
+     },
+     {
+      "id": "v6-b1-b2-301",
+      "de": "Bitte fragen Sie Ihren Arzt beziehungsweise Ihre Ärztin.",
+      "text": "Alternative, formell"
      }
     ]
    },
    "respektive": {
     "connectorOptions": [
-     "weil",
-     "damit",
-     "obwohl",
-     "wenn",
-     "während",
-     "sodass",
-     "indem",
-     "wohingegen",
-     "als",
-     "dafür"
-    ],
-    "extraWords": [
      "aber",
      "sondern",
      "denn",
+     "als",
      "außer",
-     "allein",
-     "ausgenommen",
+     "weder",
      "statt",
-     "weil",
      "damit",
-     "obwohl"
+     "wie",
+     "sowohl",
+     "ob",
+     "dass"
+    ],
+    "extraWords": [
+     "sondern",
+     "statt",
+     "außer",
+     "denn",
+     "weder",
+     "als",
+     "ohne",
+     "bezüglich",
+     "trotz",
+     "zwischen",
+     "damit",
+     "gegenüber"
     ],
     "sentences": [
      {
       "id": "konjunktionaladverbien-sonstige-respektive-1-task",
-      "de": "München erreichst du mit dem Flugzeug respektive mit der Bahn.",
+      "de": "Unsere Gäste kommen mit dem Flugzeug respektive mit dem Zug.",
       "text": "Alternative, formell"
      },
      {
@@ -4601,6 +7304,21 @@
       "id": "v3-b1-b2-64",
       "de": "Der Kurs dauert drei respektive fünf Tage.",
       "text": "Zuordnung: das Erste zum Ersten, das Zweite zum Zweiten"
+     },
+     {
+      "id": "v6-b1-b2-302",
+      "de": "Die Gruppen treffen sich um zehn respektive um elf Uhr.",
+      "text": "Zuordnung: das Erste zum Ersten, das Zweite zum Zweiten"
+     },
+     {
+      "id": "v6-b1-b2-303",
+      "de": "Die Rechnung geht an den Mieter respektive an den Eigentümer.",
+      "text": "Alternative, formell"
+     },
+     {
+      "id": "v6-b1-b2-304",
+      "de": "Lena und Tim sind acht respektive zwölf Jahre alt.",
+      "text": "Zuordnung: das Erste zum Ersten, das Zweite zum Zweiten"
      }
     ]
    },
@@ -4608,26 +7326,30 @@
     "connectorOptions": [
      "wenn",
      "deshalb",
-     "also",
      "trotzdem",
+     "dann",
      "außerdem",
+     "falls",
+     "sondern",
+     "also",
      "danach",
-     "davor",
-     "währenddessen",
-     "jedoch",
+     "damit",
+     "denn",
      "dafür"
     ],
     "extraWords": [
-     "wenn",
+     "sondern",
+     "umsonst",
      "deshalb",
-     "also",
      "trotzdem",
-     "außerdem",
      "danach",
-     "davor",
-     "währenddessen",
-     "jedoch",
-     "dafür"
+     "damit",
+     "statt",
+     "außer",
+     "ohne",
+     "dabei",
+     "dafür",
+     "dass"
     ],
     "sentences": [
      {
@@ -4654,6 +7376,31 @@
       "id": "v3-b1-b2-65",
       "de": "Schreib es dir auf, sonst vergisst du es wieder.",
       "text": "Was passiert, wenn man es nicht tut"
+     },
+     {
+      "id": "v6-b1-b2-305",
+      "de": "Iss langsam, sonst bekommst du Bauchschmerzen.",
+      "text": "Was passiert, wenn man es nicht tut"
+     },
+     {
+      "id": "v6-b1-b2-306",
+      "de": "Wir müssen leise sein, sonst wacht das Baby auf.",
+      "text": "Was passiert, wenn man es nicht tut"
+     },
+     {
+      "id": "v6-b1-b2-307",
+      "de": "Nimm eine Karte mit, sonst verläufst du dich.",
+      "text": "Was passiert, wenn man es nicht tut"
+     },
+     {
+      "id": "v6-b1-b2-308",
+      "de": "Schließ das Rad ab, sonst wird es gestohlen.",
+      "text": "Was passiert, wenn man es nicht tut"
+     },
+     {
+      "id": "v6-b1-b2-309",
+      "de": "Du solltest dich entschuldigen, sonst bleibt sie böse.",
+      "text": "Was passiert, wenn man es nicht tut"
      }
     ]
    }
@@ -4661,28 +7408,32 @@
   "C1-C2": {
    "allein": {
     "connectorOptions": [
-     "außer",
-     "ausgenommen",
-     "beziehungsweise",
-     "statt",
-     "ansonsten",
-     "geschweige denn",
-     "respektive",
-     "indes",
-     "indessen",
-     "gleichwie"
-    ],
-    "extraWords": [
-     "oder",
      "sondern",
      "denn",
      "und",
      "außer",
-     "ausgenommen",
+     "sowie",
+     "geschweige denn",
      "beziehungsweise",
+     "ansonsten",
+     "weil",
+     "folglich",
+     "sofern",
+     "statt"
+    ],
+    "extraWords": [
+     "sondern",
+     "denn",
+     "einzeln",
+     "einsam",
+     "außer",
      "weil",
      "damit",
-     "obwohl"
+     "folglich",
+     "wegen",
+     "statt",
+     "zumal",
+     "ohne"
     ],
     "sentences": [
      {
@@ -4709,33 +7460,57 @@
       "id": "v3-c1-c2-01",
       "de": "Er wollte helfen, allein ihm fehlte die Zeit.",
       "text": "Gegensatz, gehoben (Wortstellung wie im Hauptsatz)"
+     },
+     {
+      "id": "v6-c1-c2-001",
+      "de": "Die Absicht war gut, allein das Ergebnis enttäuschte.",
+      "text": "Gegensatz, gehoben (Wortstellung wie im Hauptsatz)"
+     },
+     {
+      "id": "v6-c1-c2-002",
+      "de": "Man suchte tagelang, allein von dem Boot fehlte jede Spur.",
+      "text": "Gegensatz, gehoben (Wortstellung wie im Hauptsatz)"
+     },
+     {
+      "id": "v6-c1-c2-003",
+      "de": "Er bat um Verzeihung, allein sie schwieg.",
+      "text": "Gegensatz, gehoben (Wortstellung wie im Hauptsatz)"
+     },
+     {
+      "id": "v6-c1-c2-004",
+      "de": "Die Argumente sind bekannt, allein es fehlt der politische Wille.",
+      "text": "Gegensatz, gehoben (Wortstellung wie im Hauptsatz)"
      }
     ]
    },
    "ausgenommen": {
     "connectorOptions": [
-     "allein",
-     "beziehungsweise",
-     "statt",
-     "ansonsten",
+     "sondern",
      "geschweige denn",
-     "respektive",
-     "indes",
-     "indessen",
-     "gleichwie",
-     "je ... desto"
+     "allein",
+     "einschließlich",
+     "statt",
+     "sowohl",
+     "ansonsten",
+     "trotz",
+     "sofern",
+     "denn",
+     "außerdem",
+     "weil"
     ],
     "extraWords": [
-     "oder",
+     "einschließlich",
+     "statt",
+     "samt",
      "sondern",
+     "sowohl",
+     "trotz",
      "denn",
-     "und",
-     "allein",
-     "beziehungsweise",
-     "aber",
-     "damit",
-     "obwohl",
-     "wenn"
+     "gegenüber",
+     "wegen",
+     "inbegriffen",
+     "sofern",
+     "hinsichtlich"
     ],
     "sentences": [
      {
@@ -4750,7 +7525,7 @@
      },
      {
       "id": "konjunktionen-a-z-2-ausgenommen-3-task",
-      "de": "Petra stimmt allen zu, ausgenommen du bist dagegen.",
+      "de": "Der Laden öffnet täglich, ausgenommen es ist Feiertag.",
       "text": "Ausnahme"
      },
      {
@@ -4767,33 +7542,62 @@
       "id": "v3-c1-c2-02",
       "de": "Das Museum zeigt alle Werke, ausgenommen einige empfindliche Zeichnungen.",
       "text": "Ausnahme"
+     },
+     {
+      "id": "v6-c1-c2-005",
+      "de": "Der Betrieb arbeitet durchgehend, ausgenommen in der Weihnachtswoche.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "v6-c1-c2-006",
+      "de": "Sämtliche Räume sind barrierefrei, ausgenommen der Turm.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "v6-c1-c2-007",
+      "de": "Die Haftung ist ausgeschlossen, ausgenommen bei Vorsatz.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "v6-c1-c2-008",
+      "de": "Er misstraute allen, ausgenommen seinem ältesten Freund.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "v6-c1-c2-009",
+      "de": "Alle Straßen sind befahrbar, ausgenommen die Küstenstraße.",
+      "text": "Ausnahme"
      }
     ]
    },
    "außer": {
     "connectorOptions": [
-     "allein",
-     "beziehungsweise",
      "statt",
-     "ansonsten",
+     "sondern",
      "geschweige denn",
-     "respektive",
-     "indes",
-     "indessen",
-     "gleichwie",
-     "je ... desto"
+     "sofern",
+     "ansonsten",
+     "neben",
+     "allein",
+     "denn",
+     "damit",
+     "trotz",
+     "sodass",
+     "einschließlich"
     ],
     "extraWords": [
+     "statt",
+     "neben",
+     "außerhalb",
      "sondern",
+     "sofern",
+     "trotz",
+     "wegen",
      "denn",
-     "und",
-     "allein",
-     "beziehungsweise",
-     "aber",
-     "oder",
-     "obwohl",
-     "wenn",
-     "während"
+     "einschließlich",
+     "damit",
+     "zumal",
+     "gegen"
     ],
     "sentences": [
      {
@@ -4825,33 +7629,62 @@
       "id": "v3-c1-c2-03",
       "de": "Niemand kannte das Passwort, außer dem Administrator.",
       "text": "Ausnahme"
+     },
+     {
+      "id": "v6-c1-c2-010",
+      "de": "Das Gericht entscheidet im Mai, außer es tauchen neue Beweise auf.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "v6-c1-c2-011",
+      "de": "Nichts deutete auf Streit hin, außer dass beide auffallend höflich waren.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "v6-c1-c2-012",
+      "de": "Er gibt keine Interviews, außer wenn er ein neues Buch vorstellt.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "v6-c1-c2-013",
+      "de": "Alle Fraktionen stimmten zu, außer der kleinsten.",
+      "text": "Ausnahme"
+     },
+     {
+      "id": "v6-c1-c2-014",
+      "de": "Das Verfahren ist zuverlässig, außer bei extremer Kälte.",
+      "text": "Ausnahme"
      }
     ]
    },
    "geschweige denn": {
     "connectorOptions": [
+     "sondern",
      "außer",
-     "allein",
-     "ausgenommen",
-     "beziehungsweise",
      "statt",
-     "ansonsten",
+     "beziehungsweise",
+     "sowie",
+     "zumal",
+     "allein",
      "respektive",
-     "indes",
-     "indessen",
-     "gleichwie"
+     "ansonsten",
+     "sowohl",
+     "ausgenommen",
+     "es sei denn"
     ],
     "extraWords": [
-     "und",
-     "außer",
-     "allein",
-     "ausgenommen",
-     "beziehungsweise",
-     "aber",
-     "oder",
+     "schweigen",
      "sondern",
-     "wenn",
-     "während"
+     "außer",
+     "statt",
+     "zumal",
+     "sowohl",
+     "trotz",
+     "sofern",
+     "dennoch",
+     "zwar",
+     "weil",
+     "desto"
     ],
     "sentences": [
      {
@@ -4888,33 +7721,62 @@
       "id": "v3-c1-c2-04",
       "de": "Sie kann kaum stehen, geschweige denn tanzen.",
       "text": "Verneinung mit Steigerung: das erst recht nicht"
+     },
+     {
+      "id": "v6-c1-c2-015",
+      "de": "Er kann kein Ei kochen, geschweige denn ein ganzes Menü.",
+      "text": "Verneinung mit Steigerung: das erst recht nicht"
+     },
+     {
+      "id": "v6-c1-c2-016",
+      "de": "Niemand kannte den Autor, geschweige denn sein Werk.",
+      "text": "Verneinung mit Steigerung: das erst recht nicht"
+     },
+     {
+      "id": "v6-c1-c2-017",
+      "de": "Das Geld reicht kaum für die Miete, geschweige denn für Reisen.",
+      "text": "Verneinung mit Steigerung: das erst recht nicht"
+     },
+     {
+      "id": "v6-c1-c2-018",
+      "de": "Die Ursache ist nicht bekannt, geschweige denn behoben.",
+      "text": "Verneinung mit Steigerung: das erst recht nicht"
+     },
+     {
+      "id": "v6-c1-c2-019",
+      "de": "Sie hat mich nicht gegrüßt, geschweige denn angelächelt.",
+      "text": "Verneinung mit Steigerung: das erst recht nicht"
      }
     ]
    },
    "beziehungsweise": {
     "connectorOptions": [
-     "außer",
-     "allein",
-     "ausgenommen",
-     "statt",
-     "ansonsten",
-     "indes",
-     "indessen",
-     "gleichwie",
+     "sondern",
      "geschweige denn",
-     "je ... desto"
+     "allein",
+     "statt",
+     "außer",
+     "denn",
+     "ausgenommen",
+     "sowohl",
+     "zumal",
+     "weder",
+     "indes",
+     "gleichwie"
     ],
     "extraWords": [
-     "außer",
-     "allein",
-     "ausgenommen",
-     "aber",
      "sondern",
+     "statt",
+     "außer",
+     "weder",
+     "sowohl",
+     "geschweige",
+     "bezüglich",
+     "teilweise",
+     "gegenüber",
      "denn",
-     "während",
-     "sodass",
-     "indem",
-     "bevor"
+     "zwischen",
+     "trotz"
     ],
     "sentences": [
      {
@@ -4941,33 +7803,57 @@
       "id": "v3-c1-c2-05",
       "de": "Die Anträge werden am Montag beziehungsweise am Dienstag bearbeitet.",
       "text": "Alternative, formell"
+     },
+     {
+      "id": "v6-c1-c2-020",
+      "de": "Die Beiträge steigen um zwei beziehungsweise drei Prozent.",
+      "text": "Zuordnung: das Erste zum Ersten, das Zweite zum Zweiten"
+     },
+     {
+      "id": "v6-c1-c2-021",
+      "de": "Der Zeuge irrte sich beziehungsweise verschwieg wichtige Einzelheiten.",
+      "text": "Genauere Angabe"
+     },
+     {
+      "id": "v6-c1-c2-022",
+      "de": "Die Kosten trägt der Käufer beziehungsweise dessen Versicherung.",
+      "text": "Alternative, formell"
+     },
+     {
+      "id": "v6-c1-c2-023",
+      "de": "Bach und Mozart starben in Leipzig beziehungsweise in Wien.",
+      "text": "Zuordnung: das Erste zum Ersten, das Zweite zum Zweiten"
      }
     ]
    },
    "respektive": {
     "connectorOptions": [
-     "außer",
+     "sondern",
+     "geschweige denn",
+     "statt",
      "allein",
      "ausgenommen",
-     "statt",
-     "ansonsten",
+     "denn",
+     "außer",
+     "weder",
      "indes",
-     "indessen",
-     "gleichwie",
-     "geschweige denn",
-     "je ... desto"
+     "zumal",
+     "sowohl",
+     "wohingegen"
     ],
     "extraWords": [
-     "außer",
-     "allein",
-     "ausgenommen",
-     "aber",
+     "statt",
      "sondern",
+     "hinsichtlich",
+     "ausgenommen",
+     "weder",
+     "geschweige",
+     "trotz",
      "denn",
-     "sodass",
-     "indem",
-     "bevor",
-     "nachdem"
+     "sowohl",
+     "anstelle",
+     "zumal",
+     "gegenüber"
     ],
     "sentences": [
      {
@@ -4994,33 +7880,52 @@
       "id": "v3-c1-c2-06",
       "de": "Die beiden Besten erhalten Gold respektive Silber.",
       "text": "Zuordnung: das Erste zum Ersten, das Zweite zum Zweiten"
+     },
+     {
+      "id": "v6-c1-c2-024",
+      "de": "Die Fusion wurde verschoben respektive ganz aufgegeben.",
+      "text": "Genauere Angabe"
+     },
+     {
+      "id": "v6-c1-c2-025",
+      "de": "Zuständig ist der Kanton respektive die Gemeinde.",
+      "text": "Alternative, formell"
+     },
+     {
+      "id": "v6-c1-c2-026",
+      "de": "Der Umsatz stieg im Mai und Juni um vier respektive sechs Prozent.",
+      "text": "Zuordnung: das Erste zum Ersten, das Zweite zum Zweiten"
      }
     ]
    },
    "indes": {
     "connectorOptions": [
+     "indem",
      "statt",
-     "allein",
-     "ausgenommen",
-     "beziehungsweise",
-     "außer",
      "ansonsten",
-     "gleichwie",
+     "zumal",
+     "folglich",
+     "sofern",
+     "deshalb",
      "geschweige denn",
-     "respektive",
-     "je ... desto"
+     "damit",
+     "außer",
+     "sodass",
+     "beziehungsweise"
     ],
     "extraWords": [
      "indem",
-     "bevor",
-     "nachdem",
-     "ob",
-     "dass",
-     "bis",
-     "sobald",
-     "als",
      "statt",
-     "weil"
+     "zumal",
+     "folglich",
+     "sofern",
+     "damit",
+     "sodass",
+     "bevor",
+     "wegen",
+     "ohne",
+     "sobald",
+     "seit"
     ],
     "sentences": [
      {
@@ -5052,33 +7957,52 @@
       "id": "v3-c1-c2-07",
       "de": "Der Vertrag war unterschrieben, die Zweifel blieben indes bestehen.",
       "text": "Gegensatz, gehoben (steht nach dem Verb)"
+     },
+     {
+      "id": "v6-c1-c2-027",
+      "de": "Indes die anderen feierten, saß er allein am Fenster.",
+      "text": "Zwei Handlungen zur gleichen Zeit, gehoben"
+     },
+     {
+      "id": "v6-c1-c2-028",
+      "de": "Die Regierung zeigt sich optimistisch, Fachleute warnen indes vor Risiken.",
+      "text": "Gegensatz, gehoben (steht nach dem Verb)"
+     },
+     {
+      "id": "v6-c1-c2-029",
+      "de": "Der Bau ist fertig, die Eröffnung verzögert sich indes weiter.",
+      "text": "Gegensatz, gehoben (steht nach dem Verb)"
      }
     ]
    },
    "indessen": {
     "connectorOptions": [
-     "statt",
-     "ausgenommen",
-     "beziehungsweise",
-     "außer",
-     "allein",
+     "indem",
+     "stattdessen",
+     "zumal",
      "ansonsten",
-     "gleichwie",
+     "beziehungsweise",
+     "sofern",
      "geschweige denn",
-     "respektive",
-     "je ... desto"
+     "damit",
+     "sodass",
+     "folglich",
+     "außer",
+     "infolgedessen"
     ],
     "extraWords": [
+     "obgleich",
+     "indem",
+     "stattdessen",
+     "infolgedessen",
+     "zumal",
+     "sofern",
+     "damit",
+     "sodass",
      "bevor",
-     "nachdem",
-     "ob",
-     "dass",
-     "bis",
+     "wegen",
      "sobald",
-     "als",
-     "statt",
-     "weil",
-     "damit"
+     "seit"
     ],
     "sentences": [
      {
@@ -5105,33 +8029,52 @@
       "id": "v3-c1-c2-08",
       "de": "Alle lobten das Projekt, die Finanzierung blieb indessen offen.",
       "text": "Gegensatz, gehoben (steht nach dem Verb)"
+     },
+     {
+      "id": "v6-c1-c2-030",
+      "de": "Indessen der Regen gegen die Scheiben schlug, schrieb sie ihre Briefe.",
+      "text": "Zwei Handlungen zur gleichen Zeit, gehoben"
+     },
+     {
+      "id": "v6-c1-c2-031",
+      "de": "Viele forderten Reformen, der Vorstand blieb indessen untätig.",
+      "text": "Gegensatz, gehoben (steht nach dem Verb)"
+     },
+     {
+      "id": "v6-c1-c2-032",
+      "de": "Der Roman wurde ein Erfolg, der Autor lebte indessen in Armut.",
+      "text": "Gegensatz, gehoben (steht nach dem Verb)"
      }
     ]
    },
    "statt": {
     "connectorOptions": [
-     "beziehungsweise",
      "außer",
-     "allein",
-     "ausgenommen",
-     "ansonsten",
-     "gleichwie",
+     "trotz",
+     "wegen",
+     "ohne",
+     "sondern",
+     "indem",
+     "bevor",
      "geschweige denn",
-     "respektive",
-     "indes",
-     "indessen"
+     "um",
+     "obwohl",
+     "nachdem",
+     "allein"
     ],
     "extraWords": [
-     "nachdem",
-     "ob",
-     "dass",
-     "bis",
-     "wohingegen",
-     "sobald",
-     "als",
-     "weil",
+     "ohne",
+     "um",
+     "wegen",
+     "trotz",
+     "außer",
+     "sondern",
+     "stattdessen",
+     "gegen",
+     "indem",
+     "für",
      "damit",
-     "obwohl"
+     "bevor"
     ],
     "sentences": [
      {
@@ -5158,33 +8101,62 @@
       "id": "v3-c1-c2-09",
       "de": "Er schrieb einen langen Brief, statt kurz anzurufen.",
       "text": "Etwas passiert nicht, etwas anderes passiert"
+     },
+     {
+      "id": "v6-c1-c2-033",
+      "de": "Statt sich zu entschuldigen, wurde er noch lauter.",
+      "text": "Etwas passiert nicht, etwas anderes passiert"
+     },
+     {
+      "id": "v6-c1-c2-034",
+      "de": "Statt das Problem zu lösen, verschob man die Entscheidung.",
+      "text": "Etwas passiert nicht, etwas anderes passiert"
+     },
+     {
+      "id": "v6-c1-c2-035",
+      "de": "Statt dass jemand half, filmten alle mit dem Handy.",
+      "text": "Etwas passiert nicht, etwas anderes passiert"
+     },
+     {
+      "id": "v6-c1-c2-036",
+      "de": "Sie baute das Regal selbst, statt eines zu kaufen.",
+      "text": "Etwas passiert nicht, etwas anderes passiert"
+     },
+     {
+      "id": "v6-c1-c2-037",
+      "de": "Statt dass die Preise sanken, stiegen sie weiter.",
+      "text": "Etwas passiert nicht, etwas anderes passiert"
      }
     ]
    },
    "gleichwie": {
     "connectorOptions": [
      "statt",
-     "außer",
-     "allein",
-     "ausgenommen",
-     "beziehungsweise",
-     "ansonsten",
+     "als",
+     "trotz",
      "geschweige denn",
-     "respektive",
-     "indes",
-     "indessen"
+     "obwohl",
+     "außer",
+     "wohingegen",
+     "zugleich",
+     "sofern",
+     "damit",
+     "ohne",
+     "zumal"
     ],
     "extraWords": [
-     "da",
-     "ob",
-     "denn",
-     "weil",
      "als",
-     "dass",
-     "bis",
-     "wohingegen",
-     "sobald",
-     "statt"
+     "zugleich",
+     "gleichzeitig",
+     "statt",
+     "trotz",
+     "obwohl",
+     "außer",
+     "gegenüber",
+     "sofern",
+     "desto",
+     "wegen",
+     "damit"
     ],
     "sentences": [
      {
@@ -5211,33 +8183,52 @@
       "id": "v3-c1-c2-10",
       "de": "Sie schwieg, gleichwie ihr Bruder geschwiegen hatte.",
       "text": "Vergleich, gehoben"
+     },
+     {
+      "id": "v6-c1-c2-038",
+      "de": "Gleichwie die Wellen kommen und gehen die Jahre.",
+      "text": "Vergleich, gehoben"
+     },
+     {
+      "id": "v6-c1-c2-039",
+      "de": "Er sprach ruhig, gleichwie ein Lehrer zu seinen Schülern spricht.",
+      "text": "Vergleich, gehoben"
+     },
+     {
+      "id": "v6-c1-c2-040",
+      "de": "Gleichwie die Musik kennt auch die Malerei keine Grenzen.",
+      "text": "Vergleich, gehoben"
      }
     ]
    },
    "ansonsten": {
     "connectorOptions": [
-     "statt",
+     "sofern",
+     "folglich",
+     "dennoch",
+     "stattdessen",
+     "zumal",
+     "damit",
+     "deshalb",
      "außer",
-     "allein",
-     "ausgenommen",
-     "beziehungsweise",
-     "geschweige denn",
-     "respektive",
-     "indes",
-     "indessen",
-     "gleichwie"
+     "hingegen",
+     "ferner",
+     "anschließend",
+     "umsonst"
     ],
     "extraWords": [
-     "wenn",
+     "sofern",
+     "folglich",
+     "dennoch",
+     "stattdessen",
+     "zumal",
+     "umsonst",
+     "ausgenommen",
+     "damit",
+     "außer",
      "deshalb",
-     "also",
-     "trotzdem",
-     "außerdem",
-     "danach",
-     "davor",
-     "währenddessen",
-     "jedoch",
-     "dafür"
+     "ferner",
+     "ohne"
     ],
     "sentences": [
      {
@@ -5249,33 +8240,65 @@
       "id": "v3-c1-c2-11",
       "de": "Reichen Sie die Unterlagen bis Freitag ein, ansonsten verfällt der Anspruch.",
       "text": "Was passiert, wenn man es nicht tut"
+     },
+     {
+      "id": "v6-c1-c2-041",
+      "de": "Belegen Sie Ihre These, ansonsten bleibt sie bloße Behauptung.",
+      "text": "Was passiert, wenn man es nicht tut"
+     },
+     {
+      "id": "v6-c1-c2-042",
+      "de": "Die Mängel sind sofort zu melden, ansonsten erlischt die Garantie.",
+      "text": "Was passiert, wenn man es nicht tut"
+     },
+     {
+      "id": "v6-c1-c2-043",
+      "de": "Beide Seiten müssen nachgeben, ansonsten scheitern die Verhandlungen.",
+      "text": "Was passiert, wenn man es nicht tut"
+     },
+     {
+      "id": "v6-c1-c2-044",
+      "de": "Der Text braucht eine klare Gliederung, ansonsten verliert man den Faden.",
+      "text": "Was passiert, wenn man es nicht tut"
+     },
+     {
+      "id": "v6-c1-c2-045",
+      "de": "Der Staat muss handeln, ansonsten verschärft sich die Krise.",
+      "text": "Was passiert, wenn man es nicht tut"
+     },
+     {
+      "id": "v6-c1-c2-046",
+      "de": "Man sollte die Quellen prüfen, ansonsten verbreitet man Gerüchte.",
+      "text": "Was passiert, wenn man es nicht tut"
      }
     ]
    },
    "je ... desto": {
     "connectorOptions": [
-     "statt",
-     "außer",
-     "allein",
-     "ausgenommen",
-     "beziehungsweise",
-     "ansonsten",
-     "geschweige denn",
-     "respektive",
-     "indes",
-     "indessen"
+     "so ... wie",
+     "nicht ... sondern",
+     "zwar ... aber",
+     "sowohl ... als auch",
+     "weder ... noch",
+     "entweder ... oder",
+     "kaum ... als",
+     "so ... dass",
+     "einerseits ... andererseits",
+     "nicht nur ... sondern auch"
     ],
     "extraWords": [
-     "sowohl",
      "als",
-     "auch",
-     "weder",
-     "noch",
+     "wie",
+     "jedoch",
+     "sowohl",
      "zwar",
-     "aber",
-     "einerseits",
-     "andererseits",
-     "entweder"
+     "weder",
+     "sodass",
+     "umsonst",
+     "jeweils",
+     "ob",
+     "indes",
+     "dass"
     ],
     "sentences": [
      {
@@ -5286,6 +8309,41 @@
      {
       "id": "v3-c1-c2-12",
       "de": "Je komplexer ein Text ist, desto wichtiger werden klare Verknüpfungen.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "v6-c1-c2-047",
+      "de": "Je knapper ein Gut ist, desto höher steigt sein Preis.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "v6-c1-c2-048",
+      "de": "Je heftiger die Kritik wurde, desto entschlossener wirkte die Ministerin.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "v6-c1-c2-049",
+      "de": "Je abstrakter die Theorie, desto wichtiger sind anschauliche Beispiele.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "v6-c1-c2-050",
+      "de": "Je länger der Konflikt andauert, desto geringer sind die Aussichten auf Frieden.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "v6-c1-c2-051",
+      "de": "Je tiefer man in das Thema eindringt, desto mehr Fragen tauchen auf.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "v6-c1-c2-052",
+      "de": "Je sorgfältiger die Planung ist, desto seltener kommt es zu Verzögerungen.",
+      "text": "Zwei Dinge ändern sich zusammen"
+     },
+     {
+      "id": "v6-c1-c2-053",
+      "de": "Je mehr Quellen man vergleicht, desto klarer wird das Bild.",
       "text": "Zwei Dinge ändern sich zusammen"
      }
     ]

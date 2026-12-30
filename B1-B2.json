@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 6,
  "level": "B1-B2",
  "connectors": {
   "einerseits ... andererseits": {
@@ -8,24 +8,26 @@
     "weder ... noch",
     "je ... desto",
     "je ... umso",
-    "weil",
-    "damit",
-    "obwohl",
-    "wenn",
-    "während",
-    "sodass"
+    "obwohl ... trotzdem",
+    "wenn ... dann",
+    "ob ... oder",
+    "erst ... dann",
+    "so ... wie",
+    "mehr ... als"
    ],
    "extraWords": [
     "entweder",
     "oder",
     "weder",
     "noch",
+    "sowohl",
     "je",
     "desto",
+    "wohingegen",
+    "beiderseits",
+    "statt",
     "umso",
-    "weil",
-    "damit",
-    "obwohl"
+    "damit"
    ],
    "sentences": [
     {
@@ -52,33 +54,65 @@
      "id": "v3-b1-b2-01",
      "de": "Einerseits möchte sie umziehen, andererseits mag sie ihre Nachbarn.",
      "ru": "С одной стороны, она хочет переехать, с другой стороны, ей нравятся её соседи."
+    },
+    {
+     "id": "v6-b1-b2-001",
+     "de": "Einerseits lebe ich gern in der Stadt, andererseits fehlt mir die Natur.",
+     "ru": "С одной стороны, я люблю жить в городе, с другой стороны, мне не хватает природы."
+    },
+    {
+     "id": "v6-b1-b2-002",
+     "de": "Einerseits spart das neue Gerät Strom, andererseits kostet es sehr viel.",
+     "ru": "С одной стороны, новый прибор экономит электричество, с другой стороны, он очень дорого стоит."
+    },
+    {
+     "id": "v6-b1-b2-003",
+     "de": "Einerseits freut er sich auf die Rente, andererseits hat er Angst vor Langeweile.",
+     "ru": "С одной стороны, он рад будущей пенсии, с другой стороны, он боится скуки."
+    },
+    {
+     "id": "v6-b1-b2-004",
+     "de": "Einerseits verstehe ich deinen Ärger, andererseits war es keine Absicht.",
+     "ru": "С одной стороны, я понимаю твоё раздражение, с другой стороны, это было не нарочно."
+    },
+    {
+     "id": "v6-b1-b2-005",
+     "de": "Einerseits will das Dorf mehr Touristen, andererseits stört viele der Lärm.",
+     "ru": "С одной стороны, деревня хочет больше туристов, с другой стороны, многим мешает шум."
+    },
+    {
+     "id": "v6-b1-b2-006",
+     "de": "Einerseits hilft das Handy beim Lernen, andererseits lenkt es ständig ab.",
+     "ru": "С одной стороны, телефон помогает учиться, с другой стороны, он постоянно отвлекает."
     }
    ]
   },
   "entweder ... oder": {
    "connectorOptions": [
-    "einerseits ... andererseits",
-    "nicht nur ... sondern auch",
-    "sowohl ... als auch",
     "weder ... noch",
+    "sowohl ... als auch",
+    "nicht nur ... sondern auch",
     "zwar ... aber",
     "je ... desto",
+    "einerseits ... andererseits",
+    "so ... wie",
+    "wenn ... dann",
     "je ... umso",
-    "damit",
-    "obwohl",
-    "wenn"
+    "mehr ... als"
    ],
    "extraWords": [
-    "nicht",
-    "nur",
-    "sondern",
-    "auch",
-    "sowohl",
-    "als",
     "weder",
     "noch",
+    "sowohl",
     "zwar",
-    "aber"
+    "sondern",
+    "je",
+    "desto",
+    "beide",
+    "statt",
+    "ob",
+    "kein",
+    "außer"
    ],
    "sentences": [
     {
@@ -110,33 +144,65 @@
      "id": "v3-b1-b2-02",
      "de": "Entweder rufst du heute an oder du schreibst eine E-Mail.",
      "ru": "Либо ты звонишь сегодня, либо пишешь письмо по электронной почте."
+    },
+    {
+     "id": "v6-b1-b2-007",
+     "de": "Der Schlüssel liegt entweder in der Küche oder im Auto.",
+     "ru": "Ключ лежит либо на кухне, либо в машине."
+    },
+    {
+     "id": "v6-b1-b2-008",
+     "de": "Entweder kommst du pünktlich, oder wir fahren ohne dich.",
+     "ru": "Либо ты придёшь вовремя, либо мы поедем без тебя."
+    },
+    {
+     "id": "v6-b1-b2-009",
+     "de": "Sie möchte entweder Medizin oder Biologie studieren.",
+     "ru": "Она хочет изучать либо медицину, либо биологию."
+    },
+    {
+     "id": "v6-b1-b2-010",
+     "de": "Die Sitzung findet entweder am Montag oder am Freitag statt.",
+     "ru": "Заседание состоится либо в понедельник, либо в пятницу."
+    },
+    {
+     "id": "v6-b1-b2-011",
+     "de": "Entweder hat er mich nicht gesehen, oder er wollte nicht grüßen.",
+     "ru": "Либо он меня не видел, либо не хотел здороваться."
+    },
+    {
+     "id": "v6-b1-b2-012",
+     "de": "Man kann die Rechnung entweder bar oder online bezahlen.",
+     "ru": "Счёт можно оплатить либо наличными, либо онлайн."
     }
    ]
   },
   "nicht nur ... sondern auch": {
    "connectorOptions": [
-    "entweder ... oder",
     "weder ... noch",
+    "entweder ... oder",
     "zwar ... aber",
     "je ... desto",
     "je ... umso",
-    "obwohl",
-    "wenn",
-    "während",
-    "sodass",
-    "indem"
+    "so ... wie",
+    "nicht ... sondern",
+    "mehr ... als",
+    "wenn ... dann",
+    "kaum ... als"
    ],
    "extraWords": [
     "weder",
     "noch",
+    "entweder",
+    "oder",
     "zwar",
     "aber",
     "je",
     "desto",
-    "umso",
-    "entweder",
-    "oder",
-    "obwohl"
+    "kein",
+    "statt",
+    "außer",
+    "als"
    ],
    "sentences": [
     {
@@ -163,33 +229,65 @@
      "id": "v3-b1-b2-03",
      "de": "Das Café hat nicht nur guten Kuchen, sondern auch einen schönen Garten.",
      "ru": "В кафе есть не только вкусные пироги, но и красивый сад."
+    },
+    {
+     "id": "v6-b1-b2-013",
+     "de": "Das Buch ist nicht nur spannend, sondern auch lehrreich.",
+     "ru": "Книга не только увлекательная, но и познавательная."
+    },
+    {
+     "id": "v6-b1-b2-014",
+     "de": "Sie spielt nicht nur Klavier, sondern auch Geige.",
+     "ru": "Она играет не только на пианино, но и на скрипке."
+    },
+    {
+     "id": "v6-b1-b2-015",
+     "de": "Er hat nicht nur gekocht, sondern auch das Geschirr gespült.",
+     "ru": "Он не только приготовил еду, но и помыл посуду."
+    },
+    {
+     "id": "v6-b1-b2-016",
+     "de": "Die Firma verkauft nicht nur in Europa, sondern auch in Asien.",
+     "ru": "Фирма продаёт не только в Европе, но и в Азии."
+    },
+    {
+     "id": "v6-b1-b2-017",
+     "de": "Wir waren nicht nur müde, sondern auch völlig durchnässt.",
+     "ru": "Мы были не только уставшими, но и насквозь промокшими."
+    },
+    {
+     "id": "v6-b1-b2-018",
+     "de": "Sport macht nicht nur fit, sondern auch glücklich.",
+     "ru": "Спорт делает не только здоровым, но и счастливым."
     }
    ]
   },
   "sowohl ... als auch": {
    "connectorOptions": [
-    "entweder ... oder",
     "weder ... noch",
+    "entweder ... oder",
     "zwar ... aber",
     "je ... desto",
     "je ... umso",
-    "wenn",
-    "während",
-    "sodass",
-    "indem",
-    "wohingegen"
+    "so ... wie",
+    "nicht ... sondern",
+    "mehr ... als",
+    "wenn ... dann",
+    "obwohl ... trotzdem"
    ],
    "extraWords": [
     "weder",
     "noch",
-    "zwar",
-    "aber",
-    "je",
-    "desto",
-    "umso",
     "entweder",
     "oder",
-    "wenn"
+    "zwar",
+    "aber",
+    "trotz",
+    "statt",
+    "desto",
+    "kein",
+    "außer",
+    "ohne"
    ],
    "sentences": [
     {
@@ -216,33 +314,65 @@
      "id": "v3-b1-b2-04",
      "de": "Der Film gefällt sowohl den Kindern als auch den Großeltern.",
      "ru": "Фильм нравится как детям, так и бабушке с дедушкой."
+    },
+    {
+     "id": "v6-b1-b2-019",
+     "de": "Das Museum ist sowohl für Kinder als auch für Erwachsene interessant.",
+     "ru": "Музей интересен как детям, так и взрослым."
+    },
+    {
+     "id": "v6-b1-b2-020",
+     "de": "Sie arbeitet sowohl im Büro als auch von zu Hause.",
+     "ru": "Она работает как в офисе, так и из дома."
+    },
+    {
+     "id": "v6-b1-b2-021",
+     "de": "Sowohl der Preis als auch die Qualität überzeugen mich.",
+     "ru": "Меня убеждает как цена, так и качество."
+    },
+    {
+     "id": "v6-b1-b2-022",
+     "de": "Er kann sowohl gut zuhören als auch klar erklären.",
+     "ru": "Он умеет и хорошо слушать, и ясно объяснять."
+    },
+    {
+     "id": "v6-b1-b2-023",
+     "de": "Der Mantel schützt sowohl vor Wind als auch vor Regen.",
+     "ru": "Пальто защищает как от ветра, так и от дождя."
+    },
+    {
+     "id": "v6-b1-b2-024",
+     "de": "Wir haben sowohl Berlin als auch Dresden besucht.",
+     "ru": "Мы посетили как Берлин, так и Дрезден."
     }
    ]
   },
   "weder ... noch": {
    "connectorOptions": [
-    "einerseits ... andererseits",
+    "sowohl ... als auch",
     "entweder ... oder",
     "nicht nur ... sondern auch",
-    "sowohl ... als auch",
     "zwar ... aber",
+    "einerseits ... andererseits",
     "je ... desto",
-    "je ... umso",
-    "während",
-    "sodass",
-    "indem"
+    "nicht ... sondern",
+    "so ... wie",
+    "mehr ... als",
+    "je ... umso"
    ],
    "extraWords": [
-    "zwar",
-    "aber",
-    "je",
-    "desto",
-    "umso",
-    "einerseits",
-    "andererseits",
     "entweder",
     "oder",
-    "nicht"
+    "sowohl",
+    "auch",
+    "zwar",
+    "aber",
+    "sondern",
+    "kein",
+    "desto",
+    "statt",
+    "außer",
+    "niemand"
    ],
    "sentences": [
     {
@@ -269,33 +399,65 @@
      "id": "v3-b1-b2-05",
      "de": "Im Hotel gab es weder Internet noch warmes Wasser.",
      "ru": "В отеле не было ни интернета, ни горячей воды."
+    },
+    {
+     "id": "v6-b1-b2-025",
+     "de": "Er isst weder Fleisch noch Fisch.",
+     "ru": "Он не ест ни мяса, ни рыбы."
+    },
+    {
+     "id": "v6-b1-b2-026",
+     "de": "Ich habe weder den Brief noch das Paket bekommen.",
+     "ru": "Я не получил ни письма, ни посылки."
+    },
+    {
+     "id": "v6-b1-b2-027",
+     "de": "Sie war weder überrascht noch enttäuscht.",
+     "ru": "Она не была ни удивлена, ни разочарована."
+    },
+    {
+     "id": "v6-b1-b2-028",
+     "de": "In dem Dorf gibt es weder eine Schule noch einen Arzt.",
+     "ru": "В этой деревне нет ни школы, ни врача."
+    },
+    {
+     "id": "v6-b1-b2-029",
+     "de": "Weder mein Vater noch mein Bruder kann schwimmen.",
+     "ru": "Ни мой отец, ни мой брат не умеют плавать."
+    },
+    {
+     "id": "v6-b1-b2-030",
+     "de": "Der Film war weder lustig noch spannend.",
+     "ru": "Фильм не был ни смешным, ни увлекательным."
     }
    ]
   },
   "zwar ... aber": {
    "connectorOptions": [
-    "entweder ... oder",
-    "nicht nur ... sondern auch",
-    "sowohl ... als auch",
     "weder ... noch",
+    "entweder ... oder",
+    "sowohl ... als auch",
+    "nicht nur ... sondern auch",
     "je ... desto",
+    "wenn ... dann",
+    "so ... wie",
     "je ... umso",
-    "sodass",
-    "indem",
-    "wohingegen",
-    "als"
+    "nicht ... sondern",
+    "mehr ... als"
    ],
    "extraWords": [
-    "je",
-    "desto",
-    "umso",
+    "sondern",
+    "weder",
+    "noch",
     "entweder",
     "oder",
-    "nicht",
-    "nur",
-    "sondern",
-    "auch",
-    "sowohl"
+    "sowohl",
+    "trotz",
+    "wegen",
+    "je",
+    "denn",
+    "weil",
+    "statt"
    ],
    "sentences": [
     {
@@ -322,33 +484,65 @@
      "id": "v3-b1-b2-06",
      "de": "Die Wohnung ist zwar teuer, aber sie liegt sehr zentral.",
      "ru": "Квартира хоть и дорогая, но находится в самом центре."
+    },
+    {
+     "id": "v6-b1-b2-031",
+     "de": "Er hat zwar einen Führerschein, aber er fährt nie.",
+     "ru": "У него хоть и есть права, но он никогда не водит."
+    },
+    {
+     "id": "v6-b1-b2-032",
+     "de": "Das Hotel liegt zwar zentral, aber es ist sehr ruhig.",
+     "ru": "Отель хоть и находится в центре, но там очень тихо."
+    },
+    {
+     "id": "v6-b1-b2-033",
+     "de": "Ich kenne ihn zwar, aber ich vertraue ihm nicht.",
+     "ru": "Я хоть и знаю его, но не доверяю ему."
+    },
+    {
+     "id": "v6-b1-b2-034",
+     "de": "Zwar ist der Plan gut, aber uns fehlt das Geld.",
+     "ru": "План хоть и хорош, но нам не хватает денег."
+    },
+    {
+     "id": "v6-b1-b2-035",
+     "de": "Die Schuhe sind zwar bequem, aber nicht wasserdicht.",
+     "ru": "Обувь хоть и удобная, но не водонепроницаемая."
+    },
+    {
+     "id": "v6-b1-b2-036",
+     "de": "Sie hat zwar gewonnen, aber richtig freuen kann sie sich nicht.",
+     "ru": "Она хоть и выиграла, но по-настоящему порадоваться не может."
     }
    ]
   },
   "je ... desto": {
    "connectorOptions": [
-    "einerseits ... andererseits",
-    "entweder ... oder",
-    "nicht nur ... sondern auch",
-    "sowohl ... als auch",
-    "weder ... noch",
+    "so ... wie",
+    "mehr ... als",
     "zwar ... aber",
-    "indem",
-    "wohingegen",
-    "als",
-    "weil"
+    "sowohl ... als auch",
+    "entweder ... oder",
+    "weder ... noch",
+    "wenn ... dann",
+    "einerseits ... andererseits",
+    "so ... dass",
+    "nicht nur ... sondern auch"
    ],
    "extraWords": [
-    "einerseits",
-    "andererseits",
-    "entweder",
-    "oder",
-    "nicht",
-    "nur",
-    "sondern",
-    "auch",
+    "als",
+    "wie",
+    "jeder",
+    "jetzt",
+    "weder",
     "sowohl",
-    "als"
+    "zwar",
+    "statt",
+    "jedoch",
+    "dass",
+    "dafür",
+    "zu"
    ],
    "sentences": [
     {
@@ -385,33 +579,65 @@
      "id": "v3-b1-b2-07",
      "de": "Je länger wir warteten, desto unruhiger wurden die Kinder.",
      "ru": "Чем дольше мы ждали, тем беспокойнее становились дети."
+    },
+    {
+     "id": "v6-b1-b2-037",
+     "de": "Je älter er wird, desto ruhiger ist er.",
+     "ru": "Чем старше он становится, тем он спокойнее."
+    },
+    {
+     "id": "v6-b1-b2-038",
+     "de": "Je mehr Leute helfen, desto schneller sind wir fertig.",
+     "ru": "Чем больше людей помогает, тем быстрее мы закончим."
+    },
+    {
+     "id": "v6-b1-b2-039",
+     "de": "Je später der Abend, desto lauter die Musik.",
+     "ru": "Чем позже вечер, тем громче музыка."
+    },
+    {
+     "id": "v6-b1-b2-040",
+     "de": "Je dunkler es wurde, desto langsamer fuhren die Autos.",
+     "ru": "Чем темнее становилось, тем медленнее ехали машины."
+    },
+    {
+     "id": "v6-b1-b2-041",
+     "de": "Je besser du dich vorbereitest, desto ruhiger gehst du in die Prüfung.",
+     "ru": "Чем лучше ты подготовишься, тем спокойнее пойдёшь на экзамен."
+    },
+    {
+     "id": "v6-b1-b2-042",
+     "de": "Je größer die Stadt, desto teurer die Wohnungen.",
+     "ru": "Чем больше город, тем дороже квартиры."
     }
    ]
   },
   "je ... umso": {
    "connectorOptions": [
-    "einerseits ... andererseits",
-    "entweder ... oder",
-    "nicht nur ... sondern auch",
-    "sowohl ... als auch",
-    "weder ... noch",
+    "so ... wie",
+    "mehr ... als",
     "zwar ... aber",
-    "wohingegen",
-    "als",
-    "weil",
-    "damit"
+    "weder ... noch",
+    "entweder ... oder",
+    "sowohl ... als auch",
+    "wenn ... dann",
+    "nicht ... sondern",
+    "einerseits ... andererseits",
+    "nicht nur ... sondern auch"
    ],
    "extraWords": [
-    "einerseits",
-    "andererseits",
-    "entweder",
-    "oder",
-    "nicht",
-    "nur",
-    "sondern",
-    "auch",
+    "als",
+    "wie",
+    "umsonst",
+    "jeder",
     "sowohl",
-    "als"
+    "zwar",
+    "noch",
+    "sodass",
+    "jedoch",
+    "um",
+    "dadurch",
+    "ob"
    ],
    "sentences": [
     {
@@ -448,33 +674,62 @@
      "id": "v3-b1-b2-08",
      "de": "Je früher du buchst, umso günstiger ist das Ticket.",
      "ru": "Чем раньше ты бронируешь, тем дешевле билет."
+    },
+    {
+     "id": "v6-b1-b2-043",
+     "de": "Je näher der Termin rückt, umso nervöser werde ich.",
+     "ru": "Чем ближе дата, тем больше я нервничаю."
+    },
+    {
+     "id": "v6-b1-b2-044",
+     "de": "Je einfacher ein Rezept ist, umso lieber koche ich es.",
+     "ru": "Чем проще рецепт, тем охотнее я по нему готовлю."
+    },
+    {
+     "id": "v6-b1-b2-045",
+     "de": "Je länger man wartet, umso schwieriger wird die Entscheidung.",
+     "ru": "Чем дольше ждёшь, тем труднее становится решение."
+    },
+    {
+     "id": "v6-b1-b2-046",
+     "de": "Je weniger du sagst, umso mehr fragen die anderen.",
+     "ru": "Чем меньше ты говоришь, тем больше спрашивают другие."
+    },
+    {
+     "id": "v6-b1-b2-047",
+     "de": "Je wärmer der Sommer ist, umso süßer werden die Trauben.",
+     "ru": "Чем теплее лето, тем слаще становится виноград."
     }
    ]
   },
   "als": {
    "connectorOptions": [
     "wie",
-    "da",
-    "weil",
-    "wohingegen",
-    "damit",
-    "obwohl",
     "wenn",
-    "während",
-    "sodass",
-    "indem"
+    "wann",
+    "ob",
+    "bevor",
+    "seit",
+    "dass",
+    "denn",
+    "obwohl",
+    "damit",
+    "bis",
+    "gleichwie"
    ],
    "extraWords": [
     "wie",
-    "da",
+    "wenn",
+    "wann",
     "ob",
-    "denn",
-    "weil",
     "dass",
+    "vor",
+    "bevor",
+    "seit",
     "bis",
-    "wohingegen",
-    "statt",
-    "damit"
+    "von",
+    "damit",
+    "zu"
    ],
    "sentences": [
     {
@@ -501,33 +756,67 @@
      "id": "v3-b1-b2-09",
      "de": "Zu Fuß bist du schneller dort als mit dem Auto.",
      "ru": "Пешком ты доберёшься туда быстрее, чем на машине."
+    },
+    {
+     "id": "v6-b1-b2-048",
+     "de": "Es dauerte länger, als wir gedacht hatten.",
+     "ru": "Это длилось дольше, чем мы думали."
+    },
+    {
+     "id": "v6-b1-b2-049",
+     "de": "Sie reagierte ganz anders als erwartet.",
+     "ru": "Она отреагировала совсем иначе, чем ожидалось."
+    },
+    {
+     "id": "v6-b1-b2-050",
+     "de": "Dieses Jahr kamen mehr Besucher als im letzten.",
+     "ru": "В этом году пришло больше посетителей, чем в прошлом."
+    },
+    {
+     "id": "v6-b1-b2-051",
+     "de": "Als das Telefon klingelte, erschrak ich.",
+     "ru": "Когда зазвонил телефон, я испугался."
+    },
+    {
+     "id": "v6-b1-b2-052",
+     "de": "Er lebte in Spanien, als die Mauer fiel.",
+     "ru": "Он жил в Испании, когда пала Берлинская стена."
+    },
+    {
+     "id": "v6-b1-b2-053",
+     "de": "Als wir ankamen, hatte das Konzert schon begonnen.",
+     "ru": "Когда мы приехали, концерт уже начался."
     }
    ]
   },
   "wie": {
    "connectorOptions": [
-    "da",
-    "weil",
     "als",
-    "wohingegen",
-    "damit",
-    "obwohl",
+    "ob",
+    "dass",
     "wenn",
-    "während",
-    "sodass",
-    "indem"
+    "denn",
+    "wann",
+    "damit",
+    "so",
+    "bis",
+    "sowie",
+    "weil",
+    "obwohl"
    ],
    "extraWords": [
-    "da",
-    "ob",
-    "denn",
-    "weil",
     "als",
+    "ob",
     "dass",
-    "bis",
-    "wohingegen",
-    "sobald",
-    "statt"
+    "wenn",
+    "wann",
+    "damit",
+    "denn",
+    "desto",
+    "statt",
+    "ohne",
+    "was",
+    "gegen"
    ],
    "sentences": [
     {
@@ -554,33 +843,67 @@
      "id": "v3-b1-b2-10",
      "de": "Der neue Drucker ist so leise wie ein Kühlschrank.",
      "ru": "Новый принтер такой же тихий, как холодильник."
+    },
+    {
+     "id": "v6-b1-b2-054",
+     "de": "Der zweite Teil ist genauso spannend wie der erste.",
+     "ru": "Вторая часть такая же увлекательная, как первая."
+    },
+    {
+     "id": "v6-b1-b2-055",
+     "de": "Sie ist so groß wie ihre Mutter.",
+     "ru": "Она такая же высокая, как её мать."
+    },
+    {
+     "id": "v6-b1-b2-056",
+     "de": "Wir haben alles so gemacht, wie es im Plan steht.",
+     "ru": "Мы сделали всё так, как написано в плане."
+    },
+    {
+     "id": "v6-b1-b2-057",
+     "de": "Heute ist es nicht so kalt wie gestern.",
+     "ru": "Сегодня не так холодно, как вчера."
+    },
+    {
+     "id": "v6-b1-b2-058",
+     "de": "Ich hörte, wie jemand die Treppe hinaufging.",
+     "ru": "Я слышал, как кто-то поднимался по лестнице."
+    },
+    {
+     "id": "v6-b1-b2-059",
+     "de": "Die Kinder sahen zu, wie der Schnee schmolz.",
+     "ru": "Дети смотрели, как тает снег."
     }
    ]
   },
   "gleichwie": {
    "connectorOptions": [
-    "da",
-    "weil",
     "als",
-    "wohingegen",
-    "damit",
+    "statt",
     "obwohl",
-    "wenn",
-    "während",
-    "sodass",
-    "indem"
+    "zugleich",
+    "trotz",
+    "sobald",
+    "außer",
+    "damit",
+    "weder",
+    "ohne",
+    "sowie",
+    "gegenüber"
    ],
    "extraWords": [
-    "da",
-    "ob",
-    "denn",
-    "weil",
     "als",
-    "dass",
-    "bis",
-    "wohingegen",
+    "statt",
+    "trotz",
+    "ohne",
+    "obwohl",
+    "zugleich",
+    "gegen",
+    "außer",
+    "wegen",
     "sobald",
-    "statt"
+    "gegenüber",
+    "desto"
    ],
    "sentences": [
     {
@@ -607,33 +930,52 @@
      "id": "v3-b1-b2-11",
      "de": "Das Kind lachte gleichwie sein Vater.",
      "ru": "Ребёнок смеялся точно так же, как его отец."
+    },
+    {
+     "id": "v6-b1-b2-060",
+     "de": "Gleichwie ein Schatten folgte ihm der Hund.",
+     "ru": "Подобно тени, собака следовала за ним."
+    },
+    {
+     "id": "v6-b1-b2-061",
+     "de": "Gleichwie ihre Mutter liebte sie die Malerei.",
+     "ru": "Так же как и её мать, она любила живопись."
+    },
+    {
+     "id": "v6-b1-b2-062",
+     "de": "Gleichwie ein Schiff im Sturm schwankte der alte Turm.",
+     "ru": "Подобно кораблю в бурю, качалась старая башня."
     }
    ]
   },
   "weil": {
    "connectorOptions": [
     "deshalb",
-    "wohingegen",
-    "als",
-    "damit",
+    "denn",
     "obwohl",
+    "damit",
+    "dass",
     "wenn",
-    "während",
     "sodass",
+    "trotzdem",
     "indem",
-    "beziehungsweise"
+    "ob",
+    "bis",
+    "darum"
    ],
    "extraWords": [
-    "denn",
-    "deshalb",
-    "bis",
-    "wohingegen",
-    "sobald",
-    "als",
-    "statt",
-    "damit",
+    "wegen",
+    "aufgrund",
     "obwohl",
-    "wenn"
+    "durch",
+    "dass",
+    "trotz",
+    "warum",
+    "indem",
+    "für",
+    "ob",
+    "bevor",
+    "ohne"
    ],
    "sentences": [
     {
@@ -665,33 +1007,67 @@
      "id": "v3-b1-b2-12",
      "de": "Das Konzert wurde verlegt, weil die Halle zu klein war.",
      "ru": "Концерт перенесли, потому что зал был слишком маленьким."
+    },
+    {
+     "id": "v6-b1-b2-063",
+     "de": "Die Straße ist gesperrt, weil ein Baum umgestürzt ist.",
+     "ru": "Дорога перекрыта, потому что упало дерево."
+    },
+    {
+     "id": "v6-b1-b2-064",
+     "de": "Weil sie sich gut vorbereitet hatte, bekam sie die Stelle.",
+     "ru": "Она получила эту должность, потому что хорошо подготовилась."
+    },
+    {
+     "id": "v6-b1-b2-065",
+     "de": "Er hat gekündigt, weil er sich selbstständig machen will.",
+     "ru": "Он уволился, потому что хочет открыть своё дело."
+    },
+    {
+     "id": "v6-b1-b2-066",
+     "de": "Sie ziehen aufs Land, weil die Mieten dort niedriger sind.",
+     "ru": "Они переезжают в деревню, потому что там ниже аренда."
+    },
+    {
+     "id": "v6-b1-b2-067",
+     "de": "Ich konnte nicht schlafen, weil nebenan gefeiert wurde.",
+     "ru": "Я не мог спать, потому что по соседству праздновали."
+    },
+    {
+     "id": "v6-b1-b2-068",
+     "de": "Weil der Akku schwach war, schaltete sich das Tablet aus.",
+     "ru": "Планшет выключился, потому что батарея была слабой."
     }
    ]
   },
   "da": {
    "connectorOptions": [
-    "deshalb",
-    "wohingegen",
-    "als",
-    "damit",
+    "denn",
+    "deswegen",
     "obwohl",
-    "wenn",
-    "während",
+    "damit",
+    "dass",
+    "dann",
     "sodass",
+    "trotzdem",
+    "falls",
+    "bevor",
     "indem",
-    "beziehungsweise"
+    "ob"
    ],
    "extraWords": [
-    "denn",
-    "deshalb",
-    "wohingegen",
-    "sobald",
+    "wegen",
+    "dank",
+    "dass",
     "als",
-    "statt",
-    "damit",
     "obwohl",
-    "wenn",
-    "während"
+    "dort",
+    "dabei",
+    "trotz",
+    "bevor",
+    "falls",
+    "warum",
+    "ob"
    ],
    "sentences": [
     {
@@ -718,33 +1094,62 @@
      "id": "v3-b1-b2-13",
      "de": "Da die Heizung ausgefallen ist, tragen alle im Büro eine Jacke.",
      "ru": "Так как отопление сломалось, все в офисе сидят в куртках."
+    },
+    {
+     "id": "v6-b1-b2-069",
+     "de": "Da niemand widersprach, wurde der Vorschlag angenommen.",
+     "ru": "Поскольку никто не возразил, предложение приняли."
+    },
+    {
+     "id": "v6-b1-b2-070",
+     "de": "Wir mussten umdrehen, da der Pass verschneit war.",
+     "ru": "Нам пришлось повернуть назад, поскольку перевал занесло снегом."
+    },
+    {
+     "id": "v6-b1-b2-071",
+     "de": "Da sie fließend Polnisch spricht, betreut sie die Kunden in Warschau.",
+     "ru": "Поскольку она свободно говорит по-польски, она ведёт клиентов в Варшаве."
+    },
+    {
+     "id": "v6-b1-b2-072",
+     "de": "Da die Frist morgen endet, schicke ich den Antrag heute ab.",
+     "ru": "Поскольку срок истекает завтра, я отправлю заявление сегодня."
+    },
+    {
+     "id": "v6-b1-b2-073",
+     "de": "Das Spiel wurde abgesagt, da der Rasen unter Wasser stand.",
+     "ru": "Матч отменили, поскольку поле было под водой."
     }
    ]
   },
   "zumal": {
    "connectorOptions": [
-    "als",
-    "damit",
     "obwohl",
-    "wenn",
-    "während",
+    "denn",
+    "damit",
+    "deshalb",
+    "falls",
     "sodass",
-    "indem",
-    "wohingegen",
-    "beziehungsweise",
-    "außerdem"
+    "außerdem",
+    "trotzdem",
+    "bevor",
+    "dass",
+    "bis",
+    "sonst"
    ],
    "extraWords": [
-    "sobald",
-    "als",
-    "statt",
-    "damit",
+    "einmal",
+    "zuerst",
+    "trotz",
+    "wegen",
     "obwohl",
-    "wenn",
-    "während",
-    "sodass",
-    "indem",
-    "bevor"
+    "für",
+    "dass",
+    "falls",
+    "bis",
+    "ohne",
+    "bevor",
+    "niemals"
    ],
    "sentences": [
     {
@@ -771,33 +1176,62 @@
      "id": "v3-b1-b2-14",
      "de": "Nimm lieber den Zug, zumal die Autobahn gesperrt ist.",
      "ru": "Лучше поезжай на поезде, тем более что автобан перекрыт."
+    },
+    {
+     "id": "v6-b1-b2-074",
+     "de": "Ich nehme die Stelle gern an, zumal sie gut bezahlt ist.",
+     "ru": "Я охотно соглашусь на эту должность, тем более что она хорошо оплачивается."
+    },
+    {
+     "id": "v6-b1-b2-075",
+     "de": "Wir sollten bald buchen, zumal nur noch wenige Zimmer frei sind.",
+     "ru": "Нам стоит скоро бронировать, тем более что осталось всего несколько номеров."
+    },
+    {
+     "id": "v6-b1-b2-076",
+     "de": "Er blieb lieber zu Hause, zumal er sich nicht wohlfühlte.",
+     "ru": "Он предпочёл остаться дома, тем более что плохо себя чувствовал."
+    },
+    {
+     "id": "v6-b1-b2-077",
+     "de": "Den Umweg sparen wir uns, zumal es schon dunkel wird.",
+     "ru": "Обойдёмся без крюка, тем более что уже темнеет."
+    },
+    {
+     "id": "v6-b1-b2-078",
+     "de": "Das Geschenk passt perfekt, zumal sie so gern liest.",
+     "ru": "Подарок идеально подходит, тем более что она так любит читать."
     }
    ]
   },
   "damit": {
    "connectorOptions": [
-    "weil",
-    "deshalb",
-    "als",
+    "dass",
+    "um",
+    "dafür",
     "obwohl",
+    "weil",
+    "ob",
+    "dadurch",
     "wenn",
-    "während",
     "indem",
-    "wohingegen",
-    "beziehungsweise",
-    "sonst"
+    "deshalb",
+    "bevor",
+    "dabei"
    ],
    "extraWords": [
-    "weil",
-    "deshalb",
-    "als",
-    "statt",
+    "um",
+    "für",
     "obwohl",
-    "wenn",
-    "während",
-    "indem",
+    "ob",
+    "dabei",
+    "mit",
     "bevor",
-    "nachdem"
+    "trotz",
+    "ohne",
+    "wegen",
+    "gegen",
+    "wenn"
    ],
    "sentences": [
     {
@@ -824,33 +1258,67 @@
      "id": "v3-b1-b2-15",
      "de": "Sie spricht leise, damit das Baby nicht aufwacht.",
      "ru": "Она говорит тихо, чтобы малыш не проснулся."
+    },
+    {
+     "id": "v6-b1-b2-079",
+     "de": "Wir drehen die Heizung herunter, damit die Kosten sinken.",
+     "ru": "Мы убавляем отопление, чтобы снизились расходы."
+    },
+    {
+     "id": "v6-b1-b2-080",
+     "de": "Die Lehrerin wiederholt den Satz, damit ihn alle mitschreiben können.",
+     "ru": "Учительница повторяет предложение, чтобы все могли его записать."
+    },
+    {
+     "id": "v6-b1-b2-081",
+     "de": "Damit nichts verloren geht, speichere ich die Fotos doppelt.",
+     "ru": "Чтобы ничего не потерялось, я сохраняю фотографии дважды."
+    },
+    {
+     "id": "v6-b1-b2-082",
+     "de": "Der Arzt gab ihr eine Spritze, damit die Schmerzen nachlassen.",
+     "ru": "Врач сделал ей укол, чтобы боль ослабла."
+    },
+    {
+     "id": "v6-b1-b2-083",
+     "de": "Sie stellte das Handy aus, damit niemand sie stört.",
+     "ru": "Она выключила телефон, чтобы никто ей не мешал."
+    },
+    {
+     "id": "v6-b1-b2-084",
+     "de": "Damit der Teig aufgeht, muss er eine Stunde ruhen.",
+     "ru": "Чтобы тесто поднялось, оно должно постоять час."
     }
    ]
   },
   "sodass": {
    "connectorOptions": [
-    "deshalb",
+    "dass",
     "weil",
     "obwohl",
-    "wenn",
-    "während",
+    "deshalb",
+    "denn",
+    "bevor",
     "indem",
-    "wohingegen",
-    "als",
-    "beziehungsweise",
-    "danach"
+    "folglich",
+    "falls",
+    "wenn",
+    "trotzdem",
+    "ob"
    ],
    "extraWords": [
-    "deshalb",
-    "weil",
-    "statt",
     "obwohl",
-    "wenn",
-    "während",
-    "indem",
+    "ob",
     "bevor",
-    "nachdem",
-    "ob"
+    "falls",
+    "wegen",
+    "trotz",
+    "um",
+    "trotzdem",
+    "indem",
+    "ohne",
+    "wenn",
+    "bis"
    ],
    "sentences": [
     {
@@ -882,33 +1350,62 @@
      "id": "v3-b1-b2-16",
      "de": "Der Nebel war dicht, sodass die Fähre nicht fahren konnte.",
      "ru": "Туман был густой, так что паром не мог идти."
+    },
+    {
+     "id": "v6-b1-b2-085",
+     "de": "Der Fluss trat über die Ufer, sodass viele Keller voll Wasser liefen.",
+     "ru": "Река вышла из берегов, так что многие подвалы затопило."
+    },
+    {
+     "id": "v6-b1-b2-086",
+     "de": "Er hatte sich den Fuß gebrochen, sodass er wochenlang nicht arbeiten konnte.",
+     "ru": "Он сломал ногу, так что неделями не мог работать."
+    },
+    {
+     "id": "v6-b1-b2-087",
+     "de": "Die Nachfrage war groß, sodass alle Karten schnell weg waren.",
+     "ru": "Спрос был большой, так что все билеты быстро разошлись."
+    },
+    {
+     "id": "v6-b1-b2-088",
+     "de": "Das Programm stürzte ab, sodass ich von vorn anfangen musste.",
+     "ru": "Программа зависла, так что мне пришлось начать сначала."
+    },
+    {
+     "id": "v6-b1-b2-089",
+     "de": "Sie hatte alles gut erklärt, sodass niemand mehr Fragen hatte.",
+     "ru": "Она всё хорошо объяснила, так что ни у кого не осталось вопросов."
     }
    ]
   },
   "wenn": {
    "connectorOptions": [
     "als",
-    "weil",
-    "damit",
-    "obwohl",
-    "während",
-    "sodass",
-    "indem",
-    "wohingegen",
-    "beziehungsweise",
-    "davor"
-   ],
-   "extraWords": [
-    "als",
+    "wann",
     "ob",
     "weil",
-    "damit",
+    "dass",
+    "dann",
     "obwohl",
-    "während",
-    "sodass",
-    "indem",
+    "damit",
+    "denn",
     "bevor",
-    "nachdem"
+    "bis",
+    "deshalb"
+   ],
+   "extraWords": [
+    "wann",
+    "ob",
+    "obwohl",
+    "dass",
+    "damit",
+    "bis",
+    "bevor",
+    "trotz",
+    "ohne",
+    "bei",
+    "wegen",
+    "indem"
    ],
    "sentences": [
     {
@@ -935,33 +1432,67 @@
      "id": "v3-b1-b2-17",
      "de": "Wenn du Fragen hast, kannst du mir jederzeit schreiben.",
      "ru": "Если у тебя есть вопросы, ты можешь написать мне в любое время."
+    },
+    {
+     "id": "v6-b1-b2-090",
+     "de": "Wenn der Alarm losgeht, verlassen wir das Gebäude.",
+     "ru": "Если сработает сигнализация, мы покидаем здание."
+    },
+    {
+     "id": "v6-b1-b2-091",
+     "de": "Das Gerät hält lange, wenn man es richtig pflegt.",
+     "ru": "Прибор служит долго, если за ним правильно ухаживать."
+    },
+    {
+     "id": "v6-b1-b2-092",
+     "de": "Wenn ich mehr Zeit hätte, würde ich Gitarre lernen.",
+     "ru": "Если бы у меня было больше времени, я бы учился играть на гитаре."
+    },
+    {
+     "id": "v6-b1-b2-093",
+     "de": "Immer wenn wir die Großeltern besuchten, gab es Apfelkuchen.",
+     "ru": "Каждый раз, когда мы навещали бабушку с дедушкой, был яблочный пирог."
+    },
+    {
+     "id": "v6-b1-b2-094",
+     "de": "Wenn das Angebot stimmt, unterschreiben wir noch heute.",
+     "ru": "Если предложение нас устроит, мы подпишем ещё сегодня."
+    },
+    {
+     "id": "v6-b1-b2-095",
+     "de": "Sag mir Bescheid, wenn du etwas brauchst.",
+     "ru": "Скажи мне, если тебе что-то понадобится."
     }
    ]
   },
   "falls": {
    "connectorOptions": [
-    "damit",
+    "ob",
+    "dass",
     "obwohl",
-    "während",
-    "sodass",
-    "indem",
-    "wohingegen",
-    "als",
+    "damit",
     "weil",
-    "beziehungsweise",
-    "währenddessen"
+    "dann",
+    "sonst",
+    "bevor",
+    "als",
+    "denn",
+    "indem",
+    "deshalb"
    ],
    "extraWords": [
     "ob",
-    "damit",
-    "obwohl",
-    "während",
-    "sodass",
-    "indem",
-    "bevor",
-    "nachdem",
+    "bei",
     "dass",
-    "bis"
+    "obwohl",
+    "damit",
+    "bevor",
+    "wegen",
+    "wann",
+    "trotz",
+    "ohne",
+    "gegen",
+    "indem"
    ],
    "sentences": [
     {
@@ -988,33 +1519,62 @@
      "id": "v3-b1-b2-18",
      "de": "Falls der Schlüssel fehlt, klingle bitte bei den Nachbarn.",
      "ru": "Если ключа не будет, позвони, пожалуйста, в дверь к соседям."
+    },
+    {
+     "id": "v6-b1-b2-096",
+     "de": "Falls es Probleme gibt, erreichen Sie mich unter dieser Nummer.",
+     "ru": "В случае проблем вы можете связаться со мной по этому номеру."
+    },
+    {
+     "id": "v6-b1-b2-097",
+     "de": "Nimm Bargeld mit, falls die Karte nicht funktioniert.",
+     "ru": "Возьми наличные на случай, если карта не сработает."
+    },
+    {
+     "id": "v6-b1-b2-098",
+     "de": "Falls du Lisa triffst, grüß sie von mir.",
+     "ru": "Если вдруг встретишь Лизу, передай ей привет от меня."
+    },
+    {
+     "id": "v6-b1-b2-099",
+     "de": "Wir haben Decken dabei, falls es am Abend kühl wird.",
+     "ru": "У нас с собой одеяла на случай, если вечером станет прохладно."
+    },
+    {
+     "id": "v6-b1-b2-100",
+     "de": "Falls der Flug ausfällt, bekommen wir das Geld zurück.",
+     "ru": "Если вдруг рейс отменят, нам вернут деньги."
     }
    ]
   },
   "sofern": {
    "connectorOptions": [
     "obwohl",
-    "während",
-    "sodass",
-    "indem",
-    "wohingegen",
-    "als",
-    "weil",
+    "ob",
     "damit",
-    "beziehungsweise",
-    "jedoch"
+    "dass",
+    "weil",
+    "sonst",
+    "bevor",
+    "indem",
+    "ferner",
+    "trotzdem",
+    "denn",
+    "bis"
    ],
    "extraWords": [
-    "obwohl",
-    "während",
-    "sodass",
-    "indem",
-    "bevor",
-    "nachdem",
+    "insgesamt",
     "ob",
     "dass",
-    "bis",
-    "wohingegen"
+    "damit",
+    "obwohl",
+    "fern",
+    "bevor",
+    "wegen",
+    "trotz",
+    "ohne",
+    "bei",
+    "indem"
    ],
    "sentences": [
     {
@@ -1041,33 +1601,62 @@
      "id": "v3-b1-b2-19",
      "de": "Sofern das Wetter mitspielt, grillen wir am Samstag.",
      "ru": "Если погода не подведёт, в субботу мы жарим мясо на гриле."
+    },
+    {
+     "id": "v6-b1-b2-101",
+     "de": "Man darf hier parken, sofern man einen Ausweis hat.",
+     "ru": "Здесь можно парковаться при условии, что есть пропуск."
+    },
+    {
+     "id": "v6-b1-b2-102",
+     "de": "Sofern nichts dazwischenkommt, liefern wir am Donnerstag.",
+     "ru": "При условии, что ничто не помешает, мы доставим в четверг."
+    },
+    {
+     "id": "v6-b1-b2-103",
+     "de": "Die Reise lohnt sich, sofern man genug Zeit mitbringt.",
+     "ru": "Поездка стоит того при условии, что есть достаточно времени."
+    },
+    {
+     "id": "v6-b1-b2-104",
+     "de": "Sofern der Arzt es erlaubt, darf ich bald wieder trainieren.",
+     "ru": "При условии, что врач разрешит, я скоро снова смогу тренироваться."
+    },
+    {
+     "id": "v6-b1-b2-105",
+     "de": "Hunde sind willkommen, sofern sie an der Leine bleiben.",
+     "ru": "С собаками можно при условии, что они на поводке."
     }
    ]
   },
   "insofern": {
    "connectorOptions": [
-    "während",
-    "sodass",
-    "indem",
-    "wohingegen",
-    "als",
-    "weil",
-    "damit",
     "obwohl",
-    "beziehungsweise",
-    "dafür"
+    "dass",
+    "damit",
+    "ob",
+    "trotzdem",
+    "bevor",
+    "ferner",
+    "sonst",
+    "indem",
+    "deshalb",
+    "denn",
+    "bis"
    ],
    "extraWords": [
-    "während",
-    "sodass",
-    "indem",
-    "bevor",
-    "nachdem",
-    "ob",
+    "obwohl",
     "dass",
-    "bis",
-    "wohingegen",
-    "als"
+    "ob",
+    "damit",
+    "inmitten",
+    "wegen",
+    "trotz",
+    "ohne",
+    "bevor",
+    "ferner",
+    "indem",
+    "innerhalb"
    ],
    "sentences": [
     {
@@ -1094,33 +1683,57 @@
      "id": "v3-b1-b2-20",
      "de": "Der Vorschlag ist gut, insofern als er allen Zeit spart.",
      "ru": "Предложение хорошее в том отношении, что оно всем экономит время."
+    },
+    {
+     "id": "v6-b1-b2-106",
+     "de": "Der Film ist insofern interessant, als er auf Tatsachen beruht.",
+     "ru": "Фильм интересен в том отношении, что он основан на фактах."
+    },
+    {
+     "id": "v6-b1-b2-107",
+     "de": "Die Lage ist insofern schwierig, als uns die Zeit fehlt.",
+     "ru": "Положение сложное в том отношении, что нам не хватает времени."
+    },
+    {
+     "id": "v6-b1-b2-108",
+     "de": "Er hatte insofern Glück, als niemand den Fehler bemerkte.",
+     "ru": "Ему повезло в том отношении, что никто не заметил ошибку."
+    },
+    {
+     "id": "v6-b1-b2-109",
+     "de": "Die Reform ist insofern gerecht, als sie alle gleich behandelt.",
+     "ru": "Реформа справедлива в том отношении, что она относится ко всем одинаково."
     }
    ]
   },
   "insoweit": {
    "connectorOptions": [
-    "während",
-    "sodass",
-    "indem",
-    "wohingegen",
-    "als",
-    "weil",
-    "damit",
     "obwohl",
-    "beziehungsweise",
-    "ansonsten"
+    "dass",
+    "damit",
+    "ob",
+    "trotzdem",
+    "bevor",
+    "indem",
+    "wohin",
+    "denn",
+    "bis",
+    "deshalb",
+    "ferner"
    ],
    "extraWords": [
-    "während",
-    "sodass",
-    "indem",
-    "bevor",
-    "nachdem",
-    "ob",
+    "weit",
+    "obwohl",
     "dass",
-    "bis",
-    "wohingegen",
-    "als"
+    "ob",
+    "damit",
+    "wegen",
+    "trotz",
+    "ohne",
+    "außerhalb",
+    "bevor",
+    "inzwischen",
+    "indem"
    ],
    "sentences": [
     {
@@ -1147,33 +1760,57 @@
      "id": "v3-b1-b2-21",
      "de": "Wir übernehmen die Kosten, insoweit sie vereinbart waren.",
      "ru": "Мы берём на себя расходы в той мере, в какой они были согласованы."
+    },
+    {
+     "id": "v6-b1-b2-110",
+     "de": "Der Bericht ist hilfreich, insoweit er neue Zahlen enthält.",
+     "ru": "Отчёт полезен в той мере, в какой он содержит новые данные."
+    },
+    {
+     "id": "v6-b1-b2-111",
+     "de": "Die Regel gilt, insoweit der Vertrag nichts anderes bestimmt.",
+     "ru": "Правило действует в той мере, в какой договор не предусматривает иного."
+    },
+    {
+     "id": "v6-b1-b2-112",
+     "de": "Ich unterstütze den Plan, insoweit er realistisch bleibt.",
+     "ru": "Я поддерживаю план в той мере, в какой он остаётся реалистичным."
+    },
+    {
+     "id": "v6-b1-b2-113",
+     "de": "Die Daten werden gespeichert, insoweit das Gesetz es verlangt.",
+     "ru": "Данные сохраняются в той мере, в какой этого требует закон."
     }
    ]
   },
   "so": {
    "connectorOptions": [
-    "sodass",
-    "indem",
-    "wohingegen",
-    "als",
-    "weil",
-    "damit",
+    "dass",
+    "ob",
     "obwohl",
-    "während",
-    "beziehungsweise",
-    "also"
+    "damit",
+    "als",
+    "wie",
+    "denn",
+    "dann",
+    "bevor",
+    "bis",
+    "also",
+    "sonst"
    ],
    "extraWords": [
-    "sodass",
-    "indem",
-    "bevor",
-    "nachdem",
+    "wie",
+    "als",
     "ob",
     "dass",
+    "damit",
+    "obwohl",
+    "bevor",
+    "zu",
     "bis",
-    "wohingegen",
-    "als",
-    "statt"
+    "trotz",
+    "ohne",
+    "wegen"
    ],
    "sentences": [
     {
@@ -1200,33 +1837,52 @@
      "id": "v3-b1-b2-22",
      "de": "So es die Zeit erlaubt, besuchen wir noch das Schloss.",
      "ru": "Если позволит время, мы ещё посетим замок."
+    },
+    {
+     "id": "v6-b1-b2-114",
+     "de": "So das Wetter hält, feiern wir im Garten.",
+     "ru": "Если погода не испортится, мы будем праздновать в саду."
+    },
+    {
+     "id": "v6-b1-b2-115",
+     "de": "So nichts dazwischenkommt, reisen wir im Mai.",
+     "ru": "Если ничто не помешает, мы поедем в мае."
+    },
+    {
+     "id": "v6-b1-b2-116",
+     "de": "Wir helfen gern, so man uns darum bittet.",
+     "ru": "Мы охотно поможем, если нас об этом попросят."
     }
    ]
   },
   "seit": {
    "connectorOptions": [
-    "indem",
-    "wohingegen",
-    "als",
-    "weil",
-    "damit",
-    "obwohl",
+    "bis",
+    "bevor",
     "wenn",
+    "als",
+    "trotzdem",
     "während",
-    "sodass",
-    "beziehungsweise"
+    "dass",
+    "danach",
+    "obwohl",
+    "damit",
+    "ob",
+    "sobald"
    ],
    "extraWords": [
-    "nachdem",
-    "indem",
+    "vor",
+    "ab",
+    "bis",
+    "von",
     "bevor",
+    "während",
+    "obwohl",
+    "damit",
     "ob",
     "dass",
-    "bis",
-    "wohingegen",
-    "sobald",
-    "als",
-    "statt"
+    "wann",
+    "um"
    ],
    "sentences": [
     {
@@ -1253,33 +1909,62 @@
      "id": "v3-b1-b2-23",
      "de": "Seit wir einen Hund haben, gehen wir mehr spazieren.",
      "ru": "С тех пор как у нас есть собака, мы больше гуляем."
+    },
+    {
+     "id": "v6-b1-b2-117",
+     "de": "Seit er nicht mehr raucht, hat er mehr Energie.",
+     "ru": "С тех пор как он не курит, у него больше энергии."
+    },
+    {
+     "id": "v6-b1-b2-118",
+     "de": "Wir sehen uns seltener, seit sie in Hamburg arbeitet.",
+     "ru": "Мы видимся реже, с тех пор как она работает в Гамбурге."
+    },
+    {
+     "id": "v6-b1-b2-119",
+     "de": "Seit die Tram fährt, brauche ich kein Auto mehr.",
+     "ru": "С тех пор как ходит трамвай, мне больше не нужна машина."
+    },
+    {
+     "id": "v6-b1-b2-120",
+     "de": "Es geht mir viel besser, seit ich genug schlafe.",
+     "ru": "Мне намного лучше, с тех пор как я сплю достаточно."
+    },
+    {
+     "id": "v6-b1-b2-121",
+     "de": "Seit das Café geöffnet hat, ist die Straße lebendiger.",
+     "ru": "С тех пор как открылось кафе, улица стала оживлённее."
     }
    ]
   },
   "seitdem": {
    "connectorOptions": [
-    "wohingegen",
-    "als",
-    "weil",
-    "damit",
-    "obwohl",
-    "wenn",
+    "bevor",
+    "bis",
+    "trotzdem",
     "während",
-    "sodass",
-    "indem",
-    "beziehungsweise"
+    "davor",
+    "obwohl",
+    "damit",
+    "außerdem",
+    "dass",
+    "sonst",
+    "ob",
+    "indem"
    ],
    "extraWords": [
-    "nachdem",
-    "bevor",
-    "ob",
-    "dass",
+    "vor",
     "bis",
-    "wohingegen",
-    "sobald",
-    "als",
-    "statt",
-    "weil"
+    "bevor",
+    "trotzdem",
+    "obwohl",
+    "außerdem",
+    "davor",
+    "während",
+    "damit",
+    "ob",
+    "trotz",
+    "wann"
    ],
    "sentences": [
     {
@@ -1314,8 +1999,8 @@
     },
     {
      "id": "konjunktionaladverbien-zeit-seitdem-3-task",
-     "de": "Maria hat einen neuen Job gefunden, seitdem hat sie mehr Zeit.",
-     "ru": "Мария нашла новую работу, с тех пор у неё больше времени."
+     "de": "Im Herbst bekamen wir einen Hund, seitdem gehen wir viel spazieren.",
+     "ru": "Осенью у нас появилась собака, с тех пор мы много гуляем."
     },
     {
      "id": "konjunktionaladverbien-zeit-seitdem-4-task",
@@ -1326,33 +2011,57 @@
      "id": "v3-b1-b2-24",
      "de": "Seitdem die Straße gesperrt ist, hört man die Vögel.",
      "ru": "С тех пор как улицу перекрыли, слышно птиц."
+    },
+    {
+     "id": "v6-b1-b2-122",
+     "de": "Seitdem er einen Garten hat, ist er ständig draußen.",
+     "ru": "С тех пор как у него есть сад, он постоянно на улице."
+    },
+    {
+     "id": "v6-b1-b2-123",
+     "de": "Seitdem wir umgezogen sind, schlafe ich viel besser.",
+     "ru": "С тех пор как мы переехали, я сплю намного лучше."
+    },
+    {
+     "id": "v6-b1-b2-124",
+     "de": "Sie hatte einen Unfall, seitdem fährt sie vorsichtiger.",
+     "ru": "Она попала в аварию, с тех пор она ездит осторожнее."
+    },
+    {
+     "id": "v6-b1-b2-125",
+     "de": "Im März haben wir uns gestritten, seitdem herrscht Funkstille.",
+     "ru": "В марте мы поссорились, с тех пор мы не общаемся."
     }
    ]
   },
   "solange": {
    "connectorOptions": [
-    "als",
-    "weil",
-    "damit",
+    "bis",
+    "seit",
+    "bevor",
+    "nachdem",
+    "dass",
     "obwohl",
-    "sodass",
-    "indem",
-    "beziehungsweise",
-    "außerdem",
-    "sonst",
-    "danach"
+    "damit",
+    "lange",
+    "ob",
+    "davor",
+    "als",
+    "sodass"
    ],
    "extraWords": [
-    "nachdem",
-    "ob",
-    "dass",
+    "lange",
     "bis",
-    "als",
-    "statt",
-    "weil",
-    "damit",
+    "seit",
+    "bevor",
+    "entlang",
+    "dass",
     "obwohl",
-    "sodass"
+    "damit",
+    "vor",
+    "trotz",
+    "wann",
+    "ob"
    ],
    "sentences": [
     {
@@ -1379,33 +2088,62 @@
      "id": "v3-b1-b2-25",
      "de": "Solange der Kuchen warm ist, schmeckt er am besten.",
      "ru": "Пока пирог тёплый, он вкуснее всего."
+    },
+    {
+     "id": "v6-b1-b2-126",
+     "de": "Solange du Fieber hast, bleibst du im Bett.",
+     "ru": "Пока у тебя температура, ты остаёшься в постели."
+    },
+    {
+     "id": "v6-b1-b2-127",
+     "de": "Wir können reden, solange die Kinder in der Schule sind.",
+     "ru": "Мы можем поговорить, пока дети в школе."
+    },
+    {
+     "id": "v6-b1-b2-128",
+     "de": "Solange ich lebe, vergesse ich diesen Tag nicht.",
+     "ru": "Пока я жив, я не забуду этот день."
+    },
+    {
+     "id": "v6-b1-b2-129",
+     "de": "Iss das Brot, solange es noch frisch ist.",
+     "ru": "Ешь хлеб, пока он ещё свежий."
+    },
+    {
+     "id": "v6-b1-b2-130",
+     "de": "Solange nichts entschieden ist, sage ich dazu nichts.",
+     "ru": "Пока ничего не решено, я ничего об этом не скажу."
     }
    ]
   },
   "sooft": {
    "connectorOptions": [
-    "wohingegen",
-    "als",
-    "weil",
-    "damit",
+    "bevor",
+    "bis",
     "obwohl",
-    "während",
+    "dass",
+    "damit",
+    "seit",
+    "ob",
+    "oft",
+    "währenddessen",
+    "als",
     "sodass",
-    "indem",
-    "beziehungsweise",
-    "sonst"
+    "denn"
    ],
    "extraWords": [
-    "ob",
-    "dass",
+    "oft",
+    "manchmal",
+    "selten",
+    "bevor",
     "bis",
-    "wohingegen",
-    "als",
-    "statt",
-    "weil",
-    "damit",
     "obwohl",
-    "während"
+    "dass",
+    "ob",
+    "damit",
+    "seit",
+    "trotz",
+    "wann"
    ],
    "sentences": [
     {
@@ -1432,33 +2170,57 @@
      "id": "v3-b1-b2-26",
      "de": "Sooft das Telefon klingelt, bellt der Hund.",
      "ru": "Каждый раз, когда звонит телефон, собака лает."
+    },
+    {
+     "id": "v6-b1-b2-131",
+     "de": "Du kannst uns besuchen, sooft du willst.",
+     "ru": "Ты можешь навещать нас так часто, как захочешь."
+    },
+    {
+     "id": "v6-b1-b2-132",
+     "de": "Sooft ich das Lied höre, denke ich an den Sommer.",
+     "ru": "Каждый раз, когда я слышу эту песню, я думаю о лете."
+    },
+    {
+     "id": "v6-b1-b2-133",
+     "de": "Sooft er verliert, fordert er eine Revanche.",
+     "ru": "Каждый раз, когда он проигрывает, он требует реванша."
+    },
+    {
+     "id": "v6-b1-b2-134",
+     "de": "Sie half den Nachbarn, sooft sie konnte.",
+     "ru": "Она помогала соседям так часто, как могла."
     }
    ]
   },
   "während": {
    "connectorOptions": [
+    "bevor",
+    "nachdem",
+    "bis",
     "währenddessen",
-    "als",
-    "weil",
+    "seit",
+    "seitdem",
     "damit",
     "obwohl",
-    "wenn",
-    "sodass",
-    "indem",
-    "beziehungsweise",
-    "danach"
+    "dass",
+    "weil",
+    "davor",
+    "sobald"
    ],
    "extraWords": [
-    "währenddessen",
+    "bei",
+    "seit",
+    "vor",
+    "bevor",
+    "bis",
     "nachdem",
     "dass",
-    "bis",
-    "sobald",
-    "als",
-    "statt",
-    "weil",
     "damit",
-    "obwohl"
+    "obwohl",
+    "wegen",
+    "ob",
+    "trotz"
    ],
    "sentences": [
     {
@@ -1485,33 +2247,67 @@
      "id": "v3-b1-b2-27",
      "de": "Während das Wasser kocht, schneide ich das Gemüse.",
      "ru": "Пока вода кипит, я режу овощи."
+    },
+    {
+     "id": "v6-b1-b2-135",
+     "de": "Während wir frühstücken, hören wir Nachrichten.",
+     "ru": "Пока мы завтракаем, мы слушаем новости."
+    },
+    {
+     "id": "v6-b1-b2-136",
+     "de": "Man darf nicht telefonieren, während man Auto fährt.",
+     "ru": "Нельзя говорить по телефону, пока ведёшь машину."
+    },
+    {
+     "id": "v6-b1-b2-137",
+     "de": "Während er schlief, schneite es ununterbrochen.",
+     "ru": "Пока он спал, непрерывно шёл снег."
+    },
+    {
+     "id": "v6-b1-b2-138",
+     "de": "Während sie gern reist, bleibt ihr Mann lieber daheim.",
+     "ru": "В то время как она любит путешествовать, её муж предпочитает сидеть дома."
+    },
+    {
+     "id": "v6-b1-b2-139",
+     "de": "Die Mieten steigen, während die Löhne gleich bleiben.",
+     "ru": "Аренда растёт, в то время как зарплаты остаются прежними."
+    },
+    {
+     "id": "v6-b1-b2-140",
+     "de": "Während der Norden flach ist, gibt es im Süden hohe Berge.",
+     "ru": "В то время как север равнинный, на юге есть высокие горы."
     }
    ]
   },
   "sowie": {
    "connectorOptions": [
-    "wohingegen",
-    "weil",
-    "damit",
-    "obwohl",
+    "bis",
+    "bevor",
+    "wie",
     "während",
-    "sodass",
-    "indem",
-    "beziehungsweise",
-    "davor",
-    "währenddessen"
+    "seit",
+    "obwohl",
+    "dass",
+    "damit",
+    "sowohl",
+    "danach",
+    "ob",
+    "davor"
    ],
    "extraWords": [
+    "wie",
+    "sowohl",
     "bis",
-    "wohingegen",
-    "statt",
-    "weil",
-    "damit",
-    "obwohl",
+    "bevor",
+    "seit",
     "während",
-    "sodass",
-    "indem",
-    "bevor"
+    "dass",
+    "obwohl",
+    "damit",
+    "vor",
+    "wann",
+    "ob"
    ],
    "sentences": [
     {
@@ -1538,6 +2334,26 @@
      "id": "v3-b1-b2-28",
      "de": "Sowie die Tickets verfügbar sind, bekommst du eine Nachricht.",
      "ru": "Как только билеты появятся, ты получишь сообщение."
+    },
+    {
+     "id": "v6-b1-b2-141",
+     "de": "Sowie die Glocke läutet, rennen alle auf den Hof.",
+     "ru": "Как только звенит звонок, все бегут во двор."
+    },
+    {
+     "id": "v6-b1-b2-142",
+     "de": "Sowie ich Genaueres weiß, melde ich mich bei Ihnen.",
+     "ru": "Как только я узнаю подробности, я свяжусь с вами."
+    },
+    {
+     "id": "v6-b1-b2-143",
+     "de": "Er schlief ein, sowie er im Bett lag.",
+     "ru": "Он заснул, как только лёг в кровать."
+    },
+    {
+     "id": "v6-b1-b2-144",
+     "de": "Sowie das Eis schmilzt, kehren die Vögel zurück.",
+     "ru": "Как только тает лёд, возвращаются птицы."
     }
    ]
   },
@@ -1545,26 +2361,30 @@
    "connectorOptions": [
     "trotzdem",
     "weil",
-    "wohingegen",
-    "als",
-    "damit",
+    "ob",
     "wenn",
-    "während",
+    "damit",
+    "deshalb",
+    "dass",
     "sodass",
-    "indem",
-    "beziehungsweise"
+    "aber",
+    "dennoch",
+    "falls",
+    "denn"
    ],
    "extraWords": [
-    "trotzdem",
+    "trotz",
     "weil",
-    "wohingegen",
-    "sobald",
-    "als",
-    "statt",
+    "ob",
+    "wegen",
     "damit",
-    "wenn",
-    "während",
-    "sodass"
+    "falls",
+    "dass",
+    "deshalb",
+    "sodass",
+    "wohl",
+    "ohne",
+    "bevor"
    ],
    "sentences": [
     {
@@ -1591,39 +2411,73 @@
      "id": "v3-b1-b2-29",
      "de": "Obwohl er den Weg kannte, kam er zu spät.",
      "ru": "Хотя он знал дорогу, он опоздал."
+    },
+    {
+     "id": "v6-b1-b2-145",
+     "de": "Sie bewarb sich, obwohl ihr die Erfahrung fehlte.",
+     "ru": "Она подала заявку, хотя ей не хватало опыта."
+    },
+    {
+     "id": "v6-b1-b2-146",
+     "de": "Obwohl die Ampel rot war, fuhr der Wagen weiter.",
+     "ru": "Хотя горел красный свет, машина поехала дальше."
+    },
+    {
+     "id": "v6-b1-b2-147",
+     "de": "Er lehnte ab, obwohl das Angebot sehr gut war.",
+     "ru": "Он отказался, хотя предложение было очень хорошим."
+    },
+    {
+     "id": "v6-b1-b2-148",
+     "de": "Obwohl wir nebeneinander wohnen, sehen wir uns kaum.",
+     "ru": "Хотя мы живём рядом, мы почти не видимся."
+    },
+    {
+     "id": "v6-b1-b2-149",
+     "de": "Obwohl das Medikament teuer ist, bezahlt die Kasse alles.",
+     "ru": "Хотя лекарство дорогое, страховка оплачивает всё."
+    },
+    {
+     "id": "v6-b1-b2-150",
+     "de": "Der Saal war halb leer, obwohl der Eintritt frei war.",
+     "ru": "Зал был наполовину пуст, хотя вход был бесплатным."
     }
    ]
   },
   "obgleich": {
    "connectorOptions": [
-    "trotzdem",
+    "dennoch",
     "weil",
-    "als",
     "damit",
-    "wenn",
-    "während",
-    "sodass",
-    "indem",
-    "wohingegen",
-    "beziehungsweise"
+    "falls",
+    "dass",
+    "gleich",
+    "deswegen",
+    "zumal",
+    "bevor",
+    "trotzdem",
+    "ob",
+    "sodass"
    ],
    "extraWords": [
-    "trotzdem",
+    "trotz",
+    "gleich",
     "weil",
-    "sobald",
-    "als",
-    "statt",
+    "ob",
+    "falls",
     "damit",
-    "wenn",
-    "während",
-    "sodass",
-    "indem"
+    "wegen",
+    "dass",
+    "zumal",
+    "deswegen",
+    "bevor",
+    "ohne"
    ],
    "sentences": [
     {
      "id": "subjunktionen-konzessiv-obgleich-1-task",
-     "de": "Obgleich die Zeit drängt, bleiben wir ruhig.",
-     "ru": "Хотя времени мало, мы остаёмся спокойными."
+     "de": "Obgleich der Koch neu ist, schmeckt alles wunderbar.",
+     "ru": "Хотя повар новый, всё очень вкусно."
     },
     {
      "id": "subjunktionen-konzessiv-obgleich-2-task",
@@ -1644,44 +2498,68 @@
      "id": "v3-b1-b2-30",
      "de": "Obgleich die Kritik hart war, blieb er freundlich.",
      "ru": "Хотя критика была резкой, он оставался приветливым."
+    },
+    {
+     "id": "v6-b1-b2-151",
+     "de": "Obgleich niemand ihn eingeladen hatte, erschien er zum Fest.",
+     "ru": "Хотя никто его не приглашал, он появился на празднике."
+    },
+    {
+     "id": "v6-b1-b2-152",
+     "de": "Sie lächelte, obgleich ihr zum Weinen zumute war.",
+     "ru": "Она улыбалась, хотя ей хотелось плакать."
+    },
+    {
+     "id": "v6-b1-b2-153",
+     "de": "Obgleich der Winter mild war, froren die Pflanzen.",
+     "ru": "Хотя зима была мягкой, растения замёрзли."
+    },
+    {
+     "id": "v6-b1-b2-154",
+     "de": "Er unterschrieb, obgleich er noch Zweifel hatte.",
+     "ru": "Он подписал, хотя у него ещё были сомнения."
     }
    ]
   },
   "obschon": {
    "connectorOptions": [
-    "als",
-    "weil",
+    "trotzdem",
+    "da",
     "damit",
-    "wenn",
-    "während",
+    "ob",
+    "falls",
+    "schon",
+    "deshalb",
     "sodass",
-    "indem",
-    "wohingegen",
-    "beziehungsweise",
-    "dafür"
+    "jedoch",
+    "dass",
+    "seitdem",
+    "denn"
    ],
    "extraWords": [
-    "als",
-    "statt",
-    "weil",
+    "trotz",
+    "schon",
+    "da",
+    "ob",
+    "falls",
     "damit",
-    "wenn",
-    "während",
+    "dass",
+    "wegen",
     "sodass",
-    "indem",
-    "bevor",
-    "nachdem"
+    "darum",
+    "bis",
+    "gegen"
    ],
    "sentences": [
     {
      "id": "subjunktionen-konzessiv-obschon-1-task",
-     "de": "Obschon er krank war, kam er zur Schule.",
-     "ru": "Хотя он был болен, он пришёл в школу."
+     "de": "Obschon die Lampe brannte, sah man kaum etwas.",
+     "ru": "Хотя лампа горела, почти ничего не было видно."
     },
     {
      "id": "subjunktionen-konzessiv-obschon-2-task",
-     "de": "Obschon es heiß war, kamen viele Leute.",
-     "ru": "Хотя было жарко, многие пришли."
+     "de": "Obschon der Zug voll war, fanden wir zwei Plätze.",
+     "ru": "Хотя поезд был полон, мы нашли два места."
     },
     {
      "id": "subjunktionen-konzessiv-obschon-3-task",
@@ -1697,33 +2575,57 @@
      "id": "v3-b1-b2-31",
      "de": "Obschon das Haus alt ist, wirkt es sehr gepflegt.",
      "ru": "Хотя дом старый, он выглядит очень ухоженным."
+    },
+    {
+     "id": "v6-b1-b2-155",
+     "de": "Obschon sie wenig verdient, spendet sie jeden Monat.",
+     "ru": "Хотя она мало зарабатывает, она каждый месяц делает пожертвования."
+    },
+    {
+     "id": "v6-b1-b2-156",
+     "de": "Er kannte den Weg nicht, obschon er oft dort gewesen war.",
+     "ru": "Он не знал дороги, хотя часто там бывал."
+    },
+    {
+     "id": "v6-b1-b2-157",
+     "de": "Obschon der Text kurz ist, enthält er viele Ideen.",
+     "ru": "Хотя текст короткий, в нём много идей."
+    },
+    {
+     "id": "v6-b1-b2-158",
+     "de": "Die Halle blieb kalt, obschon den ganzen Tag geheizt wurde.",
+     "ru": "В зале оставалось холодно, хотя весь день топили."
     }
    ]
   },
   "wenngleich": {
    "connectorOptions": [
-    "weil",
-    "damit",
+    "dennoch",
+    "zumal",
     "wenn",
-    "während",
+    "damit",
     "sodass",
-    "indem",
-    "wohingegen",
-    "als",
-    "beziehungsweise",
-    "ansonsten"
+    "ob",
+    "gleichwie",
+    "darum",
+    "weil",
+    "trotzdem",
+    "bevor",
+    "dass"
    ],
    "extraWords": [
-    "statt",
+    "wenn",
+    "gleich",
+    "trotz",
     "weil",
     "damit",
-    "wenn",
-    "während",
+    "ob",
     "sodass",
-    "indem",
+    "dass",
+    "wegen",
+    "zumal",
     "bevor",
-    "nachdem",
-    "ob"
+    "statt"
    ],
    "sentences": [
     {
@@ -1733,8 +2635,8 @@
     },
     {
      "id": "subjunktionen-konzessiv-wenngleich-2-task",
-     "de": "Wenngleich ihm die Arbeit wenig Freude macht, gibt er sich Mühe.",
-     "ru": "Хотя работа мало радует его, он старается."
+     "de": "Wenngleich der Aufstieg anstrengend ist, lohnt sich die Aussicht.",
+     "ru": "Хотя подъём утомительный, вид того стоит."
     },
     {
      "id": "subjunktionen-konzessiv-wenngleich-3-task",
@@ -1750,33 +2652,57 @@
      "id": "v3-b1-b2-32",
      "de": "Wenngleich der Anfang schwer war, gab niemand auf.",
      "ru": "Хотя начало было трудным, никто не сдался."
+    },
+    {
+     "id": "v6-b1-b2-159",
+     "de": "Der Versuch gelang, wenngleich er viel Kraft kostete.",
+     "ru": "Попытка удалась, хотя и стоила больших сил."
+    },
+    {
+     "id": "v6-b1-b2-160",
+     "de": "Wenngleich er selten lobt, schätzt er seine Mitarbeiter.",
+     "ru": "Хотя он редко хвалит, он ценит своих сотрудников."
+    },
+    {
+     "id": "v6-b1-b2-161",
+     "de": "Ich stimme zu, wenngleich ich einige Punkte anders sehe.",
+     "ru": "Я согласен, хотя некоторые пункты вижу иначе."
+    },
+    {
+     "id": "v6-b1-b2-162",
+     "de": "Wenngleich die Kosten hoch sind, lohnt sich der Umbau.",
+     "ru": "Хотя расходы велики, перестройка того стоит."
     }
    ]
   },
   "wennschon": {
    "connectorOptions": [
+    "trotzdem",
     "weil",
-    "damit",
     "wenn",
-    "während",
-    "sodass",
-    "indem",
-    "wohingegen",
-    "als",
-    "beziehungsweise",
-    "also"
+    "damit",
+    "dass",
+    "deshalb",
+    "falls",
+    "schon",
+    "ob",
+    "da",
+    "dennoch",
+    "sodass"
    ],
    "extraWords": [
+    "wenn",
+    "schon",
+    "trotz",
     "weil",
     "damit",
-    "wenn",
-    "während",
-    "sodass",
-    "indem",
-    "bevor",
-    "nachdem",
+    "dass",
     "ob",
-    "dass"
+    "falls",
+    "wegen",
+    "bis",
+    "sodass",
+    "ohne"
    ],
    "sentences": [
     {
@@ -1803,39 +2729,58 @@
      "id": "v3-b1-b2-33",
      "de": "Wennschon das Essen kalt war, schmeckte es allen.",
      "ru": "Хотя еда была холодной, она всем понравилась."
+    },
+    {
+     "id": "v6-b1-b2-163",
+     "de": "Wennschon die Reise anstrengend war, bereue ich sie nicht.",
+     "ru": "Хотя поездка была утомительной, я о ней не жалею."
+    },
+    {
+     "id": "v6-b1-b2-164",
+     "de": "Wennschon das Haus klein ist, hat jeder sein eigenes Zimmer.",
+     "ru": "Хотя дом маленький, у каждого есть своя комната."
+    },
+    {
+     "id": "v6-b1-b2-165",
+     "de": "Wennschon niemand darüber spricht, kennen wir das Problem.",
+     "ru": "Хотя никто об этом не говорит, мы знаем эту проблему."
     }
    ]
   },
   "wohingegen": {
    "connectorOptions": [
-    "damit",
-    "obwohl",
-    "wenn",
-    "sodass",
-    "indem",
-    "als",
     "weil",
-    "beziehungsweise",
-    "deshalb",
-    "trotzdem"
+    "damit",
+    "sodass",
+    "ob",
+    "falls",
+    "hingegen",
+    "trotzdem",
+    "indem",
+    "dass",
+    "wohin",
+    "zumal",
+    "bevor"
    ],
    "extraWords": [
+    "gegen",
+    "wohin",
+    "wegen",
+    "weil",
     "damit",
-    "obwohl",
-    "wenn",
-    "sodass",
-    "indem",
-    "bevor",
-    "nachdem",
-    "ob",
     "dass",
-    "bis"
+    "ob",
+    "statt",
+    "falls",
+    "indem",
+    "sodass",
+    "trotz"
    ],
    "sentences": [
     {
      "id": "subjunktionen-konzessiv-wohingegen-1-task",
-     "de": "Mein Bruder hat schwarzes Haar, wohingegen meine Schwester blonde Haare hat.",
-     "ru": "У моего брата чёрные волосы, тогда как у моей сестры светлые волосы."
+     "de": "Lea steht früh auf, wohingegen ihr Bruder bis mittags schläft.",
+     "ru": "Лея встаёт рано, тогда как её брат спит до полудня."
     },
     {
      "id": "subjunktionen-konzessiv-wohingegen-2-task",
@@ -1856,39 +2801,63 @@
      "id": "v3-b1-b2-34",
      "de": "Im Süden scheint die Sonne, wohingegen es im Norden schneit.",
      "ru": "На юге светит солнце, тогда как на севере идёт снег."
+    },
+    {
+     "id": "v6-b1-b2-166",
+     "de": "Sie trinkt nur Wasser, wohingegen er Kaffee liebt.",
+     "ru": "Она пьёт только воду, тогда как он обожает кофе."
+    },
+    {
+     "id": "v6-b1-b2-167",
+     "de": "Früher schrieb man Briefe, wohingegen heute alle Nachrichten tippen.",
+     "ru": "Раньше писали письма, тогда как сегодня все набирают сообщения."
+    },
+    {
+     "id": "v6-b1-b2-168",
+     "de": "Holz schwimmt, wohingegen Eisen untergeht.",
+     "ru": "Дерево плавает, тогда как железо тонет."
+    },
+    {
+     "id": "v6-b1-b2-169",
+     "de": "Die Miete ist gestiegen, wohingegen mein Gehalt gleich geblieben ist.",
+     "ru": "Аренда выросла, тогда как моя зарплата осталась прежней."
     }
    ]
   },
   "indem": {
    "connectorOptions": [
-    "obwohl",
-    "wenn",
-    "während",
-    "sodass",
-    "wohingegen",
-    "als",
-    "weil",
+    "ohne dass",
     "damit",
-    "beziehungsweise",
-    "trotzdem"
+    "sodass",
+    "obwohl",
+    "dadurch",
+    "wodurch",
+    "bevor",
+    "dass",
+    "ob",
+    "während",
+    "statt dass",
+    "falls"
    ],
    "extraWords": [
+    "durch",
+    "mit",
+    "damit",
+    "ohne",
     "obwohl",
-    "wenn",
-    "während",
-    "sodass",
-    "bevor",
-    "nachdem",
     "ob",
     "dass",
-    "bis",
-    "wohingegen"
+    "um",
+    "bevor",
+    "trotz",
+    "wegen",
+    "sodass"
    ],
    "sentences": [
     {
      "id": "subjunktionen-art-einschraenkung-indem-1-task",
-     "de": "Wir schützen die Umwelt, indem wir weniger Auto fahren.",
-     "ru": "Мы защищаем окружающую среду, ездя меньше на машине."
+     "de": "Sie lernt neue Wörter, indem sie kleine Karten schreibt.",
+     "ru": "Она учит новые слова тем, что пишет маленькие карточки."
     },
     {
      "id": "subjunktionen-art-einschraenkung-indem-2-task",
@@ -1909,39 +2878,68 @@
      "id": "v3-b1-b2-35",
      "de": "Du öffnest die Dose, indem du am Ring ziehst.",
      "ru": "Ты открываешь банку, потянув за кольцо."
+    },
+    {
+     "id": "v6-b1-b2-170",
+     "de": "Er beruhigte das Kind, indem er ihm ein Lied vorsang.",
+     "ru": "Он успокоил ребёнка тем, что спел ему песню."
+    },
+    {
+     "id": "v6-b1-b2-171",
+     "de": "Sie halten sich fit, indem sie täglich Treppen steigen.",
+     "ru": "Они поддерживают форму тем, что каждый день ходят по лестнице."
+    },
+    {
+     "id": "v6-b1-b2-172",
+     "de": "Man löscht die Datei, indem man auf das Symbol tippt.",
+     "ru": "Файл удаляют, нажав на значок."
+    },
+    {
+     "id": "v6-b1-b2-173",
+     "de": "Indem du nachfragst, vermeidest du Missverständnisse.",
+     "ru": "Переспрашивая, ты избегаешь недоразумений."
+    },
+    {
+     "id": "v6-b1-b2-174",
+     "de": "Die Firma wuchs, indem sie neue Märkte erschloss.",
+     "ru": "Фирма росла за счёт того, что осваивала новые рынки."
     }
    ]
   },
   "soweit": {
    "connectorOptions": [
-    "wenn",
-    "während",
-    "sodass",
-    "indem",
-    "wohingegen",
-    "als",
-    "weil",
-    "damit",
+    "dass",
+    "ob",
     "obwohl",
-    "beziehungsweise"
+    "damit",
+    "bis",
+    "sobald",
+    "bevor",
+    "weil",
+    "sofort",
+    "wenn",
+    "sodass",
+    "trotzdem"
    ],
    "extraWords": [
-    "wenn",
-    "während",
-    "sodass",
-    "indem",
-    "bevor",
-    "nachdem",
-    "ob",
-    "dass",
+    "weit",
     "bis",
-    "wohingegen"
+    "dass",
+    "ob",
+    "obwohl",
+    "damit",
+    "bevor",
+    "so",
+    "sofort",
+    "wegen",
+    "trotz",
+    "sodass"
    ],
    "sentences": [
     {
      "id": "subjunktionen-art-einschraenkung-soweit-1-task",
-     "de": "Soweit ich weiß, ist das Kino heute geschlossen.",
-     "ru": "Насколько я знаю, кинотеатр сегодня закрыт."
+     "de": "Soweit ich weiß, wohnen die Nachbarn erst seit Mai hier.",
+     "ru": "Насколько я знаю, соседи живут здесь только с мая."
     },
     {
      "id": "subjunktionen-art-einschraenkung-soweit-2-task",
@@ -1950,45 +2948,69 @@
     },
     {
      "id": "subjunktionen-art-einschraenkung-soweit-3-task",
-     "de": "Soweit mir bekannt ist, ist Herr Weber verreist.",
-     "ru": "Насколько мне известно, господин Вебер уехал."
+     "de": "Soweit mir bekannt ist, wird die Brücke bald gesperrt.",
+     "ru": "Насколько мне известно, мост скоро закроют."
     },
     {
      "id": "subjunktionen-art-einschraenkung-soweit-4-task",
-     "de": "Soweit ich es beurteilen kann, ist die Antwort richtig.",
-     "ru": "Насколько я могу судить, ответ правильный."
+     "de": "Soweit ich sehe, fehlt hier nur ein Komma.",
+     "ru": "Насколько я вижу, здесь не хватает только запятой."
     },
     {
      "id": "v3-b1-b2-36",
      "de": "Soweit ich sehe, sind alle Plätze besetzt.",
      "ru": "Насколько я вижу, все места заняты."
+    },
+    {
+     "id": "v6-b1-b2-175",
+     "de": "Soweit ich mich erinnere, heirateten sie im August.",
+     "ru": "Насколько я помню, они поженились в августе."
+    },
+    {
+     "id": "v6-b1-b2-176",
+     "de": "Alle Gäste sind da, soweit ich das überblicken kann.",
+     "ru": "Все гости здесь, насколько я могу видеть."
+    },
+    {
+     "id": "v6-b1-b2-177",
+     "de": "Soweit es möglich ist, vermeiden wir Plastik.",
+     "ru": "Насколько это возможно, мы избегаем пластика."
+    },
+    {
+     "id": "v6-b1-b2-178",
+     "de": "Soweit die Polizei mitteilt, wurde niemand verletzt.",
+     "ru": "Насколько сообщает полиция, никто не пострадал."
     }
    ]
   },
   "soviel": {
    "connectorOptions": [
-    "während",
-    "sodass",
-    "indem",
-    "wohingegen",
-    "als",
-    "weil",
-    "damit",
+    "dass",
+    "ob",
     "obwohl",
-    "wenn",
-    "beziehungsweise"
+    "damit",
+    "solange",
+    "sobald",
+    "viel",
+    "bevor",
+    "weil",
+    "sooft",
+    "sodass",
+    "denn"
    ],
    "extraWords": [
-    "während",
-    "sodass",
-    "indem",
-    "bevor",
-    "nachdem",
-    "ob",
+    "viel",
+    "mehr",
+    "zu",
     "dass",
-    "bis",
-    "wohingegen",
-    "sobald"
+    "ob",
+    "obwohl",
+    "damit",
+    "sobald",
+    "insgesamt",
+    "bevor",
+    "sooft",
+    "trotz"
    ],
    "sentences": [
     {
@@ -2008,40 +3030,64 @@
     },
     {
      "id": "subjunktionen-art-einschraenkung-soviel-4-task",
-     "de": "Soviel ich mich auch bemühe, ich schaffe es nicht.",
-     "ru": "Как бы я ни старался, у меня не получается."
+     "de": "Soviel er auch übt, das Lied klingt falsch.",
+     "ru": "Сколько бы он ни упражнялся, песня звучит фальшиво."
     },
     {
      "id": "v3-b1-b2-37",
      "de": "Soviel man hört, zieht die Firma nach Linz um.",
      "ru": "Насколько известно, фирма переезжает в Линц."
+    },
+    {
+     "id": "v6-b1-b2-179",
+     "de": "Soviel ich gehört habe, heiraten die beiden im Juni.",
+     "ru": "Насколько я слышал, они женятся в июне."
+    },
+    {
+     "id": "v6-b1-b2-180",
+     "de": "Der Laden macht zu, soviel ich mitbekommen habe.",
+     "ru": "Магазин закрывается, насколько я понял."
+    },
+    {
+     "id": "v6-b1-b2-181",
+     "de": "Soviel ich verstanden habe, beginnt der Kurs erst im Herbst.",
+     "ru": "Насколько я понял, курс начнётся только осенью."
+    },
+    {
+     "id": "v6-b1-b2-182",
+     "de": "Soviel wir wissen, ist die Straße wieder offen.",
+     "ru": "Насколько мы знаем, дорога снова открыта."
     }
    ]
   },
   "sowenig": {
    "connectorOptions": [
-    "sodass",
-    "indem",
-    "wohingegen",
-    "als",
     "weil",
+    "dass",
     "damit",
-    "obwohl",
-    "wenn",
-    "während",
-    "beziehungsweise"
+    "sodass",
+    "wenig",
+    "sobald",
+    "ob",
+    "falls",
+    "bevor",
+    "da",
+    "sowohl",
+    "deshalb"
    ],
    "extraWords": [
-    "sodass",
-    "indem",
-    "bevor",
-    "nachdem",
-    "ob",
+    "wenig",
+    "kaum",
+    "zu",
+    "weil",
     "dass",
-    "bis",
-    "wohingegen",
-    "sobald",
-    "als"
+    "damit",
+    "trotz",
+    "sowohl",
+    "sodass",
+    "falls",
+    "ob",
+    "mehr"
    ],
    "sentences": [
     {
@@ -2068,33 +3114,52 @@
      "id": "v3-b1-b2-38",
      "de": "Sowenig mir der Plan auch gefällt, ich mache mit.",
      "ru": "Как бы мало мне ни нравился этот план, я участвую."
+    },
+    {
+     "id": "v6-b1-b2-183",
+     "de": "Sowenig ich ihn auch mag, ich respektiere seine Arbeit.",
+     "ru": "Как бы мало он мне ни нравился, я уважаю его работу."
+    },
+    {
+     "id": "v6-b1-b2-184",
+     "de": "Sowenig sie auch isst, sie nimmt nicht ab.",
+     "ru": "Как бы мало она ни ела, она не худеет."
+    },
+    {
+     "id": "v6-b1-b2-185",
+     "de": "Sowenig er auch übt, er spielt erstaunlich gut.",
+     "ru": "Как бы мало он ни занимался, играет он удивительно хорошо."
     }
    ]
   },
   "wieweit": {
    "connectorOptions": [
-    "indem",
-    "wohingegen",
-    "als",
+    "dass",
     "weil",
     "damit",
     "obwohl",
-    "wenn",
-    "während",
+    "wofür",
+    "sobald",
+    "weit",
+    "bevor",
+    "falls",
     "sodass",
-    "beziehungsweise"
+    "wohin",
+    "woher"
    ],
    "extraWords": [
-    "indem",
-    "bevor",
-    "nachdem",
-    "ob",
+    "weit",
+    "wofür",
     "dass",
+    "weil",
+    "obwohl",
+    "damit",
+    "wohin",
     "bis",
-    "wohingegen",
-    "sobald",
-    "als",
-    "statt"
+    "bevor",
+    "sodass",
+    "von",
+    "falls"
    ],
    "sentences": [
     {
@@ -2121,39 +3186,58 @@
      "id": "v3-b1-b2-39",
      "de": "Es ist unklar, wieweit der Sturm die Ernte beschädigt hat.",
      "ru": "Неясно, насколько сильно буря повредила урожай."
+    },
+    {
+     "id": "v6-b1-b2-186",
+     "de": "Wir müssen klären, wieweit die Versicherung den Schaden bezahlt.",
+     "ru": "Нам нужно выяснить, в какой мере страховка оплатит ущерб."
+    },
+    {
+     "id": "v6-b1-b2-187",
+     "de": "Niemand weiß, wieweit man seinen Worten trauen kann.",
+     "ru": "Никто не знает, насколько можно верить его словам."
+    },
+    {
+     "id": "v6-b1-b2-188",
+     "de": "Die Studie zeigt, wieweit Musik das Lernen beeinflusst.",
+     "ru": "Исследование показывает, в какой мере музыка влияет на учёбу."
     }
    ]
   },
   "wo": {
    "connectorOptions": [
-    "wohingegen",
-    "als",
+    "dass",
     "damit",
-    "obwohl",
-    "wenn",
-    "während",
+    "ob",
+    "woher",
+    "wohin",
     "sodass",
+    "deshalb",
+    "bevor",
+    "denn",
     "indem",
-    "beziehungsweise",
-    "währenddessen"
+    "seit",
+    "trotzdem"
    ],
    "extraWords": [
-    "bevor",
-    "nachdem",
-    "ob",
+    "woher",
+    "wohin",
+    "dort",
     "dass",
-    "bis",
-    "wohingegen",
-    "sobald",
-    "als",
-    "statt",
-    "damit"
+    "ob",
+    "wann",
+    "wegen",
+    "trotz",
+    "hier",
+    "bevor",
+    "woran",
+    "wozu"
    ],
    "sentences": [
     {
      "id": "subjunktionen-art-einschraenkung-wo-1-task",
-     "de": "Ich will dir helfen, wo du mir doch oft geholfen hast.",
-     "ru": "Я хочу тебе помочь, раз уж ты мне тоже часто помогал."
+     "de": "Ich lade dich ein, wo du doch heute Geburtstag hast.",
+     "ru": "Я тебя угощаю, раз уж у тебя сегодня день рождения."
     },
     {
      "id": "subjunktionen-art-einschraenkung-wo-2-task",
@@ -2174,33 +3258,57 @@
      "id": "v3-b1-b2-40",
      "de": "Warum nimmst du das Auto, wo du doch gleich um die Ecke wohnst?",
      "ru": "Зачем ты едешь на машине, раз ты живёшь прямо за углом?"
+    },
+    {
+     "id": "v6-b1-b2-189",
+     "de": "Wo du schon stehst, bring mir bitte ein Glas mit.",
+     "ru": "Раз уж ты всё равно стоишь, принеси мне, пожалуйста, стакан."
+    },
+    {
+     "id": "v6-b1-b2-190",
+     "de": "Warum kaufst du Brot, wo wir doch noch welches haben?",
+     "ru": "Зачем ты покупаешь хлеб, когда у нас он ещё есть?"
+    },
+    {
+     "id": "v6-b1-b2-191",
+     "de": "Wir sollten feiern, wo doch heute dein letzter Tag ist.",
+     "ru": "Надо бы отпраздновать, ведь сегодня твой последний день."
+    },
+    {
+     "id": "v6-b1-b2-192",
+     "de": "Wie kannst du frieren, wo es doch so warm ist?",
+     "ru": "Как ты можешь мёрзнуть, когда так тепло?"
     }
    ]
   },
   "also": {
    "connectorOptions": [
-    "jedoch",
-    "dafür",
-    "ansonsten",
     "trotzdem",
-    "außerdem",
+    "weil",
     "sonst",
+    "denn",
     "danach",
+    "sodass",
+    "außerdem",
+    "als",
+    "allerdings",
     "davor",
-    "währenddessen",
-    "wohingegen"
+    "auch",
+    "damit"
    ],
    "extraWords": [
-    "jedoch",
-    "dafür",
-    "ansonsten",
+    "als",
     "trotzdem",
-    "außerdem",
     "sonst",
-    "danach",
+    "obwohl",
+    "trotz",
+    "wegen",
+    "warum",
+    "damit",
     "davor",
-    "währenddessen",
-    "nachdem"
+    "außerdem",
+    "um",
+    "dass"
    ],
    "sentences": [
     {
@@ -2215,8 +3323,8 @@
     },
     {
      "id": "konjunktionaladverbien-folge-also-3-task",
-     "de": "Es ist spät, also müssen wir uns beeilen.",
-     "ru": "Уже поздно, поэтому нам нужно спешить."
+     "de": "Der Akku ist leer, also suche ich das Ladegerät.",
+     "ru": "Аккумулятор разряжен, поэтому я ищу зарядку."
     },
     {
      "id": "konjunktionaladverbien-folge-also-4-task",
@@ -2227,33 +3335,62 @@
      "id": "v3-b1-b2-41",
      "de": "Das Licht brennt noch, also ist jemand zu Hause.",
      "ru": "Свет ещё горит, значит, кто-то дома."
+    },
+    {
+     "id": "v6-b1-b2-193",
+     "de": "Der Akku ist leer, also muss ich das Handy laden.",
+     "ru": "Батарея села, значит, мне надо зарядить телефон."
+    },
+    {
+     "id": "v6-b1-b2-194",
+     "de": "Alle sind einverstanden, also können wir anfangen.",
+     "ru": "Все согласны, значит, мы можем начинать."
+    },
+    {
+     "id": "v6-b1-b2-195",
+     "de": "Sein Mantel hängt hier, also kann er nicht weit sein.",
+     "ru": "Его пальто висит здесь, значит, он не может быть далеко."
+    },
+    {
+     "id": "v6-b1-b2-196",
+     "de": "Die Straße ist nass, also hat es geregnet.",
+     "ru": "Улица мокрая, значит, шёл дождь."
+    },
+    {
+     "id": "v6-b1-b2-197",
+     "de": "Der Automat nimmt keine Karte, also brauche ich Münzen.",
+     "ru": "Автомат не принимает карту, значит, мне нужны монеты."
     }
    ]
   },
   "dadurch": {
    "connectorOptions": [
-    "dafür",
-    "ansonsten",
-    "trotzdem",
-    "außerdem",
-    "sonst",
-    "danach",
+    "stattdessen",
+    "ferner",
     "davor",
-    "währenddessen",
-    "jedoch",
-    "wohingegen"
+    "damit",
+    "trotzdem",
+    "indem",
+    "sonst",
+    "weil",
+    "danach",
+    "außerdem",
+    "obwohl",
+    "seitdem"
    ],
    "extraWords": [
-    "dafür",
-    "ansonsten",
-    "trotzdem",
-    "außerdem",
-    "sonst",
-    "danach",
+    "durch",
+    "daneben",
+    "dagegen",
     "davor",
-    "währenddessen",
-    "jedoch",
-    "ob"
+    "damit",
+    "obwohl",
+    "trotz",
+    "sonst",
+    "wegen",
+    "trotzdem",
+    "ohne",
+    "dass"
    ],
    "sentences": [
     {
@@ -2280,33 +3417,62 @@
      "id": "v3-b1-b2-42",
      "de": "Die Straße wurde verbreitert, dadurch gibt es weniger Staus.",
      "ru": "Дорогу расширили, благодаря этому пробок стало меньше."
+    },
+    {
+     "id": "v6-b1-b2-198",
+     "de": "Sie fährt mit dem Rad zur Arbeit, dadurch spart sie viel Geld.",
+     "ru": "Она ездит на работу на велосипеде, благодаря этому она экономит много денег."
+    },
+    {
+     "id": "v6-b1-b2-199",
+     "de": "Der Zug hatte Verspätung, dadurch verpassten wir den Anschluss.",
+     "ru": "Поезд опоздал, из-за этого мы не успели на пересадку."
+    },
+    {
+     "id": "v6-b1-b2-200",
+     "de": "Wir haben die Wände gedämmt, dadurch bleibt es im Haus warm.",
+     "ru": "Мы утеплили стены, благодаря этому в доме тепло."
+    },
+    {
+     "id": "v6-b1-b2-201",
+     "de": "Er hat das Fenster geputzt, dadurch wirkt der Raum heller.",
+     "ru": "Он помыл окно, благодаря этому комната кажется светлее."
+    },
+    {
+     "id": "v6-b1-b2-202",
+     "de": "Die Tabletten machen müde, dadurch fällt mir das Lernen schwer.",
+     "ru": "Таблетки вызывают сонливость, из-за этого мне трудно учиться."
     }
    ]
   },
   "darum": {
    "connectorOptions": [
-    "weil",
     "trotzdem",
-    "ansonsten",
-    "außerdem",
+    "weil",
+    "stattdessen",
     "sonst",
-    "danach",
+    "warum",
     "davor",
-    "währenddessen",
-    "jedoch",
-    "dafür"
+    "um",
+    "denn",
+    "damit",
+    "außerdem",
+    "allerdings",
+    "darauf"
    ],
    "extraWords": [
-    "weil",
+    "warum",
+    "um",
     "trotzdem",
-    "ansonsten",
-    "außerdem",
+    "wegen",
     "sonst",
-    "danach",
     "davor",
-    "währenddessen",
-    "jedoch",
-    "dafür"
+    "damit",
+    "trotz",
+    "obwohl",
+    "daran",
+    "dass",
+    "für"
    ],
    "sentences": [
     {
@@ -2338,6 +3504,31 @@
      "id": "v3-b1-b2-43",
      "de": "Die Praxis hat heute zu, darum gehe ich morgen zum Arzt.",
      "ru": "Приёмная сегодня закрыта, поэтому я пойду к врачу завтра."
+    },
+    {
+     "id": "v6-b1-b2-203",
+     "de": "Er hat gelogen, darum glaubt ihm keiner mehr.",
+     "ru": "Он солгал, поэтому ему больше никто не верит."
+    },
+    {
+     "id": "v6-b1-b2-204",
+     "de": "Das Paket war zu schwer, darum half mir der Nachbar.",
+     "ru": "Посылка была слишком тяжёлой, поэтому мне помог сосед."
+    },
+    {
+     "id": "v6-b1-b2-205",
+     "de": "Wir haben Gäste, darum koche ich heute mehr.",
+     "ru": "У нас гости, поэтому я сегодня готовлю больше."
+    },
+    {
+     "id": "v6-b1-b2-206",
+     "de": "Der Drucker ist defekt, darum schicke ich alles per Mail.",
+     "ru": "Принтер сломан, поэтому я всё отправляю по почте."
+    },
+    {
+     "id": "v6-b1-b2-207",
+     "de": "Sie ist allergisch gegen Nüsse, darum liest sie jedes Etikett.",
+     "ru": "У неё аллергия на орехи, поэтому она читает каждую этикетку."
     }
    ]
   },
@@ -2345,26 +3536,30 @@
    "connectorOptions": [
     "weil",
     "trotzdem",
-    "außerdem",
+    "denn",
     "sonst",
-    "danach",
-    "davor",
-    "währenddessen",
+    "da",
+    "dennoch",
+    "außerdem",
+    "weshalb",
+    "sodass",
     "jedoch",
-    "dafür",
-    "ansonsten"
+    "davor",
+    "damit"
    ],
    "extraWords": [
-    "weil",
+    "dabei",
     "trotzdem",
-    "außerdem",
+    "wegen",
     "sonst",
-    "danach",
+    "halb",
+    "obwohl",
+    "damit",
+    "trotz",
     "davor",
-    "währenddessen",
-    "jedoch",
-    "dafür",
-    "ansonsten"
+    "dennoch",
+    "dass",
+    "um"
    ],
    "sentences": [
     {
@@ -2396,6 +3591,36 @@
      "id": "v3-b1-b2-44",
      "de": "Morgen ist Feiertag, deshalb kaufen wir heute ein.",
      "ru": "Завтра праздник, поэтому мы закупаемся сегодня."
+    },
+    {
+     "id": "v6-b1-b2-208",
+     "de": "Die Firma wächst schnell, deshalb werden neue Leute eingestellt.",
+     "ru": "Фирма быстро растёт, поэтому нанимают новых людей."
+    },
+    {
+     "id": "v6-b1-b2-209",
+     "de": "Der Vertrag ist unklar, deshalb frage ich einen Anwalt.",
+     "ru": "Договор непонятный, поэтому я спрошу адвоката."
+    },
+    {
+     "id": "v6-b1-b2-210",
+     "de": "Viele Bienen sterben, deshalb pflanzen wir Wildblumen.",
+     "ru": "Гибнет много пчёл, поэтому мы сажаем полевые цветы."
+    },
+    {
+     "id": "v6-b1-b2-211",
+     "de": "Ich vertrage keine Milch, deshalb bestelle ich den Kaffee schwarz.",
+     "ru": "Я не переношу молоко, поэтому заказываю чёрный кофе."
+    },
+    {
+     "id": "v6-b1-b2-212",
+     "de": "Das Wetter war schlecht, deshalb wurde das Fest verschoben.",
+     "ru": "Погода была плохая, поэтому праздник перенесли."
+    },
+    {
+     "id": "v6-b1-b2-213",
+     "de": "Niemand war zu Hause, deshalb nahm die Nachbarin das Paket an.",
+     "ru": "Никого не было дома, поэтому посылку приняла соседка."
     }
    ]
   },
@@ -2403,26 +3628,30 @@
    "connectorOptions": [
     "weil",
     "trotzdem",
+    "denn",
+    "ansonsten",
+    "dagegen",
+    "sodass",
+    "zumal",
+    "weswegen",
     "außerdem",
-    "sonst",
-    "danach",
-    "davor",
-    "währenddessen",
-    "jedoch",
-    "dafür",
-    "ansonsten"
+    "obwohl",
+    "allerdings",
+    "davor"
    ],
    "extraWords": [
-    "weil",
+    "wegen",
+    "daneben",
     "trotzdem",
-    "außerdem",
-    "sonst",
-    "danach",
+    "dagegen",
+    "ansonsten",
+    "obwohl",
+    "trotz",
+    "damit",
+    "gegen",
     "davor",
-    "währenddessen",
-    "jedoch",
-    "dafür",
-    "ansonsten"
+    "dass",
+    "ohne"
    ],
    "sentences": [
     {
@@ -2454,33 +3683,62 @@
      "id": "v3-b1-b2-45",
      "de": "Mein Fahrrad hat einen Platten, deswegen komme ich zu Fuß.",
      "ru": "У моего велосипеда спустило колесо, поэтому я иду пешком."
+    },
+    {
+     "id": "v6-b1-b2-214",
+     "de": "Der Lift ist zu klein, deswegen tragen wir das Sofa hoch.",
+     "ru": "Лифт слишком маленький, поэтому мы несём диван наверх."
+    },
+    {
+     "id": "v6-b1-b2-215",
+     "de": "Ich habe schlecht geschlafen, deswegen bin ich so unkonzentriert.",
+     "ru": "Я плохо спал, поэтому я такой рассеянный."
+    },
+    {
+     "id": "v6-b1-b2-216",
+     "de": "Sie will Pilotin werden, deswegen lernt sie viel Physik.",
+     "ru": "Она хочет стать пилотом, поэтому много учит физику."
+    },
+    {
+     "id": "v6-b1-b2-217",
+     "de": "Das Museum wird renoviert, deswegen ist es bis Mai geschlossen.",
+     "ru": "Музей ремонтируют, поэтому он закрыт до мая."
+    },
+    {
+     "id": "v6-b1-b2-218",
+     "de": "Die Milch war abgelaufen, deswegen habe ich sie weggeschüttet.",
+     "ru": "Молоко было просрочено, поэтому я его вылил."
     }
    ]
   },
   "folglich": {
    "connectorOptions": [
-    "trotzdem",
-    "außerdem",
-    "sonst",
-    "danach",
-    "davor",
-    "währenddessen",
-    "jedoch",
-    "dafür",
+    "dennoch",
+    "weil",
     "ansonsten",
-    "als"
+    "sodass",
+    "danach",
+    "zumal",
+    "ferner",
+    "da",
+    "jedoch",
+    "damit",
+    "währenddessen",
+    "davor"
    ],
    "extraWords": [
-    "trotzdem",
-    "außerdem",
-    "sonst",
-    "danach",
-    "davor",
-    "währenddessen",
-    "jedoch",
-    "dafür",
+    "infolge",
+    "dennoch",
     "ansonsten",
-    "sobald"
+    "trotz",
+    "obwohl",
+    "wegen",
+    "damit",
+    "täglich",
+    "ferner",
+    "davor",
+    "aufgrund",
+    "dass"
    ],
    "sentences": [
     {
@@ -2507,33 +3765,62 @@
      "id": "v3-b1-b2-46",
      "de": "Niemand hat sich angemeldet, folglich fällt der Ausflug aus.",
      "ru": "Никто не записался, следовательно, поездка отменяется."
+    },
+    {
+     "id": "v6-b1-b2-219",
+     "de": "Alle Zeugen schweigen, folglich bleibt der Fall ungelöst.",
+     "ru": "Все свидетели молчат, следовательно, дело остаётся нераскрытым."
+    },
+    {
+     "id": "v6-b1-b2-220",
+     "de": "Der Antrag kam zu spät, folglich wurde er abgelehnt.",
+     "ru": "Заявление пришло слишком поздно, следовательно, его отклонили."
+    },
+    {
+     "id": "v6-b1-b2-221",
+     "de": "Die Zahl ist durch zwei teilbar, folglich ist sie gerade.",
+     "ru": "Число делится на два, следовательно, оно чётное."
+    },
+    {
+     "id": "v6-b1-b2-222",
+     "de": "Das Gerät hat keinen Strom, folglich kann es nicht starten.",
+     "ru": "В приборе нет питания, следовательно, он не может включиться."
+    },
+    {
+     "id": "v6-b1-b2-223",
+     "de": "Die Einnahmen sinken, folglich muss die Stadt sparen.",
+     "ru": "Доходы падают, следовательно, город должен экономить."
     }
    ]
   },
   "anschließend": {
    "connectorOptions": [
+    "davor",
+    "nachdem",
+    "währenddessen",
+    "bevor",
+    "trotzdem",
+    "dafür",
     "außerdem",
     "sonst",
-    "davor",
-    "währenddessen",
-    "jedoch",
-    "dafür",
-    "ansonsten",
-    "also",
-    "deshalb",
-    "trotzdem"
+    "sobald",
+    "zuerst",
+    "stattdessen",
+    "deshalb"
    ],
    "extraWords": [
-    "außerdem",
+    "ausschließlich",
+    "bis",
+    "während",
+    "trotzdem",
+    "wegen",
+    "seit",
     "sonst",
-    "davor",
-    "währenddessen",
-    "jedoch",
-    "dafür",
-    "ansonsten",
-    "also",
+    "stattdessen",
+    "obwohl",
+    "daneben",
     "deshalb",
-    "trotzdem"
+    "trotz"
    ],
    "sentences": [
     {
@@ -2560,33 +3847,62 @@
      "id": "v3-b1-b2-47",
      "de": "Wir besichtigen die Altstadt, anschließend essen wir am Hafen.",
      "ru": "Мы осматриваем старый город, а затем обедаем в порту."
+    },
+    {
+     "id": "v6-b1-b2-224",
+     "de": "Wir kochen gemeinsam, anschließend sehen wir einen Film.",
+     "ru": "Мы вместе готовим, затем смотрим фильм."
+    },
+    {
+     "id": "v6-b1-b2-225",
+     "de": "Er machte eine Lehre, anschließend studierte er Architektur.",
+     "ru": "Он прошёл профобучение, затем изучал архитектуру."
+    },
+    {
+     "id": "v6-b1-b2-226",
+     "de": "Der Direktor hielt eine Rede, anschließend gab es ein Buffet.",
+     "ru": "Директор произнёс речь, затем был фуршет."
+    },
+    {
+     "id": "v6-b1-b2-227",
+     "de": "Die Wäsche wird gewaschen, anschließend hängt sie im Garten.",
+     "ru": "Бельё стирают, затем оно сушится в саду."
+    },
+    {
+     "id": "v6-b1-b2-228",
+     "de": "Ich lese den Text einmal durch, anschließend beantworte ich die Fragen.",
+     "ru": "Я один раз прочитываю текст, затем отвечаю на вопросы."
     }
    ]
   },
   "danach": {
    "connectorOptions": [
-    "davor",
-    "sonst",
-    "währenddessen",
-    "jedoch",
-    "dafür",
-    "ansonsten",
-    "also",
-    "deshalb",
-    "trotzdem",
-    "außerdem"
-   ],
-   "extraWords": [
     "nachdem",
     "davor",
-    "sonst",
     "währenddessen",
-    "jedoch",
+    "bevor",
     "dafür",
-    "ansonsten",
-    "also",
-    "deshalb",
-    "trotzdem"
+    "trotzdem",
+    "daneben",
+    "außerdem",
+    "sonst",
+    "sobald",
+    "dabei",
+    "deshalb"
+   ],
+   "extraWords": [
+    "daneben",
+    "dagegen",
+    "dafür",
+    "während",
+    "trotzdem",
+    "seit",
+    "sonst",
+    "obwohl",
+    "bis",
+    "wegen",
+    "daran",
+    "stattdessen"
    ],
    "sentences": [
     {
@@ -2613,33 +3929,62 @@
      "id": "v3-b1-b2-48",
      "de": "Zuerst streichen wir die Wand, danach hängen wir die Bilder auf.",
      "ru": "Сначала мы красим стену, после этого вешаем картины."
+    },
+    {
+     "id": "v6-b1-b2-229",
+     "de": "Erst gehen wir schwimmen, danach essen wir ein Eis.",
+     "ru": "Сначала мы идём плавать, после этого едим мороженое."
+    },
+    {
+     "id": "v6-b1-b2-230",
+     "de": "Er arbeitete zehn Jahre in Kanada, danach kehrte er zurück.",
+     "ru": "Он десять лет работал в Канаде, после этого вернулся."
+    },
+    {
+     "id": "v6-b1-b2-231",
+     "de": "Die Sitzung dauerte bis drei, danach war ich erschöpft.",
+     "ru": "Заседание длилось до трёх, после этого я был без сил."
+    },
+    {
+     "id": "v6-b1-b2-232",
+     "de": "Ich dusche kurz, danach können wir los.",
+     "ru": "Я быстро приму душ, после этого можем идти."
+    },
+    {
+     "id": "v6-b1-b2-233",
+     "de": "Der Arzt untersuchte sie, danach schrieb er ein Rezept.",
+     "ru": "Врач осмотрел её, после этого выписал рецепт."
     }
    ]
   },
   "dann": {
    "connectorOptions": [
+    "wann",
+    "denn",
     "davor",
     "währenddessen",
-    "jedoch",
-    "dafür",
-    "ansonsten",
-    "also",
-    "deshalb",
+    "als",
+    "bevor",
+    "nachdem",
     "trotzdem",
-    "außerdem",
-    "sonst"
+    "damals",
+    "sonst",
+    "sobald",
+    "stattdessen"
    ],
    "extraWords": [
-    "davor",
-    "währenddessen",
-    "jedoch",
-    "dafür",
-    "ansonsten",
-    "also",
-    "deshalb",
+    "wann",
+    "denn",
+    "damals",
+    "dabei",
+    "wenn",
+    "während",
+    "sonst",
     "trotzdem",
-    "außerdem",
-    "sonst"
+    "bis",
+    "obwohl",
+    "dafür",
+    "seit"
    ],
    "sentences": [
     {
@@ -2666,33 +4011,62 @@
      "id": "v3-b1-b2-49",
      "de": "Erst putzt er die Schuhe, dann geht er los.",
      "ru": "Сначала он чистит ботинки, потом выходит."
+    },
+    {
+     "id": "v6-b1-b2-234",
+     "de": "Dreh den Schlüssel nach links, dann geht die Tür auf.",
+     "ru": "Поверни ключ влево, тогда дверь откроется."
+    },
+    {
+     "id": "v6-b1-b2-235",
+     "de": "Zuerst kommt die Vorspeise, dann bringt der Kellner den Fisch.",
+     "ru": "Сначала идёт закуска, потом официант приносит рыбу."
+    },
+    {
+     "id": "v6-b1-b2-236",
+     "de": "Er überlegte lange, dann schüttelte er den Kopf.",
+     "ru": "Он долго думал, потом покачал головой."
+    },
+    {
+     "id": "v6-b1-b2-237",
+     "de": "Erst spült sie ab, dann ruft sie ihre Schwester an.",
+     "ru": "Сначала она моет посуду, потом звонит сестре."
+    },
+    {
+     "id": "v6-b1-b2-238",
+     "de": "Wir warteten eine Stunde, dann gaben wir auf.",
+     "ru": "Мы ждали час, потом сдались."
     }
    ]
   },
   "darauf": {
    "connectorOptions": [
     "davor",
-    "währenddessen",
-    "jedoch",
     "dafür",
-    "ansonsten",
-    "also",
-    "deshalb",
+    "währenddessen",
+    "nachdem",
     "trotzdem",
+    "darum",
+    "sonst",
+    "sobald",
+    "daran",
     "außerdem",
-    "sonst"
+    "bevor",
+    "darin"
    ],
    "extraWords": [
-    "davor",
-    "währenddessen",
-    "jedoch",
+    "daran",
+    "darin",
     "dafür",
-    "ansonsten",
-    "also",
-    "deshalb",
+    "auf",
     "trotzdem",
-    "außerdem",
-    "sonst"
+    "sonst",
+    "darüber",
+    "obwohl",
+    "während",
+    "seit",
+    "darunter",
+    "wegen"
    ],
    "sentences": [
     {
@@ -2719,39 +4093,63 @@
      "id": "v3-b1-b2-50",
      "de": "Der Dirigent hob den Stab, darauf begann das Orchester zu spielen.",
      "ru": "Дирижёр поднял палочку, после чего оркестр начал играть."
+    },
+    {
+     "id": "v6-b1-b2-239",
+     "de": "Sie erzählte einen Witz, darauf lachten alle.",
+     "ru": "Она рассказала анекдот, после этого все засмеялись."
+    },
+    {
+     "id": "v6-b1-b2-240",
+     "de": "Er drückte auf den Knopf, darauf setzte sich der Aufzug in Bewegung.",
+     "ru": "Он нажал на кнопку, после этого лифт пришёл в движение."
+    },
+    {
+     "id": "v6-b1-b2-241",
+     "de": "Der Hund knurrte, darauf wich der Mann zurück.",
+     "ru": "Собака зарычала, после этого мужчина отступил."
+    },
+    {
+     "id": "v6-b1-b2-242",
+     "de": "Ein Gast beschwerte sich, darauf kam der Chef selbst an den Tisch.",
+     "ru": "Один гость пожаловался, после этого к столу подошёл сам шеф."
     }
    ]
   },
   "davor": {
    "connectorOptions": [
     "danach",
-    "währenddessen",
-    "jedoch",
+    "bevor",
     "dafür",
-    "ansonsten",
-    "also",
+    "anschließend",
+    "währenddessen",
+    "nachdem",
+    "dann",
+    "seitdem",
     "deshalb",
-    "trotzdem",
-    "außerdem",
-    "sonst"
+    "sonst",
+    "dahinter",
+    "trotzdem"
    ],
    "extraWords": [
-    "bevor",
-    "danach",
-    "währenddessen",
-    "jedoch",
     "dafür",
-    "ansonsten",
-    "also",
+    "dahinter",
+    "während",
+    "seit",
     "deshalb",
-    "trotzdem",
-    "außerdem"
+    "bis",
+    "dagegen",
+    "sonst",
+    "daran",
+    "darin",
+    "daneben",
+    "wegen"
    ],
    "sentences": [
     {
      "id": "konjunktionaladverbien-zeit-davor-1-task",
-     "de": "Um 18 Uhr gehe ich zum Kurs, davor mache ich Hausaufgaben.",
-     "ru": "В 18:00 я иду на курс, до этого делаю домашнее задание."
+     "de": "Um acht beginnt der Film, davor essen wir eine Pizza.",
+     "ru": "В восемь начинается фильм, до этого мы едим пиццу."
     },
     {
      "id": "konjunktionaladverbien-zeit-davor-2-task",
@@ -2772,6 +4170,26 @@
      "id": "v3-b1-b2-51",
      "de": "Um neun beginnt die Sitzung, davor trinke ich einen Tee.",
      "ru": "В девять начинается совещание, до этого я пью чай."
+    },
+    {
+     "id": "v6-b1-b2-243",
+     "de": "Seit Mai lebt er in Bern, davor wohnte er in Genf.",
+     "ru": "С мая он живёт в Берне, до этого он жил в Женеве."
+    },
+    {
+     "id": "v6-b1-b2-244",
+     "de": "Am Abend gehen wir tanzen, davor essen wir eine Kleinigkeit.",
+     "ru": "Вечером мы идём танцевать, до этого немного перекусим."
+    },
+    {
+     "id": "v6-b1-b2-245",
+     "de": "Um elf kommt der Handwerker, davor muss ich aufräumen.",
+     "ru": "В одиннадцать придёт мастер, до этого мне надо прибраться."
+    },
+    {
+     "id": "v6-b1-b2-246",
+     "de": "Jetzt ist das Gebäude ein Hotel, davor war es eine Fabrik.",
+     "ru": "Сейчас это здание гостиница, до этого оно было фабрикой."
     }
    ]
   },
@@ -2779,37 +4197,41 @@
    "connectorOptions": [
     "während",
     "danach",
-    "jedoch",
-    "dafür",
-    "ansonsten",
-    "also",
+    "davor",
+    "bevor",
+    "seitdem",
     "deshalb",
+    "stattdessen",
+    "anschließend",
+    "sonst",
     "trotzdem",
-    "außerdem",
-    "sonst"
+    "nachdem",
+    "dafür"
    ],
    "extraWords": [
-    "während",
+    "davor",
     "danach",
-    "jedoch",
-    "dafür",
-    "ansonsten",
-    "also",
+    "seit",
     "deshalb",
+    "dessen",
+    "bis",
+    "sonst",
+    "infolgedessen",
     "trotzdem",
-    "außerdem",
-    "sonst"
+    "vor",
+    "stattdessen",
+    "obwohl"
    ],
    "sentences": [
     {
      "id": "konjunktionaladverbien-zeit-w-hrenddessen-1-task",
-     "de": "Ich räume auf, währenddessen kannst du die Übung machen.",
-     "ru": "Я убираюсь, тем временем ты можешь сделать упражнение."
+     "de": "Papa deckt den Tisch, währenddessen wasche ich den Salat.",
+     "ru": "Папа накрывает на стол, тем временем я мою салат."
     },
     {
      "id": "konjunktionaladverbien-zeit-w-hrenddessen-2-task",
-     "de": "Mein Bruder fuhr einkaufen, währenddessen kochte ich.",
-     "ru": "Мой брат поехал за покупками, тем временем я готовил."
+     "de": "Die Kinder bauten eine Burg, währenddessen las ich Zeitung.",
+     "ru": "Дети строили крепость, тем временем я читал газету."
     },
     {
      "id": "konjunktionaladverbien-zeit-w-hrenddessen-3-task",
@@ -2825,39 +4247,63 @@
      "id": "v3-b1-b2-52",
      "de": "Papa parkt das Auto, währenddessen kaufe ich die Eintrittskarten.",
      "ru": "Папа паркует машину, а я тем временем покупаю билеты."
+    },
+    {
+     "id": "v6-b1-b2-247",
+     "de": "Die Kinder machen Hausaufgaben, währenddessen kocht ihr Vater.",
+     "ru": "Дети делают уроки, тем временем их отец готовит."
+    },
+    {
+     "id": "v6-b1-b2-248",
+     "de": "Das Brot backt im Ofen, währenddessen bereite ich den Salat zu.",
+     "ru": "Хлеб печётся в духовке, тем временем я делаю салат."
+    },
+    {
+     "id": "v6-b1-b2-249",
+     "de": "Der Computer startet neu, währenddessen hole ich mir einen Kaffee.",
+     "ru": "Компьютер перезагружается, тем временем я схожу за кофе."
+    },
+    {
+     "id": "v6-b1-b2-250",
+     "de": "Sie suchte einen Parkplatz, währenddessen stellte ich mich an der Kasse an.",
+     "ru": "Она искала место для парковки, тем временем я встал в очередь в кассу."
     }
    ]
   },
   "allerdings": {
    "connectorOptions": [
-    "obwohl",
+    "weil",
     "deshalb",
-    "dafür",
-    "ansonsten",
-    "also",
-    "außerdem",
+    "denn",
     "sonst",
+    "außerdem",
+    "sondern",
     "danach",
+    "damit",
+    "ferner",
+    "folglich",
     "davor",
-    "währenddessen"
+    "seitdem"
    ],
    "extraWords": [
-    "obwohl",
     "deshalb",
-    "dafür",
-    "ansonsten",
-    "also",
     "außerdem",
     "sonst",
+    "wegen",
+    "denn",
+    "weil",
+    "damit",
     "danach",
-    "davor",
-    "währenddessen"
+    "neuerdings",
+    "darum",
+    "sondern",
+    "trotz"
    ],
    "sentences": [
     {
      "id": "konjunktionaladverbien-zusatz-kontrast-allerdings-1-task",
-     "de": "Ich würde gern kommen, allerdings habe ich keine Zeit.",
-     "ru": "Я бы охотно пришёл, однако у меня нет времени."
+     "de": "Das Angebot klingt gut, allerdings muss ich noch überlegen.",
+     "ru": "Предложение звучит хорошо, однако мне ещё надо подумать."
     },
     {
      "id": "konjunktionaladverbien-zusatz-kontrast-allerdings-2-task",
@@ -2866,8 +4312,8 @@
     },
     {
      "id": "konjunktionaladverbien-zusatz-kontrast-allerdings-3-task",
-     "de": "Tanja hat gute Noten, allerdings nicht in Mathe.",
-     "ru": "У Тани хорошие оценки, однако не по математике."
+     "de": "Das Hotel ist schön, allerdings liegt es weit draußen.",
+     "ru": "Отель красивый, однако он находится далеко за городом."
     },
     {
      "id": "konjunktionaladverbien-zusatz-kontrast-allerdings-4-task",
@@ -2883,44 +4329,73 @@
      "id": "v3-b1-b2-53",
      "de": "Das Hotel liegt direkt am Strand, allerdings ist es im Sommer sehr laut.",
      "ru": "Отель стоит прямо у пляжа, однако летом там очень шумно."
+    },
+    {
+     "id": "v6-b1-b2-251",
+     "de": "Die Wohnung ist schön, allerdings fehlt ein Balkon.",
+     "ru": "Квартира красивая, правда, нет балкона."
+    },
+    {
+     "id": "v6-b1-b2-252",
+     "de": "Du kannst das Auto haben, allerdings musst du noch tanken.",
+     "ru": "Можешь взять машину, правда, тебе надо ещё заправиться."
+    },
+    {
+     "id": "v6-b1-b2-253",
+     "de": "Er spricht fließend Deutsch, allerdings mit starkem Akzent.",
+     "ru": "Он бегло говорит по-немецки, правда, с сильным акцентом."
+    },
+    {
+     "id": "v6-b1-b2-254",
+     "de": "Das Rezept ist einfach, allerdings dauert es drei Stunden.",
+     "ru": "Рецепт простой, правда, занимает три часа."
+    },
+    {
+     "id": "v6-b1-b2-255",
+     "de": "Wir haben einen Tisch bekommen, allerdings erst um neun.",
+     "ru": "Мы получили столик, правда, только на девять."
     }
    ]
   },
   "außerdem": {
    "connectorOptions": [
-    "ansonsten",
-    "also",
-    "deshalb",
     "trotzdem",
     "sonst",
-    "danach",
-    "davor",
-    "währenddessen",
+    "deshalb",
+    "außer",
+    "allerdings",
     "jedoch",
-    "dafür"
+    "danach",
+    "stattdessen",
+    "dafür",
+    "folglich",
+    "davor",
+    "währenddessen"
    ],
    "extraWords": [
-    "ansonsten",
-    "also",
-    "deshalb",
+    "außer",
     "trotzdem",
     "sonst",
-    "danach",
+    "deshalb",
+    "außerhalb",
+    "damit",
+    "statt",
     "davor",
-    "währenddessen",
+    "obwohl",
+    "ohne",
     "jedoch",
-    "dafür"
+    "weil"
    ],
    "sentences": [
     {
      "id": "konjunktionaladverbien-zusatz-kontrast-au-erdem-1-task",
-     "de": "Sie spricht gut Deutsch, außerdem lernt sie Englisch.",
-     "ru": "Она хорошо говорит по-немецки, кроме того, она учит английский."
+     "de": "Das Café ist gemütlich, außerdem hat es lange offen.",
+     "ru": "Кафе уютное, кроме того, оно долго открыто."
     },
     {
      "id": "konjunktionaladverbien-zusatz-kontrast-au-erdem-2-task",
-     "de": "Ich brauche Mehl, außerdem brauche ich zwei Eier.",
-     "ru": "Мне нужна мука, кроме того, мне нужны два яйца."
+     "de": "Der Tisch ist zu groß, außerdem kostet er zu viel.",
+     "ru": "Стол слишком большой, кроме того, он стоит слишком дорого."
     },
     {
      "id": "konjunktionaladverbien-zusatz-kontrast-au-erdem-3-task",
@@ -2936,33 +4411,62 @@
      "id": "v3-b1-b2-54",
      "de": "Die Tasche ist leicht, außerdem passt sie unter jeden Sitz.",
      "ru": "Сумка лёгкая, кроме того, она помещается под любое сиденье."
+    },
+    {
+     "id": "v6-b1-b2-256",
+     "de": "Der Zug ist schneller, außerdem kann ich dort arbeiten.",
+     "ru": "Поезд быстрее, кроме того, я могу там работать."
+    },
+    {
+     "id": "v6-b1-b2-257",
+     "de": "Ich habe keine Lust, außerdem ist es schon spät.",
+     "ru": "У меня нет желания, кроме того, уже поздно."
+    },
+    {
+     "id": "v6-b1-b2-258",
+     "de": "Das Hotel hat ein Schwimmbad, außerdem gibt es eine Sauna.",
+     "ru": "В отеле есть бассейн, кроме того, там есть сауна."
+    },
+    {
+     "id": "v6-b1-b2-259",
+     "de": "Bring bitte Brot mit, außerdem brauchen wir Butter.",
+     "ru": "Принеси, пожалуйста, хлеб, кроме того, нам нужно масло."
+    },
+    {
+     "id": "v6-b1-b2-260",
+     "de": "Sie leitet das Team, außerdem betreut sie die Praktikanten.",
+     "ru": "Она руководит командой, кроме того, курирует практикантов."
     }
    ]
   },
   "bloß": {
    "connectorOptions": [
-    "also",
     "deshalb",
     "außerdem",
+    "denn",
     "sonst",
+    "sondern",
     "danach",
-    "davor",
+    "darum",
+    "damit",
+    "weil",
     "währenddessen",
-    "dafür",
-    "ansonsten",
-    "indem"
+    "davor",
+    "obwohl"
    ],
    "extraWords": [
-    "also",
     "deshalb",
     "außerdem",
     "sonst",
+    "sondern",
+    "weil",
+    "wegen",
+    "damit",
+    "ferner",
     "danach",
-    "davor",
-    "währenddessen",
-    "dafür",
-    "ansonsten",
-    "indem"
+    "darum",
+    "denn",
+    "los"
    ],
    "sentences": [
     {
@@ -2989,33 +4493,57 @@
      "id": "v3-b1-b2-55",
      "de": "Der Mantel gefällt mir, bloß ist er viel zu teuer.",
      "ru": "Пальто мне нравится, только оно слишком дорогое."
+    },
+    {
+     "id": "v6-b1-b2-261",
+     "de": "Der Urlaub war toll, bloß war er viel zu kurz.",
+     "ru": "Отпуск был отличный, только он был слишком коротким."
+    },
+    {
+     "id": "v6-b1-b2-262",
+     "de": "Ich würde gern helfen, bloß weiß ich nicht wie.",
+     "ru": "Я бы с радостью помог, только не знаю как."
+    },
+    {
+     "id": "v6-b1-b2-263",
+     "de": "Das Zimmer ist gemütlich, bloß ist es abends sehr laut.",
+     "ru": "Комната уютная, только по вечерам очень шумно."
+    },
+    {
+     "id": "v6-b1-b2-264",
+     "de": "Das Kleid ist hübsch, bloß fehlt ein Knopf.",
+     "ru": "Платье красивое, только не хватает пуговицы."
     }
    ]
   },
   "dabei": {
    "connectorOptions": [
     "deshalb",
-    "außerdem",
-    "sonst",
-    "danach",
+    "damit",
+    "dadurch",
     "davor",
-    "währenddessen",
-    "dafür",
-    "ansonsten",
-    "also",
-    "wohingegen"
+    "daneben",
+    "sonst",
+    "obwohl",
+    "weil",
+    "außerdem",
+    "danach",
+    "folglich",
+    "sodass"
    ],
    "extraWords": [
+    "bei",
+    "damit",
+    "daneben",
+    "darin",
     "deshalb",
-    "außerdem",
-    "sonst",
-    "danach",
+    "weil",
     "davor",
-    "währenddessen",
-    "dafür",
-    "ansonsten",
-    "also",
-    "bevor"
+    "sonst",
+    "darum",
+    "wegen",
+    "daran",
+    "dahinter"
    ],
    "sentences": [
     {
@@ -3030,8 +4558,8 @@
     },
     {
      "id": "konjunktionaladverbien-zusatz-kontrast-dabei-3-task",
-     "de": "Die Zeichnung ist zerrissen, dabei fand ich sie gelungen.",
-     "ru": "Рисунок порвался, хотя он мне нравился."
+     "de": "Das Handy geht nicht an, dabei habe ich es gerade geladen.",
+     "ru": "Телефон не включается, хотя я его только что зарядил."
     },
     {
      "id": "konjunktionaladverbien-zusatz-kontrast-dabei-4-task",
@@ -3042,6 +4570,31 @@
      "id": "v3-b1-b2-56",
      "de": "Sie friert schon wieder, dabei trägt sie zwei Pullover.",
      "ru": "Она снова мёрзнет, хотя на ней два свитера."
+    },
+    {
+     "id": "v6-b1-b2-265",
+     "de": "Er hat die Prüfung nicht bestanden, dabei hatte er so viel gelernt.",
+     "ru": "Он не сдал экзамен, а ведь он так много учил."
+    },
+    {
+     "id": "v6-b1-b2-266",
+     "de": "Sie kauft schon wieder Schuhe, dabei hat sie zwanzig Paar.",
+     "ru": "Она опять покупает обувь, а ведь у неё двадцать пар."
+    },
+    {
+     "id": "v6-b1-b2-267",
+     "de": "Alle sind schon gegangen, dabei ist es erst neun Uhr.",
+     "ru": "Все уже ушли, а ведь ещё только девять часов."
+    },
+    {
+     "id": "v6-b1-b2-268",
+     "de": "Du beschwerst dich ständig, dabei geht es dir doch gut.",
+     "ru": "Ты постоянно жалуешься, а ведь у тебя всё хорошо."
+    },
+    {
+     "id": "v6-b1-b2-269",
+     "de": "Ich habe mich verlaufen, dabei kenne ich die Gegend gut.",
+     "ru": "Я заблудился, а ведь я хорошо знаю этот район."
     }
    ]
   },
@@ -3049,26 +4602,30 @@
    "connectorOptions": [
     "obwohl",
     "deshalb",
-    "außerdem",
+    "denn",
     "sonst",
+    "außerdem",
+    "noch",
+    "darum",
+    "weil",
     "danach",
+    "folglich",
     "davor",
-    "währenddessen",
-    "dafür",
-    "ansonsten",
-    "also"
+    "sodass"
    ],
    "extraWords": [
-    "obwohl",
+    "denn",
     "deshalb",
-    "außerdem",
+    "trotz",
     "sonst",
-    "danach",
+    "weil",
+    "wegen",
+    "darum",
+    "demnach",
     "davor",
-    "währenddessen",
-    "dafür",
-    "ansonsten",
-    "also"
+    "damit",
+    "außerdem",
+    "sodass"
    ],
    "sentences": [
     {
@@ -3100,33 +4657,62 @@
      "id": "v3-b1-b2-57",
      "de": "Der Test war schwer, dennoch haben alle bestanden.",
      "ru": "Тест был трудным, тем не менее все его сдали."
+    },
+    {
+     "id": "v6-b1-b2-270",
+     "de": "Die Kritiken waren schlecht, dennoch wurde der Film ein Erfolg.",
+     "ru": "Рецензии были плохие, тем не менее фильм имел успех."
+    },
+    {
+     "id": "v6-b1-b2-271",
+     "de": "Er hatte kaum Hoffnung, dennoch bewarb er sich noch einmal.",
+     "ru": "Он почти не надеялся, тем не менее подал заявку ещё раз."
+    },
+    {
+     "id": "v6-b1-b2-272",
+     "de": "Der Winter war hart, dennoch überlebten alle Tiere.",
+     "ru": "Зима была суровой, тем не менее все животные выжили."
+    },
+    {
+     "id": "v6-b1-b2-273",
+     "de": "Beide Seiten sind müde, dennoch gehen die Gespräche weiter.",
+     "ru": "Обе стороны устали, тем не менее переговоры продолжаются."
+    },
+    {
+     "id": "v6-b1-b2-274",
+     "de": "Das Risiko ist bekannt, dennoch wird zu wenig getan.",
+     "ru": "Риск известен, тем не менее делается слишком мало."
     }
    ]
   },
   "jedoch": {
    "connectorOptions": [
     "obwohl",
-    "deshalb",
-    "außerdem",
+    "deswegen",
+    "sondern",
+    "ferner",
+    "je",
+    "weil",
     "sonst",
-    "danach",
-    "davor",
-    "währenddessen",
-    "dafür",
-    "ansonsten",
-    "also"
+    "denn",
+    "anschließend",
+    "außerdem",
+    "damit",
+    "folglich"
    ],
    "extraWords": [
-    "obwohl",
-    "deshalb",
+    "deswegen",
+    "sondern",
+    "jeder",
+    "denn",
     "außerdem",
     "sonst",
-    "danach",
-    "davor",
-    "währenddessen",
-    "dafür",
-    "ansonsten",
-    "also"
+    "weil",
+    "wegen",
+    "damit",
+    "trotz",
+    "ferner",
+    "sodass"
    ],
    "sentences": [
     {
@@ -3158,6 +4744,31 @@
      "id": "v3-b1-b2-58",
      "de": "Die Ausstellung ist klein, jedoch lohnt sich der Besuch.",
      "ru": "Выставка небольшая, однако сходить на неё стоит."
+    },
+    {
+     "id": "v6-b1-b2-275",
+     "de": "Der Vorschlag klingt gut, jedoch gibt es rechtliche Probleme.",
+     "ru": "Предложение звучит хорошо, однако есть юридические проблемы."
+    },
+    {
+     "id": "v6-b1-b2-276",
+     "de": "Viele Menschen wollen helfen, jedoch wissen sie nicht wie.",
+     "ru": "Многие люди хотят помочь, однако не знают как."
+    },
+    {
+     "id": "v6-b1-b2-277",
+     "de": "Die Operation verlief gut, jedoch braucht er noch viel Ruhe.",
+     "ru": "Операция прошла хорошо, однако ему ещё нужен покой."
+    },
+    {
+     "id": "v6-b1-b2-278",
+     "de": "Das Team kämpfte, jedoch fiel kein Tor mehr.",
+     "ru": "Команда боролась, однако голов больше не было."
+    },
+    {
+     "id": "v6-b1-b2-279",
+     "de": "Der Eintritt ist frei, jedoch bitten wir um Spenden.",
+     "ru": "Вход свободный, однако мы просим о пожертвованиях."
     }
    ]
   },
@@ -3165,26 +4776,30 @@
    "connectorOptions": [
     "obwohl",
     "deshalb",
+    "außerdem",
     "sonst",
+    "seitdem",
+    "weil",
     "danach",
+    "folglich",
+    "denn",
+    "dadurch",
     "davor",
-    "währenddessen",
-    "dafür",
-    "ansonsten",
-    "also",
-    "außerdem"
+    "damit"
    ],
    "extraWords": [
-    "obwohl",
+    "trotz",
     "deshalb",
+    "weil",
     "sonst",
-    "danach",
+    "seitdem",
+    "wegen",
+    "denn",
+    "damit",
+    "darum",
+    "zudem",
     "davor",
-    "währenddessen",
-    "dafür",
-    "ansonsten",
-    "also",
-    "außerdem"
+    "sodass"
    ],
    "sentences": [
     {
@@ -3211,6 +4826,31 @@
      "id": "v3-b1-b2-59",
      "de": "Er hat sich beeilt, trotzdem war der Zug schon weg.",
      "ru": "Он торопился, и всё равно поезд уже ушёл."
+    },
+    {
+     "id": "v6-b1-b2-280",
+     "de": "Der Arzt hat es ihm verboten, trotzdem raucht er weiter.",
+     "ru": "Врач ему запретил, но он всё равно продолжает курить."
+    },
+    {
+     "id": "v6-b1-b2-281",
+     "de": "Die Arbeit ist hart, trotzdem macht sie mir Spaß.",
+     "ru": "Работа тяжёлая, но она всё равно доставляет мне удовольствие."
+    },
+    {
+     "id": "v6-b1-b2-282",
+     "de": "Wir kannten niemanden, trotzdem war die Party lustig.",
+     "ru": "Мы никого не знали, но вечеринка всё равно была весёлой."
+    },
+    {
+     "id": "v6-b1-b2-283",
+     "de": "Der Computer ist neu, trotzdem ist er sehr langsam.",
+     "ru": "Компьютер новый, но он всё равно очень медленный."
+    },
+    {
+     "id": "v6-b1-b2-284",
+     "de": "Sie hatte Schmerzen, trotzdem spielte sie bis zum Schluss.",
+     "ru": "У неё были боли, но она всё равно играла до конца."
     }
    ]
   },
@@ -3218,26 +4858,30 @@
    "connectorOptions": [
     "wenn",
     "deshalb",
-    "danach",
-    "davor",
-    "währenddessen",
-    "jedoch",
-    "dafür",
-    "also",
+    "dann",
     "trotzdem",
-    "außerdem"
+    "falls",
+    "dafür",
+    "außerdem",
+    "danach",
+    "sondern",
+    "damit",
+    "denn",
+    "dadurch"
    ],
    "extraWords": [
-    "wenn",
+    "umsonst",
+    "sondern",
     "deshalb",
-    "danach",
-    "davor",
-    "währenddessen",
-    "jedoch",
     "dafür",
-    "also",
     "trotzdem",
-    "außerdem"
+    "außer",
+    "damit",
+    "wenn",
+    "danach",
+    "dabei",
+    "ferner",
+    "dass"
    ],
    "sentences": [
     {
@@ -3252,8 +4896,8 @@
     },
     {
      "id": "konjunktionaladverbien-sonstige-ansonsten-3-task",
-     "de": "Sprich bitte leiser, ansonsten fange ich nicht an.",
-     "ru": "Пожалуйста, говори тише, иначе я не начну."
+     "de": "Halt die Vase gut fest, ansonsten fällt sie um.",
+     "ru": "Держи вазу крепко, иначе она упадёт."
     },
     {
      "id": "konjunktionaladverbien-sonstige-ansonsten-4-task",
@@ -3264,39 +4908,63 @@
      "id": "v3-b1-b2-60",
      "de": "Gieß die Blumen heute noch, ansonsten vertrocknen sie.",
      "ru": "Полей цветы ещё сегодня, иначе они засохнут."
+    },
+    {
+     "id": "v6-b1-b2-285",
+     "de": "Trag eine Mütze, ansonsten frierst du an den Ohren.",
+     "ru": "Надень шапку, иначе у тебя замёрзнут уши."
+    },
+    {
+     "id": "v6-b1-b2-286",
+     "de": "Wir müssen heute zusagen, ansonsten bekommt ein anderer die Wohnung.",
+     "ru": "Мы должны согласиться сегодня, иначе квартиру получит кто-то другой."
+    },
+    {
+     "id": "v6-b1-b2-287",
+     "de": "Halte Abstand, ansonsten wird es gefährlich.",
+     "ru": "Держи дистанцию, иначе будет опасно."
+    },
+    {
+     "id": "v6-b1-b2-288",
+     "de": "Zahlen Sie bis Montag, ansonsten entstehen zusätzliche Kosten.",
+     "ru": "Заплатите до понедельника, иначе возникнут дополнительные расходы."
     }
    ]
   },
   "dafür": {
    "connectorOptions": [
     "davor",
-    "währenddessen",
-    "jedoch",
-    "ansonsten",
-    "also",
-    "deshalb",
-    "trotzdem",
-    "außerdem",
+    "für",
+    "damit",
+    "danach",
     "sonst",
-    "danach"
+    "währenddessen",
+    "außerdem",
+    "seitdem",
+    "denn",
+    "sodass",
+    "wofür",
+    "ansonsten"
    ],
    "extraWords": [
+    "für",
+    "daran",
     "davor",
-    "währenddessen",
-    "jedoch",
-    "ansonsten",
-    "also",
-    "deshalb",
-    "trotzdem",
-    "außerdem",
+    "danach",
+    "darin",
+    "wegen",
     "sonst",
-    "danach"
+    "um",
+    "statt",
+    "dahinter",
+    "seitdem",
+    "trotz"
    ],
    "sentences": [
     {
      "id": "konjunktionaladverbien-sonstige-daf-r-1-task",
-     "de": "Wir wollen den Sonnenaufgang sehen, dafür stehen wir früh auf.",
-     "ru": "Мы хотим увидеть рассвет, для этого встаём рано."
+     "de": "Im Sommer wollen wir wandern, dafür kaufen wir neue Schuhe.",
+     "ru": "Летом мы хотим ходить в походы, для этого мы покупаем новую обувь."
     },
     {
      "id": "konjunktionaladverbien-sonstige-daf-r-2-task",
@@ -3317,39 +4985,68 @@
      "id": "v3-b1-b2-61",
      "de": "Das Zimmer hat keinen Balkon, dafür ist der Ausblick herrlich.",
      "ru": "В комнате нет балкона, зато вид великолепный."
+    },
+    {
+     "id": "v6-b1-b2-289",
+     "de": "Das Essen war einfach, dafür gab es große Portionen.",
+     "ru": "Еда была простая, зато порции были большие."
+    },
+    {
+     "id": "v6-b1-b2-290",
+     "de": "Er ist nicht besonders schnell, dafür arbeitet er sehr genau.",
+     "ru": "Он не особенно быстрый, зато работает очень точно."
+    },
+    {
+     "id": "v6-b1-b2-291",
+     "de": "Ich möchte im Chor singen, dafür muss ich Noten lesen lernen.",
+     "ru": "Я хочу петь в хоре, для этого мне надо научиться читать ноты."
+    },
+    {
+     "id": "v6-b1-b2-292",
+     "de": "Der Weg ist steil, dafür hat man oben eine tolle Aussicht.",
+     "ru": "Дорога крутая, зато наверху прекрасный вид."
+    },
+    {
+     "id": "v6-b1-b2-293",
+     "de": "Wir planen ein Sommerfest, dafür suchen wir noch Helfer.",
+     "ru": "Мы планируем летний праздник, для этого мы ещё ищем помощников."
     }
    ]
   },
   "ferner": {
    "connectorOptions": [
-    "währenddessen",
     "jedoch",
-    "dafür",
-    "ansonsten",
-    "also",
+    "sonst",
     "deshalb",
     "trotzdem",
-    "sonst",
+    "sofern",
+    "obwohl",
     "danach",
-    "davor"
+    "stattdessen",
+    "allerdings",
+    "dafür",
+    "davor",
+    "folglich"
    ],
    "extraWords": [
-    "währenddessen",
-    "jedoch",
-    "dafür",
-    "ansonsten",
-    "also",
-    "deshalb",
+    "fern",
+    "sofern",
     "trotzdem",
     "sonst",
-    "danach",
-    "davor"
+    "statt",
+    "damit",
+    "davor",
+    "außer",
+    "deshalb",
+    "ohne",
+    "jedoch",
+    "weit"
    ],
    "sentences": [
     {
      "id": "konjunktionaladverbien-sonstige-ferner-1-task",
-     "de": "Wir brauchen einen Hammer, ferner brauchen wir Nägel.",
-     "ru": "Нам нужен молоток, кроме того, нам нужны гвозди."
+     "de": "Das Haus hat einen Keller, ferner gehört eine Garage dazu.",
+     "ru": "В доме есть подвал, кроме того, к нему относится гараж."
     },
     {
      "id": "konjunktionaladverbien-sonstige-ferner-2-task",
@@ -3370,39 +5067,63 @@
      "id": "v3-b1-b2-62",
      "de": "Der Preis enthält das Frühstück, ferner sind alle Führungen inbegriffen.",
      "ru": "В цену входит завтрак, кроме того, включены все экскурсии."
+    },
+    {
+     "id": "v6-b1-b2-294",
+     "de": "Der Bericht nennt die Ursachen, ferner enthält er Empfehlungen.",
+     "ru": "Отчёт называет причины, далее, он содержит рекомендации."
+    },
+    {
+     "id": "v6-b1-b2-295",
+     "de": "Rauchen ist verboten, ferner dürfen keine Tiere mitgebracht werden.",
+     "ru": "Курить запрещено, кроме того, нельзя приводить животных."
+    },
+    {
+     "id": "v6-b1-b2-296",
+     "de": "Das Haus wurde saniert, ferner entstand eine neue Garage.",
+     "ru": "Дом отремонтировали, кроме того, появился новый гараж."
+    },
+    {
+     "id": "v6-b1-b2-297",
+     "de": "Die Bibliothek verleiht Bücher, ferner bietet sie Kurse an.",
+     "ru": "Библиотека выдаёт книги, кроме того, она предлагает курсы."
     }
    ]
   },
   "beziehungsweise": {
    "connectorOptions": [
-    "als",
-    "weil",
-    "damit",
-    "obwohl",
-    "wenn",
-    "während",
-    "sodass",
-    "indem",
-    "wohingegen",
-    "jedoch"
-   ],
-   "extraWords": [
     "aber",
     "sondern",
     "denn",
-    "außer",
-    "allein",
-    "ausgenommen",
     "als",
-    "statt",
+    "weder",
     "weil",
-    "damit"
+    "sowohl",
+    "dass",
+    "außer",
+    "obwohl",
+    "damit",
+    "wie"
+   ],
+   "extraWords": [
+    "sondern",
+    "denn",
+    "weder",
+    "statt",
+    "außer",
+    "als",
+    "zwischen",
+    "gegenüber",
+    "dass",
+    "ausnahmsweise",
+    "ohne",
+    "obwohl"
    ],
    "sentences": [
     {
      "id": "konjunktionaladverbien-sonstige-beziehungsweise-1-task",
-     "de": "Tanja wohnt in München beziehungsweise am Rand von München.",
-     "ru": "Таня живёт в Мюнхене, точнее на окраине Мюнхена."
+     "de": "Der Termin ist im Mai beziehungsweise Ende Mai.",
+     "ru": "Встреча в мае, точнее в конце мая."
     },
     {
      "id": "konjunktionaladverbien-sonstige-beziehungsweise-2-task",
@@ -3423,39 +5144,63 @@
      "id": "v3-b1-b2-63",
      "de": "Die Kinder sind sechs beziehungsweise neun Jahre alt.",
      "ru": "Детям шесть и девять лет соответственно."
+    },
+    {
+     "id": "v6-b1-b2-298",
+     "de": "Der Kurs kostet fünfzig beziehungsweise achtzig Euro.",
+     "ru": "Курс стоит пятьдесят или, соответственно, восемьдесят евро."
+    },
+    {
+     "id": "v6-b1-b2-299",
+     "de": "Anna und Jan studieren Jura beziehungsweise Chemie.",
+     "ru": "Анна и Ян изучают право и химию соответственно."
+    },
+    {
+     "id": "v6-b1-b2-300",
+     "de": "Er arbeitet bei der Bahn beziehungsweise bei einer Tochterfirma der Bahn.",
+     "ru": "Он работает на железной дороге, точнее, в её дочерней компании."
+    },
+    {
+     "id": "v6-b1-b2-301",
+     "de": "Bitte fragen Sie Ihren Arzt beziehungsweise Ihre Ärztin.",
+     "ru": "Пожалуйста, спросите своего врача или свою врачиню."
     }
    ]
   },
   "respektive": {
    "connectorOptions": [
-    "weil",
-    "damit",
-    "obwohl",
-    "wenn",
-    "während",
-    "sodass",
-    "indem",
-    "wohingegen",
-    "als",
-    "dafür"
-   ],
-   "extraWords": [
     "aber",
     "sondern",
     "denn",
+    "als",
     "außer",
-    "allein",
-    "ausgenommen",
+    "weder",
     "statt",
-    "weil",
     "damit",
-    "obwohl"
+    "wie",
+    "sowohl",
+    "ob",
+    "dass"
+   ],
+   "extraWords": [
+    "sondern",
+    "statt",
+    "außer",
+    "denn",
+    "weder",
+    "als",
+    "ohne",
+    "bezüglich",
+    "trotz",
+    "zwischen",
+    "damit",
+    "gegenüber"
    ],
    "sentences": [
     {
      "id": "konjunktionaladverbien-sonstige-respektive-1-task",
-     "de": "München erreichst du mit dem Flugzeug respektive mit der Bahn.",
-     "ru": "До Мюнхена можно добраться самолётом или, соответственно, поездом."
+     "de": "Unsere Gäste kommen mit dem Flugzeug respektive mit dem Zug.",
+     "ru": "Наши гости приезжают самолётом или, соответственно, поездом."
     },
     {
      "id": "konjunktionaladverbien-sonstige-respektive-2-task",
@@ -3476,6 +5221,21 @@
      "id": "v3-b1-b2-64",
      "de": "Der Kurs dauert drei respektive fünf Tage.",
      "ru": "Курс длится три или, соответственно, пять дней."
+    },
+    {
+     "id": "v6-b1-b2-302",
+     "de": "Die Gruppen treffen sich um zehn respektive um elf Uhr.",
+     "ru": "Группы встречаются в десять и в одиннадцать часов соответственно."
+    },
+    {
+     "id": "v6-b1-b2-303",
+     "de": "Die Rechnung geht an den Mieter respektive an den Eigentümer.",
+     "ru": "Счёт отправляется квартиросъёмщику или, соответственно, владельцу."
+    },
+    {
+     "id": "v6-b1-b2-304",
+     "de": "Lena und Tim sind acht respektive zwölf Jahre alt.",
+     "ru": "Лене и Тиму восемь и двенадцать лет соответственно."
     }
    ]
   },
@@ -3483,26 +5243,30 @@
    "connectorOptions": [
     "wenn",
     "deshalb",
-    "also",
     "trotzdem",
+    "dann",
     "außerdem",
+    "falls",
+    "sondern",
+    "also",
     "danach",
-    "davor",
-    "währenddessen",
-    "jedoch",
+    "damit",
+    "denn",
     "dafür"
    ],
    "extraWords": [
-    "wenn",
+    "sondern",
+    "umsonst",
     "deshalb",
-    "also",
     "trotzdem",
-    "außerdem",
     "danach",
-    "davor",
-    "währenddessen",
-    "jedoch",
-    "dafür"
+    "damit",
+    "statt",
+    "außer",
+    "ohne",
+    "dabei",
+    "dafür",
+    "dass"
    ],
    "sentences": [
     {
@@ -3529,6 +5293,31 @@
      "id": "v3-b1-b2-65",
      "de": "Schreib es dir auf, sonst vergisst du es wieder.",
      "ru": "Запиши это себе, иначе ты опять забудешь."
+    },
+    {
+     "id": "v6-b1-b2-305",
+     "de": "Iss langsam, sonst bekommst du Bauchschmerzen.",
+     "ru": "Ешь медленно, иначе у тебя заболит живот."
+    },
+    {
+     "id": "v6-b1-b2-306",
+     "de": "Wir müssen leise sein, sonst wacht das Baby auf.",
+     "ru": "Мы должны вести себя тихо, иначе проснётся малыш."
+    },
+    {
+     "id": "v6-b1-b2-307",
+     "de": "Nimm eine Karte mit, sonst verläufst du dich.",
+     "ru": "Возьми карту, иначе заблудишься."
+    },
+    {
+     "id": "v6-b1-b2-308",
+     "de": "Schließ das Rad ab, sonst wird es gestohlen.",
+     "ru": "Пристегни велосипед, иначе его украдут."
+    },
+    {
+     "id": "v6-b1-b2-309",
+     "de": "Du solltest dich entschuldigen, sonst bleibt sie böse.",
+     "ru": "Тебе следует извиниться, иначе она так и будет сердиться."
     }
    ]
   }
