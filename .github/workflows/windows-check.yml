@@ -1,0 +1,60 @@
+name: Windows install check
+on:
+  push:
+    branches: [claude/windows-check]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $setup = (Get-ChildItem desktop/*.exe)[0].FullName
+          Write-Host "sha256" (Get-FileHash $setup).Hash
+          $p = Start-Process $setup -ArgumentList '/S' -PassThru
+          if (-not $p.WaitForExit(240000)) { throw 'installer did not finish' }
+          Write-Host "installer exit code" $p.ExitCode
+          $app = Get-ChildItem "$env:LOCALAPPDATA\Programs" -Recurse -Filter 'Deutsch Konnektoren.exe' | Select-Object -First 1
+          if (-not $app) { throw 'app not installed' }
+          Write-Host "installed" $app.FullName $app.VersionInfo.ProductVersion
+          Get-ChildItem "$env:APPDATA\Microsoft\Windows\Start Menu\Programs","$env:USERPROFILE\Desktop" -Filter *.lnk -Recurse | ForEach-Object { Write-Host "shortcut" $_.FullName }
+          Get-Process | Where-Object { $_.Path -eq $app.FullName } | Stop-Process -Force
+          Start-Sleep 3
+          Start-Process $app.FullName -ArgumentList '--remote-debugging-port=9333'
+          $t = $null
+          for ($i = 0; $i -lt 45 -and -not $t; $i++) {
+            Start-Sleep 2
+            try { $t = (Invoke-RestMethod http://127.0.0.1:9333/json) | Where-Object type -eq 'page' | Select-Object -First 1 } catch {}
+          }
+          if (-not $t) { throw 'window did not open' }
+          Start-Sleep 10
+          @'
+          const ws = new WebSocket(process.argv[2]); let id = 0; const wait = {};
+          const call = (method, params = {}) => new Promise(r => { wait[++id] = r; ws.send(JSON.stringify({ id, method, params })); });
+          ws.onmessage = e => { const m = JSON.parse(e.data); if (wait[m.id]) wait[m.id](m.result); };
+          ws.onopen = async () => {
+            const r = await call('Runtime.evaluate', { expression: 'JSON.stringify({url: location.href, title: document.title, text: document.body.innerText.slice(0, 600)})', returnByValue: true });
+            console.log(r.result.value);
+            const s = await call('Page.captureScreenshot', { format: 'png' });
+            require('fs').writeFileSync('screen.png', Buffer.from(s.data, 'base64'));
+            process.exit(JSON.parse(r.result.value).text.trim().length > 50 ? 0 : 1);
+          };
+          '@ | Set-Content check.cjs
+          node check.cjs $t.webSocketDebuggerUrl
+          if ($LASTEXITCODE) { throw 'home screen is empty' }
+          Get-Process | Where-Object { $_.Path -eq $app.FullName } | Stop-Process -Force
+          Start-Sleep 3
+          $un = Get-ChildItem $app.DirectoryName -Filter 'Uninstall*.exe' | Select-Object -First 1
+          Start-Process $un.FullName -ArgumentList '/S' -Wait
+          Start-Sleep 15
+          Write-Host "still installed after uninstall:" (Test-Path $app.FullName)
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screen
+          path: screen.png
+          retention-days: 1
