@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-0KBP9eVJedmSIHQbxRWIvcq2rnXIdOrKIvWFJbThDVU='; connect-src https://identitytoolkit.googleapis.com; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-sTXe6Zjrcs/BYVokNx4gzS+WhzoPfsdZ8LLAT8djNtQ='; connect-src https://identitytoolkit.googleapis.com; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <title>Deutsch Konnektoren</title>
 <style>
 :root{color-scheme:light dark;font:18px/1.5 system-ui,sans-serif;background:#f7fafb;color:#15232f}
@@ -38,7 +38,8 @@ a{display:inline-block;margin-top:1rem;padding:.8rem 1.25rem;border-radius:8px;c
   }
 
   async function confirm() {
-    if (!code) return "used";
+    // Firebase's own page has already confirmed the email and sent the person here.
+    if (!code) return query.has("done") ? "done" : "used";
     try {
       const response = await fetch(updateUrl, {
         method: "POST",
