@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-0KBP9eVJedmSIHQbxRWIvcq2rnXIdOrKIvWFJbThDVU='; connect-src https://identitytoolkit.googleapis.com; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Deutsch Konnektoren</title>
+<style>
+:root{color-scheme:light dark;font:18px/1.5 system-ui,sans-serif;background:#f7fafb;color:#15232f}
+body{margin:0 auto;padding:18vh 1.25rem 3rem;max-width:30rem}
+h1{font-size:1.7rem;line-height:1.2;text-wrap:balance}
+a{display:inline-block;margin-top:1rem;padding:.8rem 1.25rem;border-radius:8px;color:white;background:#194cc6;text-decoration:none;font-weight:650}
+@media(prefers-color-scheme:dark){:root{background:#121920;color:#edf6fb}}
+</style></head>
+<body><main><h1>Deutsch Konnektoren</h1><p></p><a href="deutschkonnektoren://" hidden></a></main>
+<script>(async function runPage({ texts, updateUrl, firebasePage, appUrl }) {
+  const query = new URLSearchParams(location.search);
+  const code = query.get("oobCode");
+  // All letters share one address. Firebase's own page handles the others, such as a new password.
+  if (code && query.get("mode") !== "verifyEmail") {
+    location.replace(firebasePage + location.search);
+    return;
+  }
+
+  const language = [query.get("lang"), navigator.language]
+    .map((tag) => (tag ?? "").slice(0, 2))
+    .find((tag) => Object.hasOwn(texts, tag));
+  const text = texts[language ?? "en"];
+  const button = document.querySelector("a");
+  document.documentElement.lang = language ?? "en";
+  button.textContent = text.open;
+
+  function show(result) {
+    document.title = text[result];
+    document.querySelector("h1").textContent = text[result];
+    document.querySelector("p").textContent = text[result + "Info"] ?? "";
+    button.hidden = result === "wait" || result === "failed";
+  }
+
+  async function confirm() {
+    if (!code) return "used";
+    try {
+      const response = await fetch(updateUrl, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ oobCode: code })
+      });
+      if (response.ok) return "done";
+      const { error } = await response.json();
+      return /^(INVALID|EXPIRED)_OOB_CODE/.test(error.message) ? "used" : "failed";
+    } catch {
+      return "failed";
+    }
+  }
+
+  show("wait");
+  const result = await confirm();
+  if (result === "done") button.href = appUrl + "email-confirmed";
+  show(result);
+  // A computer has no app that could open.
+  if (result === "done" && navigator.maxTouchPoints > 0) location.href = button.href;
+})({"texts":{"ru":{"wait":"Подтверждаем почту…","done":"Почта подтверждена","doneInfo":"Сейчас откроется приложение. Если этого не произошло, нажмите кнопку на телефоне.","used":"Ссылка устарела или уже использована","usedInfo":"Если вы уже подтвердили почту, просто откройте приложение на телефоне.","failed":"Не получилось подтвердить почту","failedInfo":"Проверьте интернет и обновите страницу.","open":"Открыть приложение"},"uk":{"wait":"Підтверджуємо пошту…","done":"Пошту підтверджено","doneInfo":"Зараз відкриється застосунок. Якщо цього не сталося, натисніть кнопку на телефоні.","used":"Посилання застаріло або вже використане","usedInfo":"Якщо ви вже підтвердили пошту, просто відкрийте застосунок на телефоні.","failed":"Не вдалося підтвердити пошту","failedInfo":"Перевірте інтернет і оновіть сторінку.","open":"Відкрити застосунок"},"de":{"wait":"E-Mail-Adresse wird bestätigt…","done":"E-Mail-Adresse bestätigt","doneInfo":"Die App öffnet sich gleich. Falls nicht, tippe auf dem Handy auf die Schaltfläche.","used":"Der Link ist abgelaufen oder wurde schon benutzt","usedInfo":"Wenn du deine Adresse schon bestätigt hast, öffne einfach die App auf dem Handy.","failed":"Die Adresse konnte nicht bestätigt werden","failedInfo":"Prüfe die Internetverbindung und lade die Seite neu.","open":"App öffnen"},"en":{"wait":"Confirming your email…","done":"Email confirmed","doneInfo":"The app will open now. If it does not, tap the button on your phone.","used":"This link has expired or was already used","usedInfo":"If you have already confirmed your email, just open the app on your phone.","failed":"Your email could not be confirmed","failedInfo":"Check the internet connection and reload the page.","open":"Open the app"}},"updateUrl":"https://identitytoolkit.googleapis.com/v1/accounts:update?key=AIzaSyASjRkNx8c4LOI5pASXHgcZQCL_VmiXAbs","firebasePage":"https://dekonnektor.firebaseapp.com/__/auth/action","appUrl":"deutschkonnektoren://"});</script></body></html>
